@@ -1,0 +1,540 @@
+instance_id,game_name,lineage_family,full_ast_sha256_16,alpha_norm_fp16,struct_tuple_key,exact_fp_fold_539,struct_tuple_fold_539,in_official_235,official_235_fold
+DLP_GAME_4,Ludus Latrunculorum,War_Custodial_Tafl_Family,e5ee5886e6d9ab26,6349569ab6de82ac,War_Custodial_Tafl_Family|64|399|46|1,0,1,False,-1
+DLP_GAME_9,Adugo,Hunt_Family,b624a842f7d08914,26ce7f7bb7d650b5,Hunt_Family|31|59|14|2,7,6,True,8
+DLP_GAME_10,Baghchal,Hunt_Family,f75e6ff4a4418380,e014ff7728f42c94,Hunt_Family|25|81|18|2,2,1,False,-1
+DLP_GAME_11,Diviyan Keliya,Hunt_Family,bb7bc1d1afc985e5,f4cc99c60307b7af,Hunt_Family|49|100|19|2,8,0,True,6
+DLP_GAME_14,Hnefatafl,War_Custodial_Tafl_Family,1bd001492ea046f1,327725116797b242,War_Custodial_Tafl_Family|121|244|29|3,2,0,False,-1
+DLP_GAME_16,Chess,Chess_Chaturanga_Family,9ebc5f5cbb456135,e5af0585d73d5390,Chess_Chaturanga_Family|64|403|38|1,8,3,True,7
+DLP_GAME_18,Shogi,Chess_Shogi_Family,c2fcb0b89a044f75,8a6fb1b0ef312a62,Chess_Shogi_Family|81|1659|42|12,0,4,True,4
+DLP_GAME_21,Xiangqi,Chess_Xiangqi_Family,395542c79de01407,e140ec363de39577,Chess_Xiangqi_Family|90|463|33|7,7,7,True,1
+DLP_GAME_22,Fanorona,War_Other_Uncertain,c1a4e48124cb0899,21e772150469bbd8,War_Other_Uncertain|45|1403|31|1,3,2,True,0
+DLP_GAME_24,Alquerque,War_Leaping_Draughts_Alquerque_Family,aa19c4c35fff3f7f,ec31af7b124ff133,War_Leaping_Draughts_Alquerque_Family|25|71|14|1,9,5,False,-1
+DLP_GAME_26,Canadian Draughts,War_Leaping_Draughts_Alquerque_Family,a94831fc6eb4ca0c,9d396b29dabb0315,War_Leaping_Draughts_Alquerque_Family|144|146|18|0,4,6,True,3
+DLP_GAME_27,Dama,War_Leaping_Draughts_Alquerque_Family,f219bf188e8e2801,62002c36ea5f8b10,War_Leaping_Draughts_Alquerque_Family|64|227|21|0,9,4,True,9
+DLP_GAME_28,English Draughts,War_Leaping_Draughts_Alquerque_Family,3162c16b68ab93d6,b1241e7f1a6ada26,War_Leaping_Draughts_Alquerque_Family|64|135|14|0,6,4,True,1
+DLP_GAME_29,Nei-Pat-Kono,War_Leaping_Draughts_Alquerque_Family,9bfb35cf8b584e4e,28bc5120e0a67853,War_Leaping_Draughts_Alquerque_Family|16|108|25|1,0,0,True,9
+DLP_GAME_30,International Draughts,War_Leaping_Draughts_Alquerque_Family,af2e495977512e41,13bcd21689840ed9,War_Leaping_Draughts_Alquerque_Family|100|145|17|0,4,4,True,7
+DLP_GAME_31,Konane,War_Leaping_Draughts_Alquerque_Family,72549ba14fc3b208,aa8dc05c428a7cd7,War_Leaping_Draughts_Alquerque_Family|100|147|23|1,1,7,True,3
+DLP_GAME_34,Mogul Putt'han,War_Leaping_Draughts_Alquerque_Family,80c2f7cb80eb7e2b,e1de5f64e03f75ae,War_Leaping_Draughts_Alquerque_Family|37|90|15|1,3,3,False,-1
+DLP_GAME_35,Peralikatuma,War_Leaping_Draughts_Alquerque_Family,a17cc075004757f6,757d89b7fc7991df,War_Leaping_Draughts_Alquerque_Family|49|101|16|1,6,6,True,7
+DLP_GAME_36,Hewakam Keliya,War_Leaping_Draughts_Alquerque_Family,cd0985ca8a9b0d1f,e1de5f64e03f75ae,War_Leaping_Draughts_Alquerque_Family|37|90|15|1,3,3,True,3
+DLP_GAME_37,Zamma,War_Leaping_Draughts_Alquerque_Family,0cbbfa4252220fba,4430a2194676004a,War_Leaping_Draughts_Alquerque_Family|81|255|25|2,4,5,True,7
+DLP_GAME_38,Aw-li On-nam Ot-tjin,Mancala_Sowing_Family,ef36b9dd765fba3d,e7a966f6e1329b3a,Mancala_Sowing_Family|20|164|31|1,4,8,False,-1
+DLP_GAME_39,Das Bohnenspiel,Mancala_Sowing_Family,6a614343b9923418,ad7e967e6c50da80,Mancala_Sowing_Family|14|125|27|1,7,5,True,6
+DLP_GAME_40,En Gehe,Mancala_Sowing_Family,81449dd8f6dacdda,4a8c182b95580e25,Mancala_Sowing_Family|80|161|28|1,2,4,True,2
+DLP_GAME_42,Oware,Mancala_Sowing_Family,d23cd4ef1353422b,b036efecb9b7b5e8,Mancala_Sowing_Family|14|220|35|1,4,3,False,-1
+DLP_GAME_54,Mu Torere,Space_Blocking_Family,9679a6e6eb45ab66,1f09d90650fcd797,Space_Blocking_Family|9|75|20|1,8,4,False,-1
+DLP_GAME_57,Achi,Space_Line_Alignment_Family,efb301a900517ea1,68da8a11925ad293,Space_Line_Alignment_Family|16|106|25|1,0,5,False,-1
+DLP_GAME_63,Five Men's Morris,Space_Line_Alignment_Family,2bc5e4d4c2d3720a,245067c21759dec9,Space_Line_Alignment_Family|16|97|22|1,0,7,False,-1
+DLP_GAME_64,Gomoku,Space_Line_Alignment_Family,c5d5c37a89057f77,85955c1e35169920,Space_Line_Alignment_Family|225|45|15|1,1,0,True,1
+DLP_GAME_66,Nine Men's Morris,Space_Line_Alignment_Family,f0b1bf5d920a6978,ff80bfd567ab6154,Space_Line_Alignment_Family|24|112|22|1,6,3,False,-1
+DLP_GAME_68,Round Merels,Space_Line_Alignment_Family,1d5f610578abf593,beeac7898376d06d,Space_Line_Alignment_Family|9|80|24|1,4,0,False,-1
+DLP_GAME_69,Shisima,Space_Line_Alignment_Family,b9f8ec6bee2935c8,de4b0734374b717a,Space_Line_Alignment_Family|9|69|20|1,6,7,True,5
+DLP_GAME_70,Six Men's Morris,Space_Line_Alignment_Family,d772791a841be275,28a4cf02eeb5ba35,Space_Line_Alignment_Family|16|97|22|1,9,7,False,-1
+DLP_GAME_71,Tant Fant,Space_Line_Alignment_Family,81ac1596e213dacd,a2246ff3ea869191,Space_Line_Alignment_Family|9|66|16|1,7,9,True,2
+DLP_GAME_72,Three Men's Morris,Space_Line_Alignment_Family,7cb92a66fcdd1af5,a95a3321927fdabd,Space_Line_Alignment_Family|9|60|17|1,7,1,False,-1
+DLP_GAME_74,Tic-Tac-Toe,Space_Line_Alignment_Family,e39cde444e04ed39,0241164abe83221d,Space_Line_Alignment_Family|9|38|12|2,6,9,True,5
+DLP_GAME_75,Twelve Men's Morris,Space_Line_Alignment_Family,27f726c6f5b72137,1ef8e3ae7b4572fc,Space_Line_Alignment_Family|24|118|24|1,5,8,False,-1
+DLP_GAME_104,Hawalis,Mancala_Sowing_Family,73f7680425b11dff,d70d0639a778bfa7,Mancala_Sowing_Family|28|249|31|1,1,1,True,7
+DLP_GAME_114,Santaraj,Chess_Chaturanga_Family,bf58d6e23c7d4991,94ef499c42209dbc,Chess_Chaturanga_Family|64|238|32|2,2,0,False,-1
+DLP_GAME_120,Bao Kiswahili (DR Congo),Mancala_Sowing_Family,eb2b6b16d4f07a42,93f08b40a0715c1b,Mancala_Sowing_Family|32|1099|45|1,7,7,False,-1
+DLP_GAME_121,Sungka,Mancala_Sowing_Family,19723a45f741b648,7714109010b653b5,Mancala_Sowing_Family|16|272|39|1,9,7,True,9
+DLP_GAME_122,Go,Space_Territory_Go_Family,aadbd0c47dacbb3b,1c5b2b5b620235f0,Space_Territory_Go_Family|361|84|23|1,3,9,True,6
+DLP_GAME_123,Chaturanga,Chess_Chaturanga_Family,7877e33d3e8143b3,f107556e467bfcd8,Chess_Chaturanga_Family|64|191|23|3,6,4,False,-1
+DLP_GAME_128,Seega,War_Custodial_Tafl_Family,33062678bde8fd39,3acb7080acdd1463,War_Custodial_Tafl_Family|25|87|25|1,7,4,False,-1
+DLP_GAME_132,Tuknanavuhpi,War_Leaping_Draughts_Alquerque_Family,1f59b04a2ddd3c9e,ece1011eb641a3ee,War_Leaping_Draughts_Alquerque_Family|41|101|17|1,0,0,True,4
+DLP_GAME_133,Kotu Ellima,War_Leaping_Draughts_Alquerque_Family,ff6bd1b091fe1ae7,e1e1d08dc535161a,War_Leaping_Draughts_Alquerque_Family|49|92|14|1,9,0,True,2
+DLP_GAME_134,Terhuchu,War_Leaping_Draughts_Alquerque_Family,4c5ea3763015b2bd,f2a8d2ee1986af47,War_Leaping_Draughts_Alquerque_Family|73|120|22|1,3,2,True,1
+DLP_GAME_135,Ratti-Chitti-Bakri,War_Leaping_Draughts_Alquerque_Family,e85aef77f3b8a9ce,f263f0277b913d1c,War_Leaping_Draughts_Alquerque_Family|81|38|9|1,1,6,True,9
+DLP_GAME_137,Awithlaknan Mosona,War_Leaping_Draughts_Alquerque_Family,e2b31eeeb1e6f2d3,310b52f6811ca1a8,War_Leaping_Draughts_Alquerque_Family|25|236|21|1,7,0,True,3
+DLP_GAME_138,Lau Kata Kati,War_Leaping_Draughts_Alquerque_Family,086c1905671bd7ee,07ee895f2796d2f2,War_Leaping_Draughts_Alquerque_Family|19|70|18|1,1,2,True,7
+DLP_GAME_139,Dash Guti,War_Leaping_Draughts_Alquerque_Family,cf592152da85c8ae,6fecc011251a4f5d,War_Leaping_Draughts_Alquerque_Family|21|137|20|1,9,4,True,1
+DLP_GAME_140,Egara Guti,War_Leaping_Draughts_Alquerque_Family,654b3c96f9788c61,96e0c6098f609040,War_Leaping_Draughts_Alquerque_Family|23|260|16|1,5,5,True,2
+DLP_GAME_141,Pretwa,War_Leaping_Draughts_Alquerque_Family,4a6cbf6b24346901,1a7833c4effa4015,War_Leaping_Draughts_Alquerque_Family|19|78|16|1,9,3,True,2
+DLP_GAME_142,Dam,War_Leaping_Draughts_Alquerque_Family,033a5a6d677af705,f288a11bf3e694a2,War_Leaping_Draughts_Alquerque_Family|144|284|27|1,2,7,True,0
+DLP_GAME_143,Queah Game,War_Leaping_Draughts_Alquerque_Family,cfe0f0737b1b9c55,262d6a3d697f1e4b,War_Leaping_Draughts_Alquerque_Family|13|121|29|1,4,3,True,6
+DLP_GAME_144,Rithmomachia,War_Replacement_Other_Uncertain,4d6bcf18ed79ab82,6cec5cc01fffaf60,War_Replacement_Other_Uncertain|128|8398|48|3,0,4,False,-1
+DLP_GAME_148,Shi Liu Kan Tsiang Kun,Hunt_Family,57ae524c22420346,ad8bc2d60578c537,Hunt_Family|31|166|37|2,9,5,True,8
+DLP_GAME_149,Juroku Musashi,Hunt_Family,a89af5c18e5ee720,94b96b2841385fc8,Hunt_Family|33|102|23|2,0,0,False,-1
+DLP_GAME_150,Yeung Luk Sz' Kon Tseung Kwan,Hunt_Family,6a183040d86413ae,72b9beac5366cef8,Hunt_Family|49|111|25|2,7,1,False,-1
+DLP_GAME_163,Les Pendus,Space_Line_Alignment_Family,6901ea7ca31690e0,a9b934b81d3cede4,Space_Line_Alignment_Family|9|82|22|1,0,2,False,-1
+DLP_GAME_164,Shiva,Space_Line_Alignment_Family,d57be0e8bec92334,bc11a74001a5eb21,Space_Line_Alignment_Family|30|152|31|1,7,5,True,0
+DLP_GAME_165,Dala,Space_Line_Alignment_Family,c382c4c4c07b1009,178b6c4f5a0294b6,Space_Line_Alignment_Family|36|333|33|1,3,9,True,9
+DLP_GAME_166,Mefuvha,Mancala_Sowing_Family,c63d2cb50677b89e,e257c5b88dddcbec,Mancala_Sowing_Family|64|280|32|1,1,8,True,4
+DLP_GAME_167,Morabaraba,Space_Line_Alignment_Family,b35234d05a0d5e26,c031d73973414387,Space_Line_Alignment_Family|25|148|26|1,9,1,True,6
+DLP_GAME_168,Maak Yek,War_Custodial_Tafl_Family,231846b9424617d3,ef94a5e4c2fcf355,War_Custodial_Tafl_Family|64|73|17|1,3,2,True,5
+DLP_GAME_169,Hasami Shogi,Chess_Shogi_Family,8987a7758795d96e,3d4c7fbef935edfb,Chess_Shogi_Family|81|89|21|2,3,5,True,8
+DLP_GAME_170,Shantarad,War_Custodial_Tafl_Family,c3972ee7cfed014e,774b85e37371580a,War_Custodial_Tafl_Family|25|263|38|1,1,2,True,0
+DLP_GAME_172,Makvoer,War_Leaping_Draughts_Alquerque_Family,cc5456ca3c547beb,adccf117f3359393,War_Leaping_Draughts_Alquerque_Family|64|109|22|2,0,2,True,9
+DLP_GAME_185,Yucebao,Mancala_Sowing_Family,b880c573060219f1,94e4e8f2580e45df,Mancala_Sowing_Family|12|1489|54|3,1,6,False,-1
+DLP_GAME_186,Laomuzhu,Mancala_Sowing_Family,45da4e64a79dd8f1,77294acd41da6dd2,Mancala_Sowing_Family|10|1553|54|3,0,1,False,-1
+DLP_GAME_188,Dongjintian,Mancala_Sowing_Family,f2bd5ab7d687118b,9abb83f27852015f,Mancala_Sowing_Family|10|579|31|1,3,7,False,-1
+DLP_GAME_190,Halusa,Mancala_Sowing_Family,db94990fde5ac5d8,80ebb247e28a17c7,Mancala_Sowing_Family|12|131|27|1,0,3,True,7
+DLP_GAME_191,Baqura,Mancala_Sowing_Family,94686356a0a3566e,3dc42085a31130c4,Mancala_Sowing_Family|12|428|39|1,4,6,True,9
+DLP_GAME_192,Li'b al-Ghashim,Mancala_Sowing_Family,de1a01da3cb42720,86ea86d5a44e8545,Mancala_Sowing_Family|12|572|50|1,2,3,False,-1
+DLP_GAME_193,Mangala (Bedouin),Mancala_Sowing_Family,68ed1ee4703c2e3e,a992c85795f464cf,Mancala_Sowing_Family|12|370|40|5,9,2,False,-1
+DLP_GAME_194,Pallankuli,Mancala_Sowing_Family,def532e5e6f8deee,c1396f9e1c1cc1b6,Mancala_Sowing_Family|14|490|50|1,1,0,False,-1
+DLP_GAME_195,Puhulmutu,Mancala_Sowing_Family,80a9b2029c9ff021,4e6a2370a89dfc51,Mancala_Sowing_Family|16|1433|55|1,0,0,False,-1
+DLP_GAME_196,Walak-Pussa,Mancala_Sowing_Family,ca1a0df169e7f5ed,a83dc8e7436ce6fa,Mancala_Sowing_Family|16|1891|54|1,5,4,False,-1
+DLP_GAME_197,Kotu Baendum,Mancala_Sowing_Family,b504c884a0f1bc5f,2aad232682fbdc52,Mancala_Sowing_Family|16|1857|55|1,3,2,False,-1
+DLP_GAME_198,Daramuti,Mancala_Sowing_Family,dbd6f2b8736dd74c,e6a7325db42750db,Mancala_Sowing_Family|16|1255|54|1,0,9,False,-1
+DLP_GAME_199,Meusueb,Mancala_Sowing_Family,7ac908641b09fa07,ff13b185a768043f,Mancala_Sowing_Family|14|163|32|1,3,4,True,3
+DLP_GAME_200,Galatjang,Mancala_Sowing_Family,6f173eb27adfca2b,72fbaa97f4e13808,Mancala_Sowing_Family|14|527|46|1,8,2,True,3
+DLP_GAME_201,Sonka,Mancala_Sowing_Family,f40b9473be19ce3b,33112f4441e3dc64,Mancala_Sowing_Family|12|269|38|1,6,9,False,-1
+DLP_GAME_202,Main Chongkak,Mancala_Sowing_Family,a7fc60e8eab1e3ab,0cdf43bb5fbd8140,Mancala_Sowing_Family|14|502|47|1,9,1,False,-1
+DLP_GAME_205,J'odu,Mancala_Sowing_Family,d3f02149bf47b190,b357fb9895500b52,Mancala_Sowing_Family|14|159|31|1,0,1,False,-1
+DLP_GAME_207,Obridje,Mancala_Sowing_Family,b887df56d301c19b,7c031212c9a65bbd,Mancala_Sowing_Family|14|209|38|1,3,2,False,-1
+DLP_GAME_208,Whyo,Mancala_Sowing_Family,e1deedd3fa25295b,d061b3cf96df8b2e,Mancala_Sowing_Family|14|387|43|2,1,7,False,-1
+DLP_GAME_209,J'erin,Mancala_Sowing_Family,8cc2be80dda3b166,01430838d3bab08b,Mancala_Sowing_Family|12|537|48|1,4,2,False,-1
+DLP_GAME_210,Okwe (Nigeria),Mancala_Sowing_Family,765c9647b17062ab,33950f06265cd249,Mancala_Sowing_Family|20|387|42|1,8,2,False,-1
+DLP_GAME_211,Azigo,Mancala_Sowing_Family,a0f9575ed36834a3,f205645297552bc0,Mancala_Sowing_Family|40|469|39|1,8,9,False,-1
+DLP_GAME_212,Iyogh,Mancala_Sowing_Family,e33550e91df611d3,19b75db47864c0e7,Mancala_Sowing_Family|16|700|40|1,7,9,False,-1
+DLP_GAME_213,The Concentration Game,Mancala_Sowing_Family,1e40c0d09d301c1e,839589c9cfafd2a1,Mancala_Sowing_Family|12|455|36|1,0,9,False,-1
+DLP_GAME_214,Okwe (Achalla),Mancala_Sowing_Family,dea70f66fca56022,ddfa03b52b644197,Mancala_Sowing_Family|14|263|37|1,4,4,False,-1
+DLP_GAME_215,Ako Okwe,Mancala_Sowing_Family,1e2a5e2feac4040b,6f03b877d305210a,Mancala_Sowing_Family|12|317|33|1,6,1,False,-1
+DLP_GAME_216,Gifia,Mancala_Sowing_Family,7764c9fd02c1cb70,2156a7c3d50f6470,Mancala_Sowing_Family|10|869|46|1,1,9,False,-1
+DLP_GAME_218,Um el-Bagara,Mancala_Sowing_Family,edf94a3aeb6738ac,0438f0c3b62db690,Mancala_Sowing_Family|10|245|28|1,3,3,True,8
+DLP_GAME_219,Kara,Mancala_Sowing_Family,f4c660da4c661a4e,1a911e9b19e6b542,Mancala_Sowing_Family|8|154|29|1,0,9,True,3
+DLP_GAME_220,Leyla Gobale (Gabradarre),Mancala_Sowing_Family,838b58f9329435c0,ae572b08ee757985,Mancala_Sowing_Family|12|786|52|1,1,1,False,-1
+DLP_GAME_221,Leyla Gobale (Somaliland),Mancala_Sowing_Family,620aff49214a1454,1154ce85223a0163,Mancala_Sowing_Family|12|418|37|1,5,5,False,-1
+DLP_GAME_222,Bosh,Mancala_Sowing_Family,fdd604299e7ef6e8,fc19e6567d3bdd45,Mancala_Sowing_Family|10|433|43|1,8,6,True,0
+DLP_GAME_223,Um el Banat,Mancala_Sowing_Family,f6818c7520c0767a,7d57f306ec0683c9,Mancala_Sowing_Family|12|717|54|1,7,9,False,-1
+DLP_GAME_224,Kiuthi,Mancala_Sowing_Family,30bb7117d3de899e,826c7d745a56f749,Mancala_Sowing_Family|14|1995|52|1,7,1,False,-1
+DLP_GAME_226,Intotoi,Mancala_Sowing_Family,5d56e90e71fb0417,0578d8f78840af29,Mancala_Sowing_Family|24|420|36|1,5,9,True,9
+DLP_GAME_227,Kisolo,Mancala_Sowing_Family,99dde718570d6400,16ee25194da3b1e9,Mancala_Sowing_Family|28|506|38|1,0,4,False,-1
+DLP_GAME_228,French Wari,Mancala_Sowing_Family,184a8e7ba09a78ef,e4b12d92975157f9,Mancala_Sowing_Family|12|132|26|1,6,4,True,6
+DLP_GAME_229,English Wari (St. Lucia),Mancala_Sowing_Family,d454a4b7c4b83c76,7adb08bd2c264397,Mancala_Sowing_Family|14|172|32|1,9,5,False,-1
+DLP_GAME_230,Awari,Mancala_Sowing_Family,4d1c7d17a97f900f,bf6cafdfd639d7da,Mancala_Sowing_Family|12|153|31|1,6,7,True,4
+DLP_GAME_231,Adjiboto,Mancala_Sowing_Family,b92f58b67cbb81a2,0e3e1a71bf9b87ea,Mancala_Sowing_Family|10|260|37|1,3,4,False,-1
+DLP_GAME_233,Hus (Nama),Mancala_Sowing_Family,8bc7df3bdf7e80e7,92e8fe7c0fb7a066,Mancala_Sowing_Family|64|1063|38|1,6,6,False,-1
+DLP_GAME_234,Nchuwa,Mancala_Sowing_Family,9b21520b686c477a,bdf004881af826af,Mancala_Sowing_Family|24|409|36|1,1,8,True,2
+DLP_GAME_235,Chisolo,Mancala_Sowing_Family,bf990cb78734f547,b36f20d3a51c8387,Mancala_Sowing_Family|28|684|38|1,1,6,False,-1
+DLP_GAME_236,Spreta,Mancala_Sowing_Family,0b4835fdad00d27a,c9e4d0572fa7182d,Mancala_Sowing_Family|40|510|38|1,1,0,False,-1
+DLP_GAME_237,Tshuba,Mancala_Sowing_Family,33a2b7d48dfeb5ee,b3d4d0ca6ee8b6eb,Mancala_Sowing_Family|16|270|35|1,2,6,False,-1
+DLP_GAME_238,Pereauni,Mancala_Sowing_Family,102f42f2fce0a243,ddab75e0453b9590,Mancala_Sowing_Family|32|712|37|1,2,8,False,-1
+DLP_GAME_239,Choro (Acholi),Mancala_Sowing_Family,bff7875eb197c2f4,10deba87acafe04d,Mancala_Sowing_Family|32|821|42|1,1,0,False,-1
+DLP_GAME_240,Ikibuguzo (Opening 1),Mancala_Sowing_Family,44a6fa5a9a104310,8d156cff194e1e35,Mancala_Sowing_Family|32|694|36|1,5,6,False,-1
+DLP_GAME_241,Bao Ki Arabu (Zanzibar 1),Mancala_Sowing_Family,b754bbf0e718aa98,a4aea0ab601a4451,Mancala_Sowing_Family|32|375|33|1,5,2,False,-1
+DLP_GAME_242,Mweiso,Mancala_Sowing_Family,d73109128e338bd6,e0364724fdf98ea5,Mancala_Sowing_Family|32|704|38|1,3,7,False,-1
+DLP_GAME_243,Mweso,Mancala_Sowing_Family,396d24f4c284d06e,ba202a703270b3ac,Mancala_Sowing_Family|32|606|41|1,4,2,False,-1
+DLP_GAME_244,Choro (Lango),Mancala_Sowing_Family,0515d4e7323326fd,d4680668ee9404ec,Mancala_Sowing_Family|32|1345|42|1,8,8,False,-1
+DLP_GAME_245,Owela (Benguela),Mancala_Sowing_Family,e05dd15866579027,0b8cfbb37667ce62,Mancala_Sowing_Family|48|305|31|1,3,2,False,-1
+DLP_GAME_246,Muvalavala (Quioco),Mancala_Sowing_Family,1507b393c0679adc,2b34bdfa4f33589c,Mancala_Sowing_Family|24|321|32|1,6,6,False,-1
+DLP_GAME_247,Muvalavala (Luena),Mancala_Sowing_Family,792ef8b6f63c975a,d34e1f82655aeeaf,Mancala_Sowing_Family|24|370|35|1,4,7,False,-1
+DLP_GAME_248,Tchela,Mancala_Sowing_Family,71cb881ba1d7ae64,50024ec5af8e6697,Mancala_Sowing_Family|36|623|48|1,5,3,False,-1
+DLP_GAME_249,Quela,Mancala_Sowing_Family,899afa7823f2e28e,cec6b3af01bda5f4,Mancala_Sowing_Family|24|621|43|1,9,0,False,-1
+DLP_GAME_250,Quiela,Mancala_Sowing_Family,015489c1bf91cc88,c13977a660915613,Mancala_Sowing_Family|28|581|45|1,2,5,False,-1
+DLP_GAME_254,Katra Boaoaka,Mancala_Sowing_Family,7c74edca81d96d66,000b6a6138a23675,Mancala_Sowing_Family|32|536|36|1,9,0,False,-1
+DLP_GAME_255,Kubuguza,Mancala_Sowing_Family,9d57ed2997c74431,b5a02cd768c6a6cd,Mancala_Sowing_Family|32|484|33|1,5,7,False,-1
+DLP_GAME_256,Mangola,Mancala_Sowing_Family,0a58f7f4d68dd481,7ff17a6d75159b7b,Mancala_Sowing_Family|32|609|36|1,9,4,False,-1
+DLP_GAME_257,Mwambulula,Mancala_Sowing_Family,042c12f38e047890,1cae1339e6c5748d,Mancala_Sowing_Family|32|608|40|1,4,3,False,-1
+DLP_GAME_258,Mangala (Suez),Mancala_Sowing_Family,374dcaeb89a6e593,ca8209ceba175af8,Mancala_Sowing_Family|12|189|32|1,2,2,False,-1
+DLP_GAME_259,Kpo,Mancala_Sowing_Family,1c4f969d2ec61e39,9ee33914f1bcb836,Mancala_Sowing_Family|14|126|28|1,6,6,False,-1
+DLP_GAME_260,Wouri,Mancala_Sowing_Family,d3ac42a2a000a5cf,f746e4fcd1c972b5,Mancala_Sowing_Family|12|202|32|1,2,3,True,8
+DLP_GAME_261,Toguz Kumalak,Mancala_Sowing_Family,c52d97ce689cf63a,948f7dd15d4ff149,Mancala_Sowing_Family|20|330|38|1,9,1,True,9
+DLP_GAME_263,Mangala (Turkey),Mancala_Sowing_Family,e6e78079373d86c9,9a8f7f2775a5c552,Mancala_Sowing_Family|14|124|25|1,0,4,False,-1
+DLP_GAME_267,Khrour,Mancala_Sowing_Family,569f5d4397276167,5649322dc04da207,Mancala_Sowing_Family|4|404|41|1,1,4,False,-1
+DLP_GAME_268,Kay,Mancala_Sowing_Family,6fcf1284a46140e3,9e203c79a7a62c4f,Mancala_Sowing_Family|14|176|31|1,5,8,False,-1
+DLP_GAME_269,Papan Dakon,Mancala_Sowing_Family,0165fbfeafd2e5ac,dfe34100b94f15e6,Mancala_Sowing_Family|16|417|44|1,1,8,False,-1
+DLP_GAME_270,Hoyito,Mancala_Sowing_Family,b8895ebcac8203ee,5674074ae6b1ca21,Mancala_Sowing_Family|12|170|31|1,3,9,False,-1
+DLP_GAME_271,Shui Yen Ho-Shang,Hunt_Family,54ed25bb13a4215e,0662c3014eb8ec5a,Hunt_Family|29|117|26|2,8,4,True,6
+DLP_GAME_272,Chongka',Mancala_Sowing_Family,c1523284579d0b65,305b63ea01168085,Mancala_Sowing_Family|16|188|31|1,5,3,False,-1
+DLP_GAME_273,Shatranj ar-Rumiya,Chess_Chaturanga_Family,8a8a2a8eb1b2b0df,98191ca33a7c1c53,Chess_Chaturanga_Family|64|420|31|5,6,7,False,-1
+DLP_GAME_276,Hindustani Chess,Chess_Chaturanga_Family,1977309e42eb8add,cb0c7e8a58f78750,Chess_Chaturanga_Family|64|515|34|6,4,3,True,1
+DLP_GAME_277,Parsi Chess,Chess_Chaturanga_Family,be80f5147bc99bcd,ac8852a19223b189,Chess_Chaturanga_Family|64|279|35|4,5,4,True,5
+DLP_GAME_278,Rumi Shatranj,Chess_Chaturanga_Family,b0beef856021e554,4c30a8f366fd6a1f,Chess_Chaturanga_Family|64|291|30|3,5,5,True,4
+DLP_GAME_279,Main Chator,Chess_Chaturanga_Family,6285a028643f50db,bc9b1ed81933cf7b,Chess_Chaturanga_Family|64|449|32|4,0,0,False,-1
+DLP_GAME_280,Sittuyin,Chess_Chaturanga_Family,8634377c92f46c1e,33236a8b8602df94,Chess_Chaturanga_Family|64|669|42|2,7,7,True,7
+DLP_GAME_281,Mak Ruk,Chess_Chaturanga_Family,8de247d63ae96f1e,6b19b4a1148f902b,Chess_Chaturanga_Family|64|255|32|3,7,3,True,7
+DLP_GAME_282,Ouk Chatrang,Chess_Chaturanga_Family,7058dbae5d4890f0,7bf462a4b599e4bd,Chess_Chaturanga_Family|64|226|27|3,2,6,False,-1
+DLP_GAME_285,Tobi Shogi,Chess_Shogi_Family,6dcb468e0bb8a219,82b51642aab37be6,Chess_Shogi_Family|81|128|12|6,8,3,True,0
+DLP_GAME_286,Shatranj,Chess_Chaturanga_Family,045e5770df6ec02b,bfb552538c5fc73c,Chess_Chaturanga_Family|64|205|28|3,8,4,True,5
+DLP_GAME_288,Shatranj at-Tamma,Chess_Chaturanga_Family,8786f6906b9bd9fc,a712711168a625ca,Chess_Chaturanga_Family|100|248|28|3,1,7,True,0
+DLP_GAME_291,Shatranj al-Husun,Chess_Chaturanga_Family,be65b683c4092c30,a3ca87325af80ec4,Chess_Chaturanga_Family|104|303|31|3,3,9,True,6
+DLP_GAME_292,Grande Acedrex,Chess_Chaturanga_Family,8dfaa7a0387fe577,b4762e44f26b0584,Chess_Chaturanga_Family|144|693|33|6,3,3,False,-1
+DLP_GAME_295,Shatranj Diwana Shah,Chess_Chaturanga_Family,32531290ade1a31f,6c12ef8662490c6f,Chess_Chaturanga_Family|64|371|33|6,9,1,False,-1
+DLP_GAME_296,Shatr ikh Padan,Chess_Chaturanga_Family,30d853fe39fdf7b9,958551d51e208680,Chess_Chaturanga_Family|64|65|13|0,3,6,False,-1
+DLP_GAME_298,Shodra,Chess_Chaturanga_Family,a253a6ff2f00ae7a,d64b0b98ddc2b505,Chess_Chaturanga_Family|64|248|33|3,0,2,True,6
+DLP_GAME_299,Saxun,Chess_Chaturanga_Family,9dfa30ad404cf708,e93cdb223b11d5fc,Chess_Chaturanga_Family|64|131|12|0,6,9,True,2
+DLP_GAME_302,Makonn,Mancala_Sowing_Family,31622ef0ff139901,81710dcc4abd2f0e,Mancala_Sowing_Family|40|363|41|1,2,6,False,-1
+DLP_GAME_318,Komikan,Hunt_Family,22d906b958ef871e,0c44b43d3be85db7,Hunt_Family|38|227|24|2,7,7,False,-1
+DLP_GAME_319,Abalala'e,Mancala_Sowing_Family,e6fe2943d073e4b4,4ccdc07af73db424,Mancala_Sowing_Family|18|388|36|1,6,2,False,-1
+DLP_GAME_320,Gabata (Aksum),Mancala_Sowing_Family,ed7057c78d24544b,8c97568e1c76bd1e,Mancala_Sowing_Family|18|752|55|1,4,7,False,-1
+DLP_GAME_321,Selus,Mancala_Sowing_Family,245b2c516b0efe4a,8748f8869582cd95,Mancala_Sowing_Family|18|1023|39|1,4,0,False,-1
+DLP_GAME_322,Gabata (Ansaba),Mancala_Sowing_Family,0aa046805ce79d7b,3242d8c246681dea,Mancala_Sowing_Family|12|584|45|1,9,4,False,-1
+DLP_GAME_323,Mewelad,Mancala_Sowing_Family,a89dcd874c9616d1,8ad6d877c28c0d34,Mancala_Sowing_Family|12|517|51|1,6,5,False,-1
+DLP_GAME_325,Bechi,Mancala_Sowing_Family,af1fbb9386c5d1a1,a1f0d0c7cf9b4774,Mancala_Sowing_Family|8|1504|41|1,1,8,False,-1
+DLP_GAME_326,Andada,Mancala_Sowing_Family,774d84cb802a73e6,bf0fec608ea5e11b,Mancala_Sowing_Family|24|270|35|1,5,4,True,3
+DLP_GAME_327,Qelat (Beni Amir-Mensa),Mancala_Sowing_Family,f9f7b20a7fffaae8,d45d3395a39de93e,Mancala_Sowing_Family|12|273|30|1,7,0,False,-1
+DLP_GAME_328,Wa'ache Waledat,Mancala_Sowing_Family,513f6acd1fcae896,dde5f1d9af44fe41,Mancala_Sowing_Family|12|456|36|1,3,0,False,-1
+DLP_GAME_329,Selus (Massawa),Mancala_Sowing_Family,86d9461dbf0719ff,f9d64ffc2374e748,Mancala_Sowing_Family|18|626|51|1,4,4,False,-1
+DLP_GAME_330,Rab'e,Mancala_Sowing_Family,0fc146a3daacff8a,b9f8f4cd0f65af8f,Mancala_Sowing_Family|18|644|49|1,3,5,False,-1
+DLP_GAME_331,Gabata (Adegrat),Mancala_Sowing_Family,e48897785ce14e5b,222bf8a09e2f3290,Mancala_Sowing_Family|12|431|46|1,4,7,False,-1
+DLP_GAME_333,Gabata (Wuqro),Mancala_Sowing_Family,8eb5b89ca41e4345,001a2c887883b2b2,Mancala_Sowing_Family|12|738|50|1,9,0,False,-1
+DLP_GAME_338,Hufesay,Mancala_Sowing_Family,bdd8924f41f37ecb,293a10ccc5c42780,Mancala_Sowing_Family|12|610|47|1,2,6,False,-1
+DLP_GAME_339,Tapata,Mancala_Sowing_Family,ff3e43f7e78521fc,1b0be297d10d7cea,Mancala_Sowing_Family|24|295|41|1,1,5,True,4
+DLP_GAME_340,Lam Waladach,Mancala_Sowing_Family,f621ee704662c288,3a190b279b215660,Mancala_Sowing_Family|12|450|49|1,5,8,False,-1
+DLP_GAME_342,Lamosh,Mancala_Sowing_Family,cac8e9763217d016,384a3c8cf5bd0465,Mancala_Sowing_Family|12|590|52|1,0,5,False,-1
+DLP_GAME_343,Gabata (Oromo),Mancala_Sowing_Family,9b8961a86e6ef291,a4b582e407c524e1,Mancala_Sowing_Family|12|381|39|1,6,3,False,-1
+DLP_GAME_346,Dabuda,Mancala_Sowing_Family,e8108c637863d47e,3243ef645fb06b1e,Mancala_Sowing_Family|20|311|31|1,0,0,False,-1
+DLP_GAME_347,Fergen Gobale,Mancala_Sowing_Family,c84849cb766147cb,cacf25ac8636a808,Mancala_Sowing_Family|14|1328|55|1,3,8,False,-1
+DLP_GAME_348,Leyla,Mancala_Sowing_Family,ec4f56d1a301b4de,d856b4de129aa28c,Mancala_Sowing_Family|12|635|45|1,2,7,False,-1
+DLP_GAME_350,Rio Kadalis,Mancala_Sowing_Family,fc98d1c453528453,8ad6d877c28c0d34,Mancala_Sowing_Family|12|517|51|1,6,5,False,-1
+DLP_GAME_351,I Pere,Mancala_Sowing_Family,02b2ac66a531afa4,e95b16ecb71280b4,Mancala_Sowing_Family|10|281|38|1,7,5,False,-1
+DLP_GAME_352,Nsumbi,Mancala_Sowing_Family,e04c72cd88d22235,dc2b856d387ace88,Mancala_Sowing_Family|32|285|33|1,9,5,False,-1
+DLP_GAME_353,Bao Kiswahili (East Africa),Mancala_Sowing_Family,83796adc86eb6a76,cebeebdc52386719,Mancala_Sowing_Family|32|2696|48|1,8,3,False,-1
+DLP_GAME_354,Tablut,War_Custodial_Tafl_Family,a8a6f9a61d8eef15,9411c5f0a77f9fd0,War_Custodial_Tafl_Family|81|345|37|3,8,4,False,-1
+DLP_GAME_355,Bao Ki Arabu (Zanzibar 2),Mancala_Sowing_Family,a0b26132008514e3,c61513e9d18bd7b0,Mancala_Sowing_Family|32|221|31|1,7,1,False,-1
+DLP_GAME_356,Hus (Damara),Mancala_Sowing_Family,1ef08dbdafa22c8d,15909b6b0fa710f3,Mancala_Sowing_Family|48|306|33|1,8,3,False,-1
+DLP_GAME_357,Isolo,Mancala_Sowing_Family,a03edb1004fec087,90d42345a905ed25,Mancala_Sowing_Family|32|734|44|1,9,9,False,-1
+DLP_GAME_358,Gundru,War_Custodial_Tafl_Family,1f8a045ff06fce7e,3507716eccd0f1c0,War_Custodial_Tafl_Family|81|146|34|1,2,3,True,0
+DLP_GAME_359,Mbelele,Mancala_Sowing_Family,06148b40f969f393,8219cf19917a75b0,Mancala_Sowing_Family|36|807|42|1,5,4,False,-1
+DLP_GAME_360,Deka,Mancala_Sowing_Family,e5c5a56356ff4243,22bd9da0039229c9,Mancala_Sowing_Family|13|297|40|1,6,2,False,-1
+DLP_GAME_361,Alea Evangelii,War_Custodial_Tafl_Family,43df3490b634eb65,372c8445641d82fe,War_Custodial_Tafl_Family|361|356|33|3,7,7,False,-1
+DLP_GAME_363,Brandub,War_Custodial_Tafl_Family,a0902fb4963eb236,f4eb7533e26b234e,War_Custodial_Tafl_Family|49|314|34|3,9,8,False,-1
+DLP_GAME_364,Cercar La Liebre,Hunt_Family,bb593db25a9b3b01,8a7879f4b9bd34ea,Hunt_Family|25|69|17|2,1,5,False,-1
+DLP_GAME_365,Dra,Space_Line_Alignment_Family,7809c0b8523de4df,91b90195fc92d66f,Space_Line_Alignment_Family|30|86|23|1,3,7,True,8
+DLP_GAME_366,Felli,War_Leaping_Draughts_Alquerque_Family,6a0f3c98251efbce,109bc7aa5670bc88,War_Leaping_Draughts_Alquerque_Family|13|219|19|2,9,4,False,-1
+DLP_GAME_367,O-Pat-Kono,Race_Family,26afce39d75665b0,7bce4d2b67bf04aa,Race_Family|25|78|15|1,1,1,True,4
+DLP_GAME_368,Jeu Militaire,Hunt_Family,9154b4a2f7c7a334,ff8d73f2392e637c,Hunt_Family|11|105|20|2,7,3,False,-1
+DLP_GAME_371,Hat Diviyan Keliya,Hunt_Family,3a617ef9bc7a2c4f,79d9840302bd6b1b,Hunt_Family|10|89|21|2,5,2,True,1
+DLP_GAME_374,Ko-app-paw-na,Hunt_Family,9f1ede5487a8d139,b294374c6690fef5,Hunt_Family|25|104|22|2,9,8,True,4
+DLP_GAME_376,Merimueng-rimueng-do,Hunt_Family,fa45791525ed8cc0,10722b7de5d56ce7,Hunt_Family|23|156|26|2,8,6,True,4
+DLP_GAME_377,Pon Chochotl,Hunt_Family,e581b0ee95072601,b66639eca5550285,Hunt_Family|25|72|17|2,6,6,False,-1
+DLP_GAME_379,Demala Diviyan Keliya,Hunt_Family,fa25f5780cb9a930,21c6bbd06802b565,Hunt_Family|23|139|26|2,2,5,True,9
+DLP_GAME_381,Coyote,Hunt_Family,9332175d6324e525,4891f30fb7d5f295,Hunt_Family|25|76|19|2,0,8,False,-1
+DLP_GAME_383,Gol Ekuish,War_Leaping_Draughts_Alquerque_Family,ac60bfb9bf3ec6e0,404b96f26cd9df44,War_Leaping_Draughts_Alquerque_Family|43|88|14|1,8,3,True,2
+DLP_GAME_386,Pong Hau K'i,Space_Blocking_Family,42146d88cb2df74d,9291c67465d6a1ce,Space_Blocking_Family|5|72|14|1,4,8,False,-1
+DLP_GAME_387,Tawlbwrdd,War_Custodial_Tafl_Family,7136a5f39edc03eb,7ab85929b69c6848,War_Custodial_Tafl_Family|121|259|31|3,7,1,False,-1
+DLP_GAME_392,Picaria,Space_Line_Alignment_Family,60b2328d3cac6091,b814867705225f75,Space_Line_Alignment_Family|9|67|19|1,1,6,False,-1
+DLP_GAME_394,Fox and Geese,Hunt_Family,0fd6d85386e241e2,0782a167ae574804,Hunt_Family|33|96|21|2,9,9,False,-1
+DLP_GAME_395,Li'b al-'Aqil,Mancala_Sowing_Family,2896e89b59b32139,565ccfbff523ff9f,Mancala_Sowing_Family|12|526|49|1,2,1,False,-1
+DLP_GAME_398,Kharbaga,War_Leaping_Draughts_Alquerque_Family,7d6f203d34271fd9,f412cbcf733a4cd0,War_Leaping_Draughts_Alquerque_Family|41|86|19|2,6,2,True,4
+DLP_GAME_404,Yovodji,Mancala_Sowing_Family,3e69ac5ab4e1df0b,e7446b643642877e,Mancala_Sowing_Family|12|244|30|1,2,6,True,0
+DLP_GAME_405,Enindji,Mancala_Sowing_Family,cbe688916a9ef071,1cf911e1e59145d6,Mancala_Sowing_Family|14|174|31|1,6,7,False,-1
+DLP_GAME_406,Fondji,Mancala_Sowing_Family,8e043b671ce0b00f,34f2cbf732c9a734,Mancala_Sowing_Family|14|183|32|1,1,0,False,-1
+DLP_GAME_407,Woli,Mancala_Sowing_Family,1fafa990776cccfb,738fd39c88963bd6,Mancala_Sowing_Family|12|175|30|1,3,0,True,6
+DLP_GAME_409,Foji,Mancala_Sowing_Family,4d5a397c166b5994,c03e7e90364ce16d,Mancala_Sowing_Family|12|260|29|1,0,8,False,-1
+DLP_GAME_410,Kapana Bona,Mancala_Sowing_Family,b1a28bc5eebfae79,259223bbfc034254,Mancala_Sowing_Family|6|141|28|1,1,0,True,4
+DLP_GAME_411,Oure Ngat,Mancala_Sowing_Family,8fad9ce0a6c5bc5b,f2d3f6da9a9dc81c,Mancala_Sowing_Family|8|131|28|1,4,7,True,2
+DLP_GAME_412,Wore,Mancala_Sowing_Family,db19153a9e4ee1e1,b503297b32ea41e8,Mancala_Sowing_Family|8|127|26|1,4,6,True,5
+DLP_GAME_413,Namudilakunze,Mancala_Sowing_Family,626d509b0ee4130f,79c99c89a91d570d,Mancala_Sowing_Family|28|468|42|1,4,3,False,-1
+DLP_GAME_415,Mawkar Katiya,Mancala_Sowing_Family,8194f9b5bcdda1ad,401de070e339550f,Mancala_Sowing_Family|14|854|53|1,7,7,False,-1
+DLP_GAME_416,Kanji Guti,Mancala_Sowing_Family,ec06aa251689fd4b,de0d0c86b8d8c450,Mancala_Sowing_Family|14|173|30|1,5,6,True,4
+DLP_GAME_417,Motiq,Mancala_Sowing_Family,8eaa4e14a393d17b,766eb7c2777c131b,Mancala_Sowing_Family|14|406|42|1,8,9,False,-1
+DLP_GAME_418,O An Quan,Mancala_Sowing_Family,bd53da731b2cd386,b0fac7af8af32611,Mancala_Sowing_Family|12|2221|60|2,5,5,False,-1
+DLP_GAME_419,Katra,Mancala_Sowing_Family,0bc2b24c18906810,a50e96630eb82fbf,Mancala_Sowing_Family|32|460|33|1,7,6,False,-1
+DLP_GAME_420,Vai Lung Thlan,Mancala_Sowing_Family,d5900dcc92151b7f,da34f57b87dce665,Mancala_Sowing_Family|12|109|25|1,5,1,True,9
+DLP_GAME_421,Unnee Tugalluulax,Mancala_Sowing_Family,75886c7b044fdee1,2676acaebc1061b5,Mancala_Sowing_Family|12|113|27|1,5,2,False,-1
+DLP_GAME_422,Bay Khom,Mancala_Sowing_Family,6de67de27a59eb32,755574ac2c13342c,Mancala_Sowing_Family|10|882|45|1,5,0,False,-1
+DLP_GAME_423,Waurie,Mancala_Sowing_Family,4bd94e4f4da36af4,2c1cd436832d76dd,Mancala_Sowing_Family|14|128|30|1,8,7,True,0
+DLP_GAME_438,Manzhouqi,Chess_Xiangqi_Family,f853fe1e2d0d4282,af9d775f960d3376,Chess_Xiangqi_Family|90|350|32|7,3,6,True,0
+DLP_GAME_449,Taikyoku Shogi,Chess_Shogi_Family,a4de3fc912525f38,694e7baec34f9d31,Chess_Shogi_Family|1296|21076|44|299,1,0,True,2
+DLP_GAME_450,Janggi,Chess_Xiangqi_Family,a76f9c06e995330f,cfee5ba18ad1e08c,Chess_Xiangqi_Family|90|554|39|9,0,8,True,2
+DLP_GAME_453,Kaooa,Hunt_Family,b5ba8159c44a3523,b80559b4718d4768,Hunt_Family|10|82|18|2,0,1,True,7
+DLP_GAME_475,Frisian Draughts,War_Leaping_Draughts_Alquerque_Family,f5541e348169460c,83059327718e5a87,War_Leaping_Draughts_Alquerque_Family|100|1235|48|3,9,6,False,-1
+DLP_GAME_507,Hyvn aetter Hare,Hunt_Family,641d574c3959f015,e080b590e7316a55,Hunt_Family|13|101|25|2,5,8,True,9
+DLP_GAME_532,Jekab,War_Leaping_Draughts_Alquerque_Family,4cf2d84279472959,a909bf23b873e43f,War_Leaping_Draughts_Alquerque_Family|64|184|20|2,6,0,True,2
+DLP_GAME_552,Bagh Guti,Hunt_Family,58154fb2071934a0,4f2fe2fd7e167371,Hunt_Family|25|144|18|2,2,1,False,-1
+DLP_GAME_561,Awagagae,Mancala_Sowing_Family,6b717b687276e90f,0c732f9053825f6b,Mancala_Sowing_Family|12|648|45|1,8,8,False,-1
+DLP_GAME_606,Tre Guti,War_Leaping_Draughts_Alquerque_Family,2f0222d6ba9c607a,dfd54211d2194f8a,War_Leaping_Draughts_Alquerque_Family|9|70|20|1,0,1,True,8
+DLP_GAME_607,Sher Bakar,Hunt_Family,7e9d072ecc0badf5,2257ea56088f9b6f,Hunt_Family|25|118|18|2,5,0,True,1
+DLP_GAME_608,Khutka Boia,Mancala_Sowing_Family,171194b5575465ba,2300733047a2de30,Mancala_Sowing_Family|10|780|50|1,7,8,False,-1
+DLP_GAME_609,Bouge Shodra,Hunt_Family,1d31167e3c0de59e,ff7e3537c642a7ea,Hunt_Family|35|109|26|2,5,0,True,4
+DLP_GAME_610,Tugul Shodra,Space_Blocking_Family,ed4f1b218af037d3,f3252c419b08108a,Space_Blocking_Family|9|59|13|1,5,3,True,3
+DLP_GAME_612,Bara Guti,War_Leaping_Draughts_Alquerque_Family,001ef67c87b04fbc,e2482fde44368757,War_Leaping_Draughts_Alquerque_Family|25|39|9|1,0,4,True,3
+DLP_GAME_614,Musinaykahwhanmetowaywin,Hunt_Family,348c1cac7a3b0350,6502c9c69e39faab,Hunt_Family|33|74|17|2,3,5,True,0
+DLP_GAME_615,Ahtarah Guti,War_Leaping_Draughts_Alquerque_Family,e3e0a8ddeb393280,df0b27d2a0939277,War_Leaping_Draughts_Alquerque_Family|37|100|15|1,7,7,True,6
+DLP_GAME_616,Sujjua,Space_Line_Alignment_Family,aa1acd339e2006a7,f41dc8bad98f09f0,Space_Line_Alignment_Family|24|59|18|1,7,1,True,5
+DLP_GAME_629,Alquerque de Tres,Space_Line_Alignment_Family,247998d056cab211,962d474218db82a9,Space_Line_Alignment_Family|9|47|15|1,1,1,True,0
+DLP_GAME_631,Nerenchi Keliya,Space_Line_Alignment_Family,52bc2a94165f97c4,0d331786eac15ac4,Space_Line_Alignment_Family|24|113|25|1,1,4,True,9
+DLP_GAME_632,Niranchy,Space_Line_Alignment_Family,a33fade23acc6e60,6bc444e732812165,Space_Line_Alignment_Family|24|88|23|1,8,2,True,8
+DLP_GAME_633,Koti Keliya,Hunt_Family,ef34b8a43fabec94,136e7649c9a708b5,Hunt_Family|144|142|34|2,6,9,True,6
+DLP_GAME_634,Shatren,Chess_Chaturanga_Family,4f779240117c6883,4faca70797e559af,Chess_Chaturanga_Family|64|336|27|5,4,7,True,7
+DLP_GAME_635,Chonka,Mancala_Sowing_Family,af0c1e4959d5b968,5b93a81bb058257a,Mancala_Sowing_Family|16|192|34|1,1,5,False,-1
+DLP_GAME_643,Merimueng-rimueng,Hunt_Family,6b69be5fd0cd6bd5,3cc05e4efd1d2ccc,Hunt_Family|37|163|33|2,0,2,True,7
+DLP_GAME_644,Meurimueng-rimueng Peuet Ploh,War_Leaping_Draughts_Alquerque_Family,21200e9ec62dd96c,7b0f666cbe57841b,War_Leaping_Draughts_Alquerque_Family|81|48|11|1,0,7,True,3
+DLP_GAME_654,Bagh Batti,Hunt_Family,e49132292c51836e,2da39ee2a2d5c361,Hunt_Family|25|79|14|2,1,9,True,2
+DLP_GAME_658,Haretavl,Hunt_Family,b93065e38ae684d3,d91195e3831f1cd7,Hunt_Family|11|84|20|2,4,6,True,8
+DLP_GAME_659,Weiqi,Space_Territory_Go_Family,c94097c877ba7129,4b172250d7673a57,Space_Territory_Go_Family|361|82|23|1,3,8,True,3
+DLP_GAME_660,T'uk T'uk,Space_Blocking_Family,8587606d4110ebf5,71883f5c0073e8c8,Space_Blocking_Family|36|48|14|1,5,7,False,-1
+DLP_GAME_661,Kharberg,War_Leaping_Draughts_Alquerque_Family,a1a7d3fbc2d5fd61,c6316273c7d195fe,War_Leaping_Draughts_Alquerque_Family|25|303|28|2,8,2,True,9
+DLP_GAME_662,Tauru,Space_Line_Alignment_Family,36a39d9eb0671450,1cb2bd838c467dc1,Space_Line_Alignment_Family|30|91|22|1,5,8,True,7
+DLP_GAME_663,Bolotudu,Space_Line_Alignment_Family,903b90bbbcd65a28,3faea616d7eb6aa8,Space_Line_Alignment_Family|36|92|22|1,6,0,True,1
+DLP_GAME_664,T'oki,War_Leaping_Draughts_Alquerque_Family,84bacdd15fe358de,a98e6e34ac02cacd,War_Leaping_Draughts_Alquerque_Family|25|118|29|1,8,7,False,-1
+DLP_GAME_665,Laram Wali,War_Leaping_Draughts_Alquerque_Family,12a5568986f1c746,dd784c1d00d18216,War_Leaping_Draughts_Alquerque_Family|45|121|29|1,1,4,True,3
+DLP_GAME_666,Yote,War_Leaping_Draughts_Alquerque_Family,172a932a7eda273e,823d45b8646c2b09,War_Leaping_Draughts_Alquerque_Family|25|75|22|1,6,9,True,9
+DLP_GAME_667,Wure Dune,Space_Line_Alignment_Family,e1c36404ec2b755f,7c968ef5386c96d0,Space_Line_Alignment_Family|9|63|17|1,6,2,True,5
+DLP_GAME_668,Koro,Mancala_Sowing_Family,ac58068b65757ccf,e062383e2b13a38e,Mancala_Sowing_Family|12|252|35|1,4,7,False,-1
+DLP_GAME_671,Shah,Space_Line_Alignment_Family,d6fcc3a1a685ee9f,e4b0a46b56345407,Space_Line_Alignment_Family|24|339|41|5,5,0,False,-1
+DLP_GAME_672,Koruboddo,War_Leaping_Draughts_Alquerque_Family,42e8a00a0a32885b,bc1eecb013cd5592,War_Leaping_Draughts_Alquerque_Family|25|87|17|1,8,1,True,1
+DLP_GAME_673,Djara-Badakh,Space_Line_Alignment_Family,4c9440ad07a57f28,4dbb9ec83367dd5c,Space_Line_Alignment_Family|9|66|19|1,8,4,True,5
+DLP_GAME_676,Um el Tuweisat,Mancala_Sowing_Family,43511bd36fde4a36,7a9352b018c8ea33,Mancala_Sowing_Family|6|359|32|1,6,2,True,2
+DLP_GAME_677,La'b Akila,Mancala_Sowing_Family,f6f2f62c286455cb,5d24ce5a1f5c9f3a,Mancala_Sowing_Family|14|178|29|1,5,9,False,-1
+DLP_GAME_685,Gala,Hunt_Family,ef545d6091937db5,4ec26b2f40da7da5,Hunt_Family|25|176|34|1,1,2,True,6
+DLP_GAME_686,Satoel,War_Leaping_Draughts_Alquerque_Family,960ac650b523414c,ad820b347409b59d,War_Leaping_Draughts_Alquerque_Family|93|111|26|1,8,0,True,7
+DLP_GAME_687,Rimoe,Hunt_Family,b3bee004d0290ba4,6cf152ffa6d50b50,Hunt_Family|37|133|28|2,1,1,False,-1
+DLP_GAME_692,Natt Klab ash-Shawk,War_Leaping_Draughts_Alquerque_Family,6029c0c5447e9281,431629cf4e6739c1,War_Leaping_Draughts_Alquerque_Family|25|71|16|1,2,8,True,5
+DLP_GAME_693,Chatur,Chess_Chaturanga_Family,d210b38cdbe00686,a0da68411865a2ff,Chess_Chaturanga_Family|64|419|35|3,0,6,False,-1
+DLP_GAME_696,Refskak,Hunt_Family,d646ecbe9b38eaa6,a06f3e84f5e14d52,Hunt_Family|33|67|15|2,9,4,True,4
+DLP_GAME_697,Mylna,Space_Line_Alignment_Family,44d8d174353ac1e6,05c9637947d71f92,Space_Line_Alignment_Family|24|95|20|1,6,7,True,4
+DLP_GAME_701,Currierspiel,Chess_Chaturanga_Family,6581389409f20fc5,25e0003bce7fc184,Chess_Chaturanga_Family|96|310|34|3,3,9,True,5
+DLP_GAME_742,Main Tapak Empat,Hunt_Family,458a54911864b912,aaba1600edf602ed,Hunt_Family|25|80|19|2,2,0,True,4
+DLP_GAME_745,Dama (Philippines),War_Leaping_Draughts_Alquerque_Family,dd221597716206b6,03ddc1faa359b46e,War_Leaping_Draughts_Alquerque_Family|32|212|18|0,1,6,False,-1
+DLP_GAME_746,Moo,War_Leaping_Draughts_Alquerque_Family,4472461baf3abed7,762a34278f777ed8,War_Leaping_Draughts_Alquerque_Family|64|490|25|0,7,9,True,8
+DLP_GAME_747,Jeu de Renard,Hunt_Family,36b039a65d9559b5,48522334761017a8,Hunt_Family|64|99|23|2,7,8,True,9
+DLP_GAME_748,Jeu de Renard (Two Foxes),Hunt_Family,cdc335b7a8252805,4f461af5ba6b7ba7,Hunt_Family|64|159|30|2,3,6,False,-1
+DLP_GAME_749,Damas,War_Leaping_Draughts_Alquerque_Family,14534b19cf54c34a,02d7d49a72af0f39,War_Leaping_Draughts_Alquerque_Family|64|397|25|3,9,8,True,6
+DLP_GAME_750,Dama (Italy),War_Leaping_Draughts_Alquerque_Family,d46cb9c2bf4d2447,6862b36c8bba243e,War_Leaping_Draughts_Alquerque_Family|64|146|16|0,8,7,False,-1
+DLP_GAME_752,Pleasant Draughts,War_Leaping_Draughts_Alquerque_Family,bbc03cc529a65113,dcaeb9a7e0f76cab,War_Leaping_Draughts_Alquerque_Family|64|133|14|0,0,3,True,2
+DLP_GAME_753,Shashki,War_Leaping_Draughts_Alquerque_Family,c2b58f36f499203b,235848f106ac2b2f,War_Leaping_Draughts_Alquerque_Family|64|319|25|2,8,6,True,2
+DLP_GAME_754,The Babylonian,War_Leaping_Draughts_Alquerque_Family,79a5588b9b5215e8,df7e137e10700e70,War_Leaping_Draughts_Alquerque_Family|100|265|27|1,9,9,True,7
+DLP_GAME_755,Diagonal Draughts,War_Leaping_Draughts_Alquerque_Family,77302afe31e9a647,33102affb9e0f752,War_Leaping_Draughts_Alquerque_Family|100|184|22|0,5,8,True,6
+DLP_GAME_757,Maleys,War_Leaping_Draughts_Alquerque_Family,3a2691030c4cc830,1e5386a01f6756f2,War_Leaping_Draughts_Alquerque_Family|100|704|22|0,7,1,True,8
+DLP_GAME_760,Unnamed Dutch Draughts Game,War_Leaping_Draughts_Alquerque_Family,a61207ea36e58353,430566305adf1499,War_Leaping_Draughts_Alquerque_Family|100|457|31|1,1,0,True,4
+DLP_GAME_761,Coc-Inbert,War_Leaping_Draughts_Alquerque_Family,258e222231425012,3dc91103c57722ee,War_Leaping_Draughts_Alquerque_Family|64|156|18|0,5,9,True,0
+DLP_GAME_767,Sher Bakr,Hunt_Family,850637c84e0dd135,1112ad684214c6ec,Hunt_Family|7|204|30|2,2,0,True,5
+DLP_GAME_768,Bagh Bandi,Hunt_Family,d95752457192910c,39be67139d74240e,Hunt_Family|37|187|26|2,4,3,True,4
+DLP_GAME_769,Ram Tir,War_Leaping_Draughts_Alquerque_Family,62977e2a56ffd63b,3ad802fe2c4287a7,War_Leaping_Draughts_Alquerque_Family|81|173|18|1,8,4,True,6
+DLP_GAME_770,Pam Pait,War_Leaping_Draughts_Alquerque_Family,1e29ecfd8dcff430,b1ae1cf943d73e4f,War_Leaping_Draughts_Alquerque_Family|31|101|17|1,7,5,True,2
+DLP_GAME_771,Bam Blang Beh Khla,Hunt_Family,d5ff94ad8aceed72,54f7ade5087406ba,Hunt_Family|10|113|20|2,0,9,True,1
+DLP_GAME_773,Tule Paid,Space_Line_Alignment_Family,8f664277ee86a68a,548355ff1e400696,Space_Line_Alignment_Family|24|91|22|1,9,6,True,0
+DLP_GAME_774,Mughal Pathan,War_Leaping_Draughts_Alquerque_Family,4e598e9dc45f7fe2,03e09c7d394dfbae,War_Leaping_Draughts_Alquerque_Family|61|175|23|1,2,1,True,7
+DLP_GAME_775,Kaua Dorki,War_Leaping_Draughts_Alquerque_Family,96332f7215d27113,ebbb3ccd01168aa7,War_Leaping_Draughts_Alquerque_Family|17|97|21|1,8,1,True,3
+DLP_GAME_776,Challis Ghutia,War_Leaping_Draughts_Alquerque_Family,8caec7eb7f561934,a3dc403cd05a97f3,War_Leaping_Draughts_Alquerque_Family|81|86|18|1,4,9,True,7
+DLP_GAME_777,Tuk Tak,Space_Line_Alignment_Family,3112ceb67d03fd80,87ba4dcc6c2e770f,Space_Line_Alignment_Family|9|63|19|1,5,3,True,2
+DLP_GAME_778,Bara Guti (Bihar),War_Leaping_Draughts_Alquerque_Family,b87dd7b64abe15df,b72d494ff214f6c7,War_Leaping_Draughts_Alquerque_Family|25|65|14|1,7,6,False,-1
+DLP_GAME_779,Bagha Guti,Hunt_Family,ca653f5ed52f6a84,898e2c945df77328,Hunt_Family|25|84|19|2,8,2,True,3
+DLP_GAME_780,Bis Gutiya,War_Leaping_Draughts_Alquerque_Family,6cdaa7e5ebdb0c82,5299f59893305586,War_Leaping_Draughts_Alquerque_Family|41|42|11|1,7,1,True,8
+DLP_GAME_781,Challis Ghutia (Titagarh),War_Leaping_Draughts_Alquerque_Family,40dd93ad8edf041e,2ffcc8b75e812009,War_Leaping_Draughts_Alquerque_Family|81|75|14|1,4,8,False,-1
+DLP_GAME_782,Orissa Tiger Game (Four Tigers),Hunt_Family,7aaa15ed15807dae,38d2a18fc0ac4d25,Hunt_Family|25|104|23|2,2,9,False,-1
+DLP_GAME_783,Orissa Tiger Game (One Tiger),Hunt_Family,c486285c37710b6b,a7ef21056e49eb9d,Hunt_Family|31|69|16|2,4,7,False,-1
+DLP_GAME_784,Kulaochal,Hunt_Family,3a1923071bbbc8b5,81a74a986ad43a5a,Hunt_Family|25|65|14|2,3,4,True,8
+DLP_GAME_787,Do Guti,Space_Blocking_Family,ffb96bddc3dafe0e,f0cfdc6a962a3fdf,Space_Blocking_Family|5|88|20|1,5,1,True,7
+DLP_GAME_789,Omangunta Peeta,Mancala_Sowing_Family,c3fe2695ca43fc3e,3d3e5c5032311f36,Mancala_Sowing_Family|14|806|47|1,2,6,False,-1
+DLP_GAME_790,Sat Gol,Mancala_Sowing_Family,829c5e90749c513b,e114764f7f0765ab,Mancala_Sowing_Family|7|230|30|1,6,3,True,0
+DLP_GAME_791,Pachgarhwa,Mancala_Sowing_Family,526b0ef1ba315497,017ee4677c95ebdc,Mancala_Sowing_Family|10|175|28|1,5,2,True,4
+DLP_GAME_792,Nao Guti,Space_Line_Alignment_Family,62239971246c85e5,5b9dbfbd03550cea,Space_Line_Alignment_Family|24|89|20|1,2,3,True,4
+DLP_GAME_794,San-Noku-Narabe,Space_Line_Alignment_Family,7384fe4e5f8a5d48,d4ef5d3608fa7233,Space_Line_Alignment_Family|9|73|19|1,2,2,True,1
+DLP_GAME_795,Nine Holes,Space_Line_Alignment_Family,48379f5e854e991f,d4ef5d3608fa7233,Space_Line_Alignment_Family|9|73|19|1,2,2,True,1
+DLP_GAME_796,Epelle,Space_Line_Alignment_Family,07cec681cc4ce869,a2246ff3ea869191,Space_Line_Alignment_Family|9|66|16|1,7,9,True,2
+DLP_GAME_797,Six-Penny Madell,Space_Line_Alignment_Family,2fd1d81100e56508,46d99a7b05cdb13f,Space_Line_Alignment_Family|18|98|22|1,6,8,True,8
+DLP_GAME_798,Tapatan,Space_Line_Alignment_Family,472689f68cd006ca,a8ced62006b67416,Space_Line_Alignment_Family|9|62|17|1,0,0,True,0
+DLP_GAME_799,Liu Tsi,Space_Line_Alignment_Family,08387bf95b57c51e,a8ced62006b67416,Space_Line_Alignment_Family|9|62|17|1,0,0,True,0
+DLP_GAME_800,Akidada,Space_Line_Alignment_Family,b6e8bb560a18ab0a,f05c096d340733ba,Space_Line_Alignment_Family|9|81|22|1,4,1,True,6
+DLP_GAME_801,Fanorona Telo,Space_Line_Alignment_Family,e79258dcaad54631,a8ced62006b67416,Space_Line_Alignment_Family|9|62|17|1,0,0,True,0
+DLP_GAME_802,Driesticken,Space_Line_Alignment_Family,b0dee677553219fa,d4ef5d3608fa7233,Space_Line_Alignment_Family|9|73|19|1,2,2,True,1
+DLP_GAME_803,Sam K'i,Space_Line_Alignment_Family,717679bb7c6f37d3,38c138582a9e1256,Space_Line_Alignment_Family|24|259|33|3,1,9,False,-1
+DLP_GAME_804,Oumoul Kono,Space_Blocking_Family,7706c45837a8dcd6,fcf77be1d13d1e6f,Space_Blocking_Family|5|112|22|1,1,6,True,1
+DLP_GAME_805,Triodi,Space_Line_Alignment_Family,a21d0a3f5b697560,fdc92ae257e50b22,Space_Line_Alignment_Family|24|90|20|1,2,4,True,2
+DLP_GAME_806,Triodi (Diagonal),Space_Line_Alignment_Family,01c6e26adf948fe6,e4ace2aa30c53b8e,Space_Line_Alignment_Family|24|96|22|1,4,9,False,-1
+DLP_GAME_807,Marelle Triple,Space_Line_Alignment_Family,a459e615bcd5a404,419a9d09f5eceaaa,Space_Line_Alignment_Family|24|110|23|1,9,2,True,3
+DLP_GAME_811,Lam Pusri,War_Leaping_Draughts_Alquerque_Family,02376a5d00a12360,61be2452cb55ebf7,War_Leaping_Draughts_Alquerque_Family|37|104|16|1,8,8,True,8
+DLP_GAME_816,Lontu-Holo,Mancala_Sowing_Family,59f6112a6b3f4a8c,8c79d9e9dd19419a,Mancala_Sowing_Family|14|621|40|1,3,4,False,-1
+DLP_GAME_818,Sumi Naga Game (Hunt),Hunt_Family,9c83e8e4ee404ae0,11363c0ba46bc0bc,Hunt_Family|25|88|19|2,3,3,False,-1
+DLP_GAME_819,Sumi Naga Game (War),War_Leaping_Draughts_Alquerque_Family,7ca101ebee458b28,7c10875568e7d371,War_Leaping_Draughts_Alquerque_Family|25|66|14|1,4,7,False,-1
+DLP_GAME_820,Terhuchu (Small),War_Leaping_Draughts_Alquerque_Family,28bdf3cd39438fa7,cd1ce83fe5ec3456,War_Leaping_Draughts_Alquerque_Family|25|54|13|1,6,5,False,-1
+DLP_GAME_825,Kolowis Awithlaknannai,War_Leaping_Draughts_Alquerque_Family,bd859ba332619474,b26d6a744a5f8d94,War_Leaping_Draughts_Alquerque_Family|48|179|22|1,8,5,True,3
+DLP_GAME_826,Forcado,Chess_Chaturanga_Family,7b4d3c57c4bc3ba6,917ca7b9ce338498,Chess_Chaturanga_Family|64|1554|33|2,1,2,False,-1
+DLP_GAME_827,Rimau-Rimau (One Tiger),Hunt_Family,5727d0eebc6e51a5,8a62991c5617a272,Hunt_Family|37|230|33|2,9,5,False,-1
+DLP_GAME_828,Rimau-Rimau (Two Tigers),Hunt_Family,7e22a8cc3de77cbf,aeae4b2748fa572e,Hunt_Family|37|187|27|2,2,4,False,-1
+DLP_GAME_829,Dam (Singapore),War_Leaping_Draughts_Alquerque_Family,f53323efb570e176,2ff22cf7e9b7ff0c,War_Leaping_Draughts_Alquerque_Family|37|80|13|1,3,9,False,-1
+DLP_GAME_830,Jeu du Renard et de la Poule,Hunt_Family,9bb2b81b10a35585,5bad68ea5d5712b1,Hunt_Family|33|92|20|2,3,7,True,5
+DLP_GAME_831,Len Cua Kin Ngoa,Hunt_Family,2495e499f91c6ada,c31579cacf779964,Hunt_Family|16|310|41|2,4,0,True,8
+DLP_GAME_834,Renard et les Poules,Hunt_Family,51e885476e8c3c30,88aaee33774163df,Hunt_Family|33|245|40|2,6,3,False,-1
+DLP_GAME_847,Chungcajon,Mancala_Sowing_Family,48e12859c8c48831,6fbb541685029e5a,Mancala_Sowing_Family|16|147|32|1,7,1,True,0
+DLP_GAME_851,Temeen Tavag,Space_Blocking_Family,481b5a7c085636ef,701a1ffa3a676cee,Space_Blocking_Family|5|77|21|1,1,0,False,-1
+DLP_GAME_852,Dorvon Cag,Space_Blocking_Family,d716969be7214a3f,6e2d9736590e06bf,Space_Blocking_Family|5|77|20|1,5,9,True,9
+DLP_GAME_853,Gurvan Xudag,Space_Blocking_Family,c95927aa53e77e04,0e47ff0da8dfbb11,Space_Blocking_Family|9|103|23|2,4,2,True,3
+DLP_GAME_858,Uxrijn Ever,Hunt_Family,1d8860bf607867b0,6acfa48d7a26c9da,Hunt_Family|18|271|24|3,5,2,True,6
+DLP_GAME_859,Neg Tugal Tuux,Hunt_Family,79f396725e89fb1c,0b91fe863f4db0ae,Hunt_Family|64|205|26|2,4,7,True,8
+DLP_GAME_865,Engijn Zirge,Space_Line_Alignment_Family,834ef6835ef0a57e,a8ced62006b67416,Space_Line_Alignment_Family|9|62|17|1,0,0,True,0
+DLP_GAME_866,Altan Xaraacaj,Space_Line_Alignment_Family,399d3212f55c0cc9,a64dac557c3302a8,Space_Line_Alignment_Family|25|95|20|1,9,3,True,8
+DLP_GAME_867,Xonin Shatar (Simple),Space_Line_Alignment_Family,c10f6e711b4f02df,f222a15d604db9dd,Space_Line_Alignment_Family|24|95|22|1,9,8,False,-1
+DLP_GAME_868,Xonin Shatar (Complex),Space_Line_Alignment_Family,4b68fc3e24df6a6f,9fa15c766528e96e,Space_Line_Alignment_Family|24|245|27|1,8,8,False,-1
+DLP_GAME_869,Gurgaldaj,Space_Line_Alignment_Family,4d2abc51b70b28f4,33c7a98712427b76,Space_Line_Alignment_Family|18|97|22|1,9,7,True,8
+DLP_GAME_870,Xanan Zirge,Space_Line_Alignment_Family,1effcf8fea3d56d3,342028cd51fc8cf0,Space_Line_Alignment_Family|81|83|21|1,0,6,True,9
+DLP_GAME_871,Jeson Zam,Space_Line_Alignment_Family,21fd81474d4da188,23f4164dd29ff529,Space_Line_Alignment_Family|19|293|28|1,9,9,True,3
+DLP_GAME_872,Tavan Tal,Space_Line_Alignment_Family,d1ebf2f0a7a62c41,69fd31884828731e,Space_Line_Alignment_Family|30|324|27|1,3,6,True,4
+DLP_GAME_873,Zurgaan Tal,Space_Line_Alignment_Family,bfbaf7dcbe4b5854,f66e530a7533845a,Space_Line_Alignment_Family|36|98|23|1,1,2,True,7
+DLP_GAME_877,Aralzaa,Race_Family,4d1af8d87b40492c,698064d54dcd675e,Race_Family|9|62|14|1,2,5,True,3
+DLP_GAME_878,Jeson Mor,Race_Family,7f050589f9af7575,7336d1a89d23d499,Race_Family|81|82|21|1,1,4,True,5
+DLP_GAME_879,Bajr,Race_Family,0e7460ff45bd0631,25bbd68a22d2ee5c,Race_Family|36|109|22|1,2,2,False,-1
+DLP_GAME_880,Toono,War_Replacement_Other_Uncertain,bd08f20cbe2729d2,37658b3ef5ad9863,War_Replacement_Other_Uncertain|17|122|24|1,8,6,True,2
+DLP_GAME_881,Boxijn Barildaan,War_Replacement_Other_Uncertain,39b6dd173cf8d6b9,328bc75923057b45,War_Replacement_Other_Uncertain|12|306|34|1,3,5,True,5
+DLP_GAME_882,Xarajlt,War_Leaping_Draughts_Alquerque_Family,a5364b95c812b63a,e8867a2fc99c9d56,War_Leaping_Draughts_Alquerque_Family|15|62|15|1,5,8,True,1
+DLP_GAME_883,Buudal,War_Leaping_Draughts_Alquerque_Family,eb57e611c7a914f3,e29a0f403d46438e,War_Leaping_Draughts_Alquerque_Family|13|92|24|1,2,5,True,5
+DLP_GAME_884,Doov,War_Leaping_Draughts_Alquerque_Family,bf0e641d53322703,4979eae93a43c7dc,War_Leaping_Draughts_Alquerque_Family|64|78|11|0,1,0,True,1
+DLP_GAME_885,Dorvolz,Space_Territory_Go_Family,1630b99f5027843e,f23b4e8ee801d445,Space_Territory_Go_Family|289|228|28|2,0,6,True,8
+DLP_GAME_887,Patok,Space_Territory_Go_Family,eaef291c77bacf35,6a80d3a06ceede9e,Space_Territory_Go_Family|361|139|26|1,4,7,True,5
+DLP_GAME_891,Main Dam,War_Leaping_Draughts_Alquerque_Family,fc0a88a3c7ae5ac0,dc013e2a27f68075,War_Leaping_Draughts_Alquerque_Family|64|154|16|0,8,8,True,1
+DLP_GAME_897,Mankala,Mancala_Sowing_Family,4bc8be2509a7874f,4871ca435b0ea879,Mancala_Sowing_Family|12|134|27|1,9,5,True,0
+DLP_GAME_898,Dris at-Talata,Space_Line_Alignment_Family,41a7cc986224128b,324ee8611ab73eb6,Space_Line_Alignment_Family|9|78|19|1,1,9,True,4
+DLP_GAME_908,Ethiopian Capture Game,War_Leaping_Draughts_Alquerque_Family,f471545cc63eeca3,bb39c74eee88e01f,War_Leaping_Draughts_Alquerque_Family|25|71|14|1,6,5,True,9
+DLP_GAME_909,Vela,War_Other_Uncertain,641656e06977ff1e,57dc2ceb367d1786,War_Other_Uncertain|45|926|35|1,5,3,True,2
+DLP_GAME_910,Choko,War_Leaping_Draughts_Alquerque_Family,b4f389a9c68283f7,b786e3469d22c6ee,War_Leaping_Draughts_Alquerque_Family|25|92|24|1,8,2,True,6
+DLP_GAME_912,Poprad Game,War_Custodial_Tafl_Family,ce5d97e6d90e4dba,025f7bdbf4dfdf7f,War_Custodial_Tafl_Family|289|111|29|1,7,6,False,-1
+DLP_GAME_913,Janes Soppi,Hunt_Family,f3153ec204a93807,a7870389c9e391a5,Hunt_Family|11|112|26|2,2,4,True,1
+DLP_GAME_914,Janes Soppi (Symmetrical),Space_Blocking_Family,23891a4da3457b59,fcef7d0a9435433d,Space_Blocking_Family|11|95|19|2,0,6,False,-1
+DLP_GAME_916,Wolf und Schaaf,Hunt_Family,a07561972a664a26,26c86cff14a3d90d,Hunt_Family|64|138|33|2,6,5,True,7
+DLP_GAME_923,Hund efter Hare (Thy),Hunt_Family,d5907668cfabb2fe,5aeda7137dd0c298,Hunt_Family|21|177|21|2,9,4,False,-1
+DLP_GAME_924,Hund efter Hare (Vendsyssel),Hunt_Family,4d67ab3882ec852c,78ece68dd7976baa,Hunt_Family|12|151|21|2,3,7,False,-1
+DLP_GAME_925,Gasetavl,Hunt_Family,201313e00b021b68,590e421d29894aef,Hunt_Family|53|86|13|2,8,4,True,3
+DLP_GAME_926,Gasetavl (Gedved),Hunt_Family,c8fce31c39ee255f,6d2f3760d7d77461,Hunt_Family|45|80|13|2,2,9,False,-1
+DLP_GAME_929,Dam Hariman,War_Leaping_Draughts_Alquerque_Family,51a5aeb1d49e1c02,e1de5f64e03f75ae,War_Leaping_Draughts_Alquerque_Family|37|90|15|1,3,3,True,3
+DLP_GAME_935,Gala (Buginese),Hunt_Family,427f0e22b57a3646,02b7136dcd5f916f,Hunt_Family|49|204|37|1,8,2,False,-1
+DLP_GAME_937,Mao Naga Tiger Game,Hunt_Family,2707e38fb4af872c,d27cf42f39edbb6c,Hunt_Family|37|59|12|2,2,6,True,3
+DLP_GAME_950,Manu,Hunt_Family,b5d5c43d2a31ed60,a2851503a345b410,Hunt_Family|33|91|20|2,2,6,True,5
+DLP_GAME_965,Mysore Tiger Game,Hunt_Family,d99b3b8b9acf538f,43ea6fe44c1a3f45,Hunt_Family|6|124|28|2,3,9,True,6
+DLP_GAME_966,Mysore Tiger Game (Three Tigers),Hunt_Family,2c302b87a51d46fb,e52588f99d918c4b,Hunt_Family|23|181|29|2,7,7,False,-1
+DLP_GAME_967,Mysore Tiger Game (Two Tigers),Hunt_Family,0c8713e9553949c9,6ff3d3ee4bd2b178,Hunt_Family|49|87|18|2,0,3,False,-1
+DLP_GAME_968,Padaivettu,War_Leaping_Draughts_Alquerque_Family,c11585e4653262de,d31cf3956fc45883,War_Leaping_Draughts_Alquerque_Family|49|117|17|1,3,7,True,4
+DLP_GAME_972,Fang,War_Replacement_Other_Uncertain,01cf8aaab7e29d88,0d6cad3b1c85663b,War_Replacement_Other_Uncertain|49|342|36|1,2,7,True,2
+DLP_GAME_977,Huli-Mane Ata,Hunt_Family,92a1aca326b39eab,c16ad34739b980e6,Hunt_Family|10|113|26|2,3,0,True,7
+DLP_GAME_978,Pulijudamu,Hunt_Family,87af8228281a3ded,2c5a5a75cbda4d6b,Hunt_Family|19|204|32|2,9,3,True,1
+DLP_GAME_1005,Gioco dell'Orso,Hunt_Family,860be47786f3b0d8,bfe915b8185af3d6,Hunt_Family|17|276|38|4,8,1,False,-1
+DLP_GAME_1008,To Kinegi tou Lagou,Hunt_Family,64adcb00d2d29cb3,cdb3d040cc97a564,Hunt_Family|41|503|43|6,7,8,False,-1
+DLP_GAME_1017,La Yagua,Hunt_Family,5fb3ea6b38b12249,c88306fdd22690e9,Hunt_Family|31|76|17|2,0,8,False,-1
+DLP_GAME_1023,Mig Mang,Space_Territory_Go_Family,14287348630f70a1,f152e3fc46f9b24b,Space_Territory_Go_Family|289|183|38|1,7,5,False,-1
+DLP_GAME_1032,Boukerourou,Mancala_Sowing_Family,6e21fdba3eb06aa4,6845c566c639d34f,Mancala_Sowing_Family|8|154|30|1,7,0,True,1
+DLP_GAME_1039,Tama,War_Leaping_Draughts_Alquerque_Family,0e3b4b045df95bbf,bf762c853e83578d,War_Leaping_Draughts_Alquerque_Family|64|222|20|0,7,3,False,-1
+DLP_GAME_1041,Uril,Mancala_Sowing_Family,14205d8d72d323fe,70c6c305ebc94c52,Mancala_Sowing_Family|14|161|33|1,3,3,True,2
+DLP_GAME_1043,Shanzak Kammar,Race_Family,dd7ef997e08082e3,a5ef4dd35dad8609,Race_Family|37|140|20|1,8,3,False,-1
+DLP_GAME_1044,Dum Blas,War_Leaping_Draughts_Alquerque_Family,8e5e3fc001938f76,13bcd21689840ed9,War_Leaping_Draughts_Alquerque_Family|100|145|17|0,4,4,False,-1
+DLP_GAME_1064,Tap Urdy,Mancala_Sowing_Family,d4a5ee3b7f22ec5b,1bb5bae6e1a6fddb,Mancala_Sowing_Family|12|184|33|1,2,1,True,5
+DLP_GAME_1068,Nuktagaq,Hunt_Family,38b6532055b90659,90dc42ac98422cea,Hunt_Family|33|95|18|2,0,8,True,7
+DLP_GAME_1070,Dablot Prejjesne,War_Leaping_Draughts_Alquerque_Family,dcaa488cd6c45236,5e37e69fd1cfe23d,War_Leaping_Draughts_Alquerque_Family|72|686|41|3,6,1,True,7
+DLP_GAME_1071,Tavelspel,War_Leaping_Draughts_Alquerque_Family,c4e08aff09ab5446,fa37c116a1535146,War_Leaping_Draughts_Alquerque_Family|169|67|17|1,7,9,False,-1
+DLP_GAME_1074,Tsukkalavde,War_Leaping_Draughts_Alquerque_Family,a6003e98e7e61b36,35ebaa17175280d5,War_Leaping_Draughts_Alquerque_Family|25|94|21|1,4,3,False,-1
+DLP_GAME_1075,Tablo,War_Leaping_Draughts_Alquerque_Family,1f3ade01a0dade50,99e236b498228029,War_Leaping_Draughts_Alquerque_Family|49|127|21|1,8,8,False,-1
+DLP_GAME_1088,Damenspiel,War_Leaping_Draughts_Alquerque_Family,96def05977491d65,7f848476ad10ed43,War_Leaping_Draughts_Alquerque_Family|64|137|17|0,8,5,True,6
+DLP_GAME_1089,Damspel,War_Leaping_Draughts_Alquerque_Family,e04d61dfbcf8f977,dbbf41a418c3a5f4,War_Leaping_Draughts_Alquerque_Family|64|190|19|1,7,1,True,0
+DLP_GAME_1097,Ovalhu,Mancala_Sowing_Family,18abe76e2b49be89,8f7bac025d5d1086,Mancala_Sowing_Family|18|417|45|1,8,3,False,-1
+DLP_GAME_1102,Katro,Mancala_Sowing_Family,a5f91f16bcf18694,f9e7bc3c4eee9d5d,Mancala_Sowing_Family|36|1172|42|1,6,1,True,9
+DLP_GAME_1105,Erherhe,Mancala_Sowing_Family,4fbeace11e39da6f,709ac8a10a6ca1f8,Mancala_Sowing_Family|14|560|43|1,2,3,False,-1
+DLP_GAME_1121,Luuth,Mancala_Sowing_Family,431c54c2db27853a,7332c1c9b4da9d45,Mancala_Sowing_Family|14|285|31|1,0,5,False,-1
+DLP_GAME_1123,Moruba,Mancala_Sowing_Family,245a4c9ee381f79f,fc737df0e5ce19b0,Mancala_Sowing_Family|48|211|30|1,9,1,False,-1
+DLP_GAME_1124,Andot,Mancala_Sowing_Family,f6890ad7cd367c5c,53803f87b61cb211,Mancala_Sowing_Family|12|417|33|1,8,4,True,9
+DLP_GAME_1125,Ryakati,Mancala_Sowing_Family,a4643087db6baf2f,113f8048c5227c3c,Mancala_Sowing_Family|32|496|43|1,4,8,False,-1
+DLP_GAME_1126,Otep,Mancala_Sowing_Family,e33b027db9c11b39,27664a0e9e41a6f4,Mancala_Sowing_Family|32|448|37|1,8,4,False,-1
+DLP_GAME_1127,Lobudok,Mancala_Sowing_Family,02da741ae3cf1669,8dc04f84c53996bc,Mancala_Sowing_Family|32|559|40|1,6,1,False,-1
+DLP_GAME_1128,Mlabalaba,Space_Line_Alignment_Family,a103e2c228147a76,8aec3d75e0cf883b,Space_Line_Alignment_Family|24|128|25|1,2,6,True,5
+DLP_GAME_1130,Tsoro,Mancala_Sowing_Family,77f3d13bb0ef4e56,73047b71b3f1ff82,Mancala_Sowing_Family|32|235|33|1,9,2,True,4
+DLP_GAME_1131,Tsoro Yemutwelve,Space_Line_Alignment_Family,28597a87a170b833,1ef8e3ae7b4572fc,Space_Line_Alignment_Family|24|118|24|1,5,8,False,-1
+DLP_GAME_1132,Tsoro Yemutatu,Space_Line_Alignment_Family,1248671453b405ee,42bcfae87b3d0c06,Space_Line_Alignment_Family|9|70|17|1,0,8,False,-1
+DLP_GAME_1133,Misoro Tsoro,Mancala_Sowing_Family,ae46b8167b01e334,7866282cc665bd72,Mancala_Sowing_Family|32|354|40|1,2,1,False,-1
+DLP_GAME_1134,Misoro Tsoro (Additional Capture),Mancala_Sowing_Family,59f175a7e00cc6a5,44a5a9263fc63a17,Mancala_Sowing_Family|32|456|42|1,5,5,False,-1
+DLP_GAME_1135,Musoro Tsoro,Mancala_Sowing_Family,1618d16cef9bca75,065bcc5effff4a2c,Mancala_Sowing_Family|32|345|39|1,7,0,True,5
+DLP_GAME_1136,Tsoro (Additional Capture),Mancala_Sowing_Family,c355c52044041b85,358293a7d6fe3f18,Mancala_Sowing_Family|32|287|36|1,3,6,False,-1
+DLP_GAME_1137,Tsoro (Reentered Captures),Mancala_Sowing_Family,a9cc6be3506957d3,ed98852dbb6d8956,Mancala_Sowing_Family|32|289|34|1,1,7,False,-1
+DLP_GAME_1141,Adi,Mancala_Sowing_Family,0cf224cb41e6e93c,871b2e3768004a69,Mancala_Sowing_Family|14|784|53|1,3,5,False,-1
+DLP_GAME_1143,Adidada,Mancala_Sowing_Family,56cdcd3bf38a64fe,370f84a2e032641d,Mancala_Sowing_Family|14|137|30|1,5,9,True,1
+DLP_GAME_1144,Duene,Mancala_Sowing_Family,d05b6f11acf6595f,15b3592872a65f90,Mancala_Sowing_Family|14|398|41|1,9,8,True,8
+DLP_GAME_1145,Yovodi,Mancala_Sowing_Family,25c165dcaae2a6b4,e5f1894a61feb588,Mancala_Sowing_Family|14|161|31|1,9,2,True,8
+DLP_GAME_1146,Ti,Mancala_Sowing_Family,95f21c8838d63713,64c6723f65ded163,Mancala_Sowing_Family|14|306|44|2,2,6,False,-1
+DLP_GAME_1147,Shono,Mancala_Sowing_Family,a81fcd06f33f1aa0,df29eff369121862,Mancala_Sowing_Family|14|138|30|1,8,0,False,-1
+DLP_GAME_1148,Njombwa,Mancala_Sowing_Family,f9e04261fb4dc194,48630729170043ca,Mancala_Sowing_Family|32|444|40|1,8,3,False,-1
+DLP_GAME_1149,Njombwa (One Counter),Mancala_Sowing_Family,0f5abc556ce2cab2,9ef1a84104ce7eb0,Mancala_Sowing_Family|32|511|39|1,7,9,False,-1
+DLP_GAME_1150,Njombwa (Two Counters),Mancala_Sowing_Family,4cf4a7ea4d5d10b3,5870e42ce6b9508f,Mancala_Sowing_Family|32|294|37|1,6,8,False,-1
+DLP_GAME_1151,Nsolo,Mancala_Sowing_Family,c85dcf0f17e09d1f,81364ce6cf8c3dfe,Mancala_Sowing_Family|40|317|36|1,1,5,False,-1
+DLP_GAME_1152,Chiana wa Kunja,Mancala_Sowing_Family,06ed11638819d169,328e3a2e8a0ac81c,Mancala_Sowing_Family|64|352|45|3,4,9,False,-1
+DLP_GAME_1153,Chiana wa Bwalo,Mancala_Sowing_Family,f635a5fd080a00d8,67648cc93d925087,Mancala_Sowing_Family|64|173|30|1,5,7,False,-1
+DLP_GAME_1157,Tsoro (Baia),Mancala_Sowing_Family,d50c69272caa78dd,51ef2a4c90055a2d,Mancala_Sowing_Family|52|858|46|1,6,5,False,-1
+DLP_GAME_1158,Msuwa,Mancala_Sowing_Family,fb0161549269a641,5d030410d1fd72a6,Mancala_Sowing_Family|40|410|36|1,4,8,True,6
+DLP_GAME_1159,Msuwa wa Kunja,Mancala_Sowing_Family,811646659eab6f48,19111cbba09f0434,Mancala_Sowing_Family|40|398|37|1,6,7,True,1
+DLP_GAME_1160,Sute,Mancala_Sowing_Family,fb69058ae4909ef9,9648973077e5605c,Mancala_Sowing_Family|32|210|33|1,4,0,True,1
+DLP_GAME_1164,Persian Chess with a Queen,Chess_Chaturanga_Family,c3456535aa51f583,9a95bca6e140eb5a,Chess_Chaturanga_Family|64|569|35|5,1,4,False,-1
+DLP_GAME_1168,Tenjiku Shogi,Chess_Shogi_Family,952bbff3989f46c7,2b35ce03d90ea516,Chess_Shogi_Family|256|5906|48|45,7,1,False,-1
+DLP_GAME_1169,Lombard Chess,Chess_Chaturanga_Family,71f5a46be6b20aea,2af0460f1e75bc87,Chess_Chaturanga_Family|64|363|35|5,4,0,False,-1
+DLP_GAME_1170,Schachzabel,Chess_Chaturanga_Family,a592ee9257f1a03d,bc25094431bb0c0c,Chess_Chaturanga_Family|64|404|36|5,9,4,False,-1
+DLP_GAME_1171,Long Assize,Chess_Chaturanga_Family,5d5a410383cb8f71,e3e363adeafc9654,Chess_Chaturanga_Family|64|362|34|5,3,9,False,-1
+DLP_GAME_1172,Short Assize,Chess_Chaturanga_Family,9903258aa372e4f5,0bff92e0d7d9de09,Chess_Chaturanga_Family|64|358|32|7,6,8,False,-1
+DLP_GAME_1178,Tai Shogi,Chess_Shogi_Family,058f393eececda10,2d941509ec71b7a5,Chess_Shogi_Family|625|19370|49|353,0,2,False,-1
+DLP_GAME_1182,Ngre E E,Space_Line_Alignment_Family,0a06e9129d8f8884,962d474218db82a9,Space_Line_Alignment_Family|9|47|15|1,1,1,False,-1
+DLP_GAME_1183,Katsela,Space_Line_Alignment_Family,3a5eadcf15086433,e760001d2ef6f697,Space_Line_Alignment_Family|9|88|19|1,3,3,False,-1
+DLP_GAME_1186,Ntyenge,Mancala_Sowing_Family,d2f790f6de4a829c,600757f2077ecb0c,Mancala_Sowing_Family|16|117|26|1,7,8,False,-1
+DLP_GAME_1193,Ngrin,Space_Line_Alignment_Family,b9963a50b7bdfda0,63c5063fd1317f80,Space_Line_Alignment_Family|9|56|15|1,1,0,False,-1
+DLP_GAME_1196,Nzengue (Small),Space_Line_Alignment_Family,fded4e57bfb5ec4d,66dbb7ef77b0911a,Space_Line_Alignment_Family|9|90|19|1,4,4,False,-1
+DLP_GAME_1205,Kisolo (Lali),Mancala_Sowing_Family,793605b516971a16,ffdb7efcae6773d3,Mancala_Sowing_Family|32|207|34|1,8,9,False,-1
+DLP_GAME_1206,Ngolo,Mancala_Sowing_Family,2805a8a6ae70c626,8e5e543080b4d530,Mancala_Sowing_Family|36|256|33|1,7,2,True,6
+DLP_GAME_1208,Asalto,Hunt_Family,5dc308e5a8d14709,ba48499b05cb8d79,Hunt_Family|33|218|32|2,5,2,True,8
+DLP_GAME_1215,Fetach,War_Leaping_Draughts_Alquerque_Family,ebabe2b908b80887,0ff8f0779a7df88e,War_Leaping_Draughts_Alquerque_Family|25|229|27|2,7,9,False,-1
+DLP_GAME_1220,Pasang,War_Leaping_Draughts_Alquerque_Family,77ac74aa0e9a9072,c4b03c756fa6e193,War_Leaping_Draughts_Alquerque_Family|112|1070|41|2,6,2,False,-1
+DLP_GAME_1222,Gamacha,Mancala_Sowing_Family,6cd97403c36bab50,ab7f6ec0f1e555ef,Mancala_Sowing_Family|24|237|36|1,4,3,False,-1
+DLP_GAME_1223,Gamacha (Nobility),Mancala_Sowing_Family,425b7c7cd852f5b5,1a0be11b4947fd65,Mancala_Sowing_Family|12|217|33|1,8,4,False,-1
+DLP_GAME_1224,Ngulungu,Mancala_Sowing_Family,1bb6fff96ec940e2,6fcae12097ce9d34,Mancala_Sowing_Family|28|286|37|3,8,2,False,-1
+DLP_GAME_1225,Lisolo,Mancala_Sowing_Family,600dd162d0d4c653,0bb87ce665bd848d,Mancala_Sowing_Family|32|306|38|1,5,9,False,-1
+DLP_GAME_1226,Nchayo,Mancala_Sowing_Family,83a262c5124ca13a,f7f78afe4d9d7d85,Mancala_Sowing_Family|20|213|30|1,3,9,False,-1
+DLP_GAME_1227,Crand,War_Leaping_Draughts_Alquerque_Family,90f1145af28449d1,d3b737b4c8bd00e6,War_Leaping_Draughts_Alquerque_Family|81|154|20|2,5,3,True,5
+DLP_GAME_1234,I,Mancala_Sowing_Family,dc2e2befe139f2e3,a66f648d78254d23,Mancala_Sowing_Family|6|248|30|1,0,1,True,9
+DLP_GAME_1241,American Pool Checkers,War_Leaping_Draughts_Alquerque_Family,40b77c2051ff5387,37cec60f1b02e862,War_Leaping_Draughts_Alquerque_Family|64|143|18|0,9,6,True,3
+DLP_GAME_1245,Yaguarete Kora,Hunt_Family,299d8b9f24ceb6b1,db7cabdd65ac608a,Hunt_Family|31|82|20|2,6,9,False,-1
+DLP_GAME_1253,Chandaraki,Chess_Chaturanga_Family,69355ef5d9b75156,4c2381c9d73bb3d6,Chess_Chaturanga_Family|64|154|18|0,4,1,False,-1
+DLP_GAME_1257,Scachs,Chess_Chaturanga_Family,191db261013216dd,7c1541a9c0d60148,Chess_Chaturanga_Family|64|426|40|3,5,8,False,-1
+DLP_GAME_1259,Tsatsarandi,Chess_Chaturanga_Family,8a75aaaf417f00db,e6f0ad0822deb0a2,Chess_Chaturanga_Family|64|152|22|2,1,0,True,9
+DLP_GAME_1260,Dig Dig,Space_Line_Alignment_Family,86717eeb8a3f11d1,3a6d7350cfe51ac9,Space_Line_Alignment_Family|24|232|33|1,6,7,True,5
+DLP_GAME_1261,Six Insect Game,Space_Line_Alignment_Family,d25e995e14bd1580,c78da8ff66dbacbf,Space_Line_Alignment_Family|16|720|27|1,9,6,True,0
+DLP_GAME_1268,Shakhmaty,Chess_Chaturanga_Family,1edfa87ca0eb40ce,749a2d9c3034d15c,Chess_Chaturanga_Family|64|514|42|8,4,2,False,-1
+DLP_GAME_1272,Korkserschach,Chess_Chaturanga_Family,8bcf68b1b41d5bdc,4cfbad7e4ecce234,Chess_Chaturanga_Family|64|806|45|15,7,8,False,-1
+DLP_GAME_1273,Welschschach,Chess_Chaturanga_Family,e71b7f09fe62d029,3c8ff7be5fff50fb,Chess_Chaturanga_Family|64|598|39|10,9,5,False,-1
+DLP_GAME_1275,Shatranj (Algeria),Chess_Chaturanga_Family,a98aaca67a7688ae,9a9b82c5429c9f71,Chess_Chaturanga_Family|64|211|26|1,2,5,False,-1
+DLP_GAME_1277,Medieval Chess,Chess_Chaturanga_Family,0cef28f1d6cb00da,bfb552538c5fc73c,Chess_Chaturanga_Family|64|205|28|3,8,4,False,-1
+DLP_GAME_1278,Shatranj (Turkey),Chess_Chaturanga_Family,ac30a8e38a3cd731,0f78cda11e3a19fa,Chess_Chaturanga_Family|64|230|29|2,6,8,False,-1
+DLP_GAME_1280,Shatranj (Iraq),Chess_Chaturanga_Family,807a3801da751109,0820c317a0069385,Chess_Chaturanga_Family|64|229|28|2,2,7,False,-1
+DLP_GAME_1281,Acedrex (Alfonso),Chess_Chaturanga_Family,9932b731eb71d13e,acb820f37d332dc7,Chess_Chaturanga_Family|64|299|32|5,6,6,False,-1
+DLP_GAME_1286,Triodi (Chios),Space_Line_Alignment_Family,1f4c31d344493c0a,147cb4eda12c04a4,Space_Line_Alignment_Family|9|168|28|1,7,8,False,-1
+DLP_GAME_1288,Chaturanga (al-Adli),Chess_Chaturanga_Family,07847997e6be053a,98f1fd8512bfb7d1,Chess_Chaturanga_Family|64|185|25|3,7,3,False,-1
+DLP_GAME_1289,Krida Buddhibalasrita,Chess_Chaturanga_Family,058cb6f6de208899,371bbaf6d0d9f0ba,Chess_Chaturanga_Family|64|378|37|3,6,2,False,-1
+DLP_GAME_1293,Chaturanga (Kridakausalya),Chess_Chaturanga_Family,a83f7672e344d05a,0d1cdec05098d4c5,Chess_Chaturanga_Family|64|234|29|1,0,9,False,-1
+DLP_GAME_1294,Cittabhramanrpasya Khelanam,Chess_Chaturanga_Family,4c7b1823750b92a3,313edeca5f1083d3,Chess_Chaturanga_Family|64|246|32|8,8,1,False,-1
+DLP_GAME_1295,Chaturanga (14x14),Chess_Chaturanga_Family,b2ab2dfc2d921f06,6ad4f75088ea27f1,Chess_Chaturanga_Family|196|537|37|8,6,8,False,-1
+DLP_GAME_1302,Caturvimsatikosthakatmiki Krida,War_Leaping_Draughts_Alquerque_Family,2fc8416f52fd4907,ff5c7be883154b1b,War_Leaping_Draughts_Alquerque_Family|24|131|31|1,4,6,False,-1
+DLP_GAME_1305,Chaturanga (12x12),Chess_Chaturanga_Family,63f641cd43633121,d44aa47c6e5dde9c,Chess_Chaturanga_Family|144|262|29|1,6,2,False,-1
+DLP_GAME_1306,Shataranja,Chess_Chaturanga_Family,38fa9f2826e57927,6d350d38733a35e3,Chess_Chaturanga_Family|100|309|30|3,3,8,False,-1
+DLP_GAME_1309,Main Chator (Batak),Chess_Chaturanga_Family,9da4c824b6aba531,177e5a4c6946a2c9,Chess_Chaturanga_Family|64|417|34|3,2,5,False,-1
+DLP_GAME_1310,Tepong,Chess_Chaturanga_Family,9c9f047ffb3750a3,b7f22263b8c41f31,Chess_Chaturanga_Family|64|448|34|3,9,9,False,-1
+DLP_GAME_1312,Main Chator (Selangor),Chess_Chaturanga_Family,7a2865d27dc38e63,cccf56ad6e443ef8,Chess_Chaturanga_Family|64|502|43|4,5,1,False,-1
+DLP_GAME_1328,Bashni,War_Leaping_Draughts_Alquerque_Family,e97f66f8cfbfa550,10c3c33218a545c6,War_Leaping_Draughts_Alquerque_Family|64|375|28|2,0,7,False,-1
+DLP_GAME_1335,La Liebre Perseguida,Hunt_Family,861aa6bac6e0e970,a7bb13bb83bb8602,Hunt_Family|11|142|27|2,3,5,False,-1
+DLP_GAME_1348,Wari (Alignment),Space_Line_Alignment_Family,4925f9cd3a3434bd,7ad07d244daa9088,Space_Line_Alignment_Family|36|96|23|1,8,1,False,-1
+DLP_GAME_1350,Marelle Quadruple,Space_Line_Alignment_Family,8629a28bdd935b35,d8a1eca7ce0e7040,Space_Line_Alignment_Family|25|70|20|1,3,2,False,-1
+DLP_GAME_1357,Uthi,Mancala_Sowing_Family,98a02814431fd3a9,710f9834122721f2,Mancala_Sowing_Family|18|1301|37|1,4,1,False,-1
+DLP_GAME_1384,Wali,Space_Line_Alignment_Family,5ac3cd12a55ebce8,176f4cf569c95b4c,Space_Line_Alignment_Family|30|114|25|2,1,4,False,-1
+DLP_GAME_1390,Tsoro Yemutatu (Triangle),Space_Line_Alignment_Family,032394717f90122f,2f6ed2306c0f5ecd,Space_Line_Alignment_Family|7|76|20|1,2,5,False,-1
+DLP_GAME_1393,Bao,Mancala_Sowing_Family,65e4a6ebb827aaaf,b8fc9d92124d0fae,Mancala_Sowing_Family|32|2803|48|1,2,4,False,-1
+DLP_GAME_1396,Zuz Mel (5x5),War_Leaping_Draughts_Alquerque_Family,d58790baa4dedfb9,3ce53da0e254ee56,War_Leaping_Draughts_Alquerque_Family|25|81|18|1,1,0,False,-1
+DLP_GAME_1397,Zuz Mel (7x7),War_Leaping_Draughts_Alquerque_Family,cc40f5287e3cee25,be50687c187376d0,War_Leaping_Draughts_Alquerque_Family|49|85|18|1,2,9,False,-1
+DLP_GAME_1399,Kharebga (5x5),War_Custodial_Tafl_Family,c6e23b594928c893,1f4cb713d8d2b0c4,War_Custodial_Tafl_Family|25|97|26|1,9,5,False,-1
+DLP_GAME_1400,Kharebga (7x7),War_Custodial_Tafl_Family,3dbce7c67240da79,309436280d40c828,War_Custodial_Tafl_Family|49|97|26|1,6,0,False,-1
+DLP_GAME_1401,Fart (5x5),Space_Line_Alignment_Family,436a11e634a4e768,91a5abb3b77334e2,Space_Line_Alignment_Family|25|101|27|1,2,0,False,-1
+DLP_GAME_1402,Fart (7x7),Space_Line_Alignment_Family,784fe3dfb347f487,579bec7a9ad2fc74,Space_Line_Alignment_Family|49|101|27|1,4,4,False,-1
+DLP_GAME_1405,T'mbl,Space_Line_Alignment_Family,b02577a460b51ea9,68685dc77c9d5782,Space_Line_Alignment_Family|9|67|18|1,9,5,False,-1
+DLP_GAME_1406,Buqruru,Mancala_Sowing_Family,8ad1294a62e21d88,be5af73fbbee40f1,Mancala_Sowing_Family|8|1023|43|1,3,5,False,-1
+DLP_GAME_1407,Aqrad,Space_Line_Alignment_Family,95bfe92230cdc6af,05320d07b6001e83,Space_Line_Alignment_Family|42|93|22|1,4,3,False,-1
+DLP_GAME_1408,Tides,War_Leaping_Draughts_Alquerque_Family,f0d7609fd5e6abe6,0f14dcd4fee53bb7,War_Leaping_Draughts_Alquerque_Family|25|98|25|1,5,4,False,-1
+DLP_GAME_1413,Mulabalaba,Space_Line_Alignment_Family,6844ce5d943d733f,7342539415d2efbc,Space_Line_Alignment_Family|24|120|25|1,2,5,False,-1
+DLP_GAME_1414,Gabata (Adowa),Mancala_Sowing_Family,9be141e7a0e7238f,07a163f771db94ad,Mancala_Sowing_Family|18|685|53|1,0,6,False,-1
+DLP_GAME_1423,Qatranj,Chess_Chaturanga_Family,6cfa26a212c8bb59,81d8b4f1e03b5e15,Chess_Chaturanga_Family|100|247|21|4,4,6,False,-1
+DLP_GAME_1428,Wari,Mancala_Sowing_Family,c44f78efbc05ced7,6dbd47315087b2ce,Mancala_Sowing_Family|14|115|28|1,4,3,False,-1
+DLP_GAME_1429,Shatranj (12x12),Chess_Chaturanga_Family,b29de0b4f534f9c3,17d9b5c963bd5aec,Chess_Chaturanga_Family|144|152|14|0,5,1,False,-1
+DLP_GAME_1430,Shatranj (14x14),Chess_Chaturanga_Family,6c38fcc079ea23cd,5b8108d687f5a00c,Chess_Chaturanga_Family|196|174|14|0,0,6,False,-1
+DLP_GAME_1450,Ikibuguzo (Opening 2),Mancala_Sowing_Family,b7cd3495331d2607,897b1bb07678c4e4,Mancala_Sowing_Family|32|623|40|1,7,5,False,-1
+DLP_GAME_1466,Chaturanga (Kridakausalya 14x14),Chess_Chaturanga_Family,54648da160f632a2,391dd0cb444a94f3,Chess_Chaturanga_Family|196|298|29|2,3,7,False,-1
+DLP_GAME_1495,Um el-Bil,Mancala_Sowing_Family,1b700617cb3292ee,f51de8b5e37fb888,Mancala_Sowing_Family|12|159|30|1,0,8,False,-1
+DLP_GAME_1497,Addi Kul,War_Replacement_Other_Uncertain,afa942eee2a1a429,67ae192b918fc329,War_Replacement_Other_Uncertain|49|62|15|1,6,8,False,-1
+DLP_GAME_1498,El-Mthaltha,War_Custodial_Tafl_Family,45495a5a9bd47707,17c45dc5aa043785,War_Custodial_Tafl_Family|9|55|13|1,4,5,False,-1
+DLP_GAME_1539,Co Chan Cho,Space_Blocking_Family,6bfda44a563781d4,2af2a3eb8fb6728e,Space_Blocking_Family|5|112|22|1,5,6,False,-1
+DLP_GAME_1544,Fettas,Space_Line_Alignment_Family,9dcd3355b1225051,292c57414ac6bcfc,Space_Line_Alignment_Family|24|91|20|1,1,5,False,-1
+DLP_GAME_1548,Khamousiyya,War_Custodial_Tafl_Family,2a2ce8c411fc22ad,f9e71019fe77e4d0,War_Custodial_Tafl_Family|49|427|35|1,5,9,False,-1
+DLP_GAME_1549,Sabou'iyya,War_Custodial_Tafl_Family,09ef8854a101d00c,92bd288c17b57f83,War_Custodial_Tafl_Family|25|430|36|1,5,3,False,-1
+DLP_GAME_1550,La Dama,War_Leaping_Draughts_Alquerque_Family,0787f10a74676b39,e1d2f3339e2f7375,War_Leaping_Draughts_Alquerque_Family|25|312|31|2,8,3,False,-1
+DLP_GAME_1551,El Perro,Hunt_Family,054a22698882e65e,ee74f48d06fde6c0,Hunt_Family|25|203|27|2,2,3,False,-1
+DLP_GAME_1552,El Zorro,Hunt_Family,b04773b3d03b7cc5,c3e56517b0e1cd70,Hunt_Family|33|114|22|2,5,1,False,-1
+DLP_GAME_1553,La Chascona,Space_Line_Alignment_Family,2b7f3e48cccc42ef,9a4957e0d87ef6bf,Space_Line_Alignment_Family|24|105|25|1,9,1,False,-1
+DLP_GAME_1554,El Cazador,Hunt_Family,b82c4615a67d0613,aaeadc35c9e6e471,Hunt_Family|25|76|17|2,3,7,False,-1
+DLP_GAME_1557,Selbia,Space_Line_Alignment_Family,c54a2a28e1067f02,962d474218db82a9,Space_Line_Alignment_Family|9|47|15|1,1,1,False,-1
+DLP_GAME_1577,Ring,Space_Line_Alignment_Family,1a47cbfdf1ff0a5a,d554c66453cec1dd,Space_Line_Alignment_Family|9|124|25|1,9,7,False,-1
+DLP_GAME_1592,Dama (Kenya),War_Leaping_Draughts_Alquerque_Family,fbf2ab6396340933,1faf7c3670297e2c,War_Leaping_Draughts_Alquerque_Family|64|228|21|0,0,5,False,-1
+DLP_GAME_1593,Dama (Comoros),War_Leaping_Draughts_Alquerque_Family,3e10b5341d4291de,587409e6e206849f,War_Leaping_Draughts_Alquerque_Family|64|219|19|0,7,2,False,-1
+DLP_GAME_1594,Mraha wa Bwe,War_Leaping_Draughts_Alquerque_Family,54d4efab52a7f30b,4e1655a0323d3d12,War_Leaping_Draughts_Alquerque_Family|25|150|29|1,9,8,False,-1
+DLP_GAME_1595,Dama (Alquerque),War_Leaping_Draughts_Alquerque_Family,9598989b54afb514,72a44a0d92c630a7,War_Leaping_Draughts_Alquerque_Family|25|294|28|2,6,1,False,-1

@@ -1,0 +1,94 @@
+{
+  "config_sha256": "e118a45e85162febdcca66e9859fbb5b62b0df90b3b63038688ca78e4ac7c318",
+  "abstract_toy_sanity_control": {
+    "data_category": "SYNTHETIC_ABSTRACT_SANITY_CONTROL_NOT_CULTURAL_EVIDENCE",
+    "shared_state": "single_piece_at_(1, 1)_on_3x3",
+    "base_action_count": 4,
+    "after_pure_legality_predicate": 3,
+    "after_pure_capability_generator": 8,
+    "monotone_restriction_holds": true,
+    "monotone_generation_holds": true,
+    "scope_caveat": "Holds strictly at identical shared state s; does NOT generalize to policy-induced state distributions or changed boards/goals."
+  },
+  "pilot_n_instances": 30,
+  "pilot_n_families": 5,
+  "annotation_feasibility": {
+    "parse_ok_count": 30,
+    "mean_share_unclassified": 0.0984,
+    "max_share_unclassified": 0.4411,
+    "caveat": "Lexical ludeme-head rubric cannot disambiguate context-dependent compound blocks (e.g., (if ...) gating a bonus move vs forbidding a move); treat as transparent structural approximation, not verified human-coded semantics."
+  },
+  "pilot_exploratory_correlations_with_bf_median": {
+    "spearman_restriction_to_gen_ratio_vs_bf": -0.473,
+    "spearman_share_restriction_vs_bf": -0.3609,
+    "spearman_share_generation_vs_bf": 0.5209
+  },
+  "family_pilot_summary": {
+    "Mancala_Sowing_Family": {
+      "n_pilot": 6,
+      "mean_share_restriction": 0.255,
+      "mean_share_generation": 0.0664,
+      "mean_share_mixed_effect": 0.0938,
+      "mean_restriction_to_gen_ratio": 5.1448,
+      "mean_share_unclassified": 0.058,
+      "median_bf": 1.5
+    },
+    "War_Leaping_Draughts_Alquerque_Family": {
+      "n_pilot": 6,
+      "mean_share_restriction": 0.0904,
+      "mean_share_generation": 0.2319,
+      "mean_share_mixed_effect": 0.0585,
+      "mean_restriction_to_gen_ratio": 0.7537,
+      "mean_share_unclassified": 0.0843,
+      "median_bf": 12.5
+    },
+    "Space_Line_Alignment_Family": {
+      "n_pilot": 6,
+      "mean_share_restriction": 0.1367,
+      "mean_share_generation": 0.1752,
+      "mean_share_mixed_effect": 0.0217,
+      "mean_restriction_to_gen_ratio": 2.4445,
+      "mean_share_unclassified": 0.1456,
+      "median_bf": 7.5
+    },
+    "Hunt_Family": {
+      "n_pilot": 6,
+      "mean_share_restriction": 0.0953,
+      "mean_share_generation": 0.2174,
+      "mean_share_mixed_effect": 0.0281,
+      "mean_restriction_to_gen_ratio": 0.625,
+      "mean_share_unclassified": 0.1673,
+      "median_bf": 8.5
+    },
+    "Chess_Chaturanga_Family": {
+      "n_pilot": 6,
+      "mean_share_restriction": 0.223,
+      "mean_share_generation": 0.1206,
+      "mean_share_mixed_effect": 0.0864,
+      "mean_restriction_to_gen_ratio": 1.9474,
+      "mean_share_unclassified": 0.0367,
+      "median_bf": 24.5
+    }
+  },
+  "matched_natural_pairs_count": 22,
+  "matched_pairs_breakdown": {
+    "generation_dominant": {
+      "n_pairs": 5,
+      "n_bf_decreased": 1,
+      "n_bf_increased": 3,
+      "median_delta_bf": 2.0
+    },
+    "mixed_or_other": {
+      "n_pairs": 2,
+      "n_bf_decreased": 2,
+      "n_bf_increased": 0,
+      "median_delta_bf": -2.5
+    },
+    "restriction_dominant": {
+      "n_pairs": 15,
+      "n_bf_decreased": 5,
+      "n_bf_increased": 3,
+      "median_delta_bf": 0.0
+    }
+  }
+}

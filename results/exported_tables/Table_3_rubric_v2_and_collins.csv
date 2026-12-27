@@ -1,0 +1,7 @@
+domain,metric,estimate,ci95_lo,ci95_hi,abs_r2_base,abs_r2_aug
+"Rubric v2 (N=539, Board+FE)",exec_gen_share,0.302719,0.179747,0.463911,,
+"Rubric v2 (N=539, Board+FE)",exec_log_rest_gen_ratio,-0.249691,-0.384148,-0.174687,,
+"Rubric v2 (N=539, Board+FE)",exec_rest_share,-0.076523,-0.281135,0.040421,,
+Collins (2026) 10-fold game-grouped,log1p_time_read_delta_r2,0.00413,-0.00199,0.01058,0.00536,0.00949
+Collins (2026) 11-family LOFO,log1p_time_read_delta_r2,0.00416,-0.00332,0.01199,-0.00019,0.00398
+Collins (2026) joint unseen holdout,log1p_time_read_delta_r2,-0.00324,,,0.00641,0.00318

@@ -1,0 +1,14 @@
+source_backed_family,n_valid_bf,pct_of_corpus,ast_median,ast_iqr,bf_median_of_medians,board_sites_median,spearman_ast_vs_bf,ci95_lo,ci95_hi,partial_rho_ctrl_board,partial_ci95_lo,partial_ci95_hi,is_uncertain_or_residual_group,provenance_breakdown,top_dlp_regions
+Mancala_Sowing_Family,192,35.62,387.0,390.0,2.0,14.0,-0.3094,-0.4324,-0.1735,-0.3172,-0.4373,-0.1795,false,source_backed:DLP_Categories(sow):192,Eastern Africa:90;Western Africa:33;Middle Africa:29
+War_Leaping_Draughts_Alquerque_Family,93,17.25,121.0,125.0,12.0,49.0,-0.1804,-0.3879,0.0205,-0.337,-0.501,-0.1368,false,source_backed:DLP_Categories(leaping):93,Southern Asia:28;Northern Africa:10;Western Africa:9
+Space_Line_Alignment_Family,76,14.1,91.0,42.0,8.0,21.5,0.2521,-0.0005,0.4557,-0.1885,-0.3684,-0.0002,false,source_backed:DLP_Categories(line/pattern):76,Eastern Asia:14;Northern Africa:11;Western Africa:10
+Hunt_Family,72,13.36,111.5,84.5,8.0,27.0,-0.2541,-0.4458,-0.02,-0.2865,-0.4619,-0.0784,false,source_backed:DLP_Categories(hunt):72,Southern Asia:23;Southeastern Asia:10;Western Europe:10
+Chess_Chaturanga_Family,53,9.83,303.0,190.0,26.0,64.0,0.1337,-0.1703,0.3997,0.2507,-0.0702,0.5407,false,source_backed:DLP_Categories(chess/chaturanga):53,Southern Asia:22;Western Europe:11;Southern Europe:10
+War_Custodial_Tafl_Family,16,2.97,251.5,250.8,36.0,56.5,0.1576,-0.4476,0.6598,-0.3983,-0.747,0.3106,false,source_backed:DLP_Categories(custodial):16,Northern Africa:7;Northern Europe:6;Eastern Europe:3
+Space_Blocking_Family,11,2.04,77.0,25.5,2.0,5.0,-0.2918,-0.8129,0.4197,0.1253,-0.4314,0.6952,false,source_backed:DLP_Categories(blocking):11,Eastern Asia:7;Northern Asia:5;Australia and New Zealand:1
+Chess_Shogi_Family,6,1.11,3782.5,15493.2,143.0,168.5,0.8286,0.0323,1.0,-0.5,-1.0,1.0,false,source_backed:DLP_Categories(shogi):6,Eastern Asia:5
+Space_Territory_Go_Family,5,0.93,139.0,99.0,244.0,361.0,-0.9747,-1.0,-0.7454,-0.8944,-1.0,-0.5,false,source_backed:DLP_Categories(territory/group):5,Eastern Asia:5;Northern Asia:2;Southeastern Asia:1
+War_Replacement_Other_Uncertain,5,0.93,306.0,220.0,11.0,49.0,0.3,-1.0,1.0,-0.7562,-1.0,-0.7454,true,uncertain_broad_DLP_category(replacement):5,Eastern Asia:3;Northern Asia:3;Central Asia:1
+Race_Family,5,0.93,82.0,31.0,10.0,36.0,0.7,-0.6667,1.0,,,,false,source_backed:DLP_Categories(race):5,Eastern Asia:4;Northern Asia:4;Central Asia:1
+Chess_Xiangqi_Family,3,0.56,463.0,102.0,35.0,90.0,,,,,,,false,source_backed:DLP_Categories(xiangqi):3,Eastern Asia:3;Northern Asia:2;Southeastern Asia:1
+War_Other_Uncertain,2,0.37,1164.5,238.5,5.5,45.0,,,,,,,true,uncertain_broad_DLP_category(war):2,Eastern Africa:2

@@ -1,0 +1,23 @@
+{
+  "schema_version": "gate2_cache_manifest_v2",
+  "protocol_sha256": "b6c7f9f07e15329e03f7607d786a4a25560477b35e1fcfed6c45f4a9e910a619",
+  "registry_sha256": "23ed2d9a1192a5ea859fe518ff0ed9f4289e8c2323d567325939f24433bec0bc",
+  "java_evaluator_sha256": "4e62a5048a7c7470690d0986a3b334e8bed3d74677ba716ec26b8441dadc9f50",
+  "script_sha256": "75efcb5b5eb0da8f7f4a56c0b7c99d9119084f23eb385f0f8d9ec99079f1e4b1",
+  "ludii_commit": "8ba67089dd65129c9256031f00c5a32b4618da76",
+  "seed": 20261227,
+  "n_expected_ids": 13,
+  "expected_ids_sha256": "8c80a6728eab9383da21cf71ac9fa6c9cd2ef7996aedc6531e6d24ce0e88d322",
+  "allowed_separate_comparators": [
+    "COMPARATOR_HEX_NON_DLP"
+  ],
+  "batch": "pilot_uct_vs_random",
+  "per_game_ms": 10000,
+  "csv_sha256": "8f365ffd3165a6ab3c466580682d7ea24ca53440eb90a1fd90593cf290af3fa9",
+  "v1_to_v2_migration_audit": {
+    "migrated_from_schema": "gate1_5_cache_manifest_v1",
+    "previous_v1_script_sha256": "5bcfb21bcb33a1f5ac9df54cd40114aed87876821285ac6c28f4e5d93d1ba9a3",
+    "migration_date_utc": "2026-12-27",
+    "non_retroactive_caveat": "One-time audited v1->v2 migration fingerprinting existing untouched cache on disk; protects against future tampering but does NOT retroactively certify original execution."
+  }
+}

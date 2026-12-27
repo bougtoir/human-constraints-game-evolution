@@ -1,0 +1,829 @@
+{
+  "schema_version": "gate2_closure_summary_v2",
+  "rubric_sha256": "6e92969f20f4642d8ea9f13f705cc58ed4364ccc62ec5bd2c8ae9163bacb3c90",
+  "v1_archive_csv_sha256": "0e534e43d94306da04dd1d20b4e923824f7574d4eb429af08aad197948c2826a",
+  "feature_epistemic_label": "syntactic_generator_and_predicate_head_proportions",
+  "n_games_evaluated": 539,
+  "parse_ok_count": 539,
+  "contextual_unknown_share_summary": {
+    "mean": 0.1145,
+    "median": 0.0977,
+    "p95": 0.276,
+    "max": 0.6899,
+    "n_games_gt_20pct_unknown": 81
+  },
+  "bookkeeping_before_after_equipment_move_fix": {
+    "Shogi": {
+      "instance_id": "DLP_GAME_18",
+      "v1_bookkeeping_share": 0.8165,
+      "v2_bookkeeping_share": 0.6454,
+      "v2_equipment_move_nodes": 78,
+      "v2_play_only_nodes": 95,
+      "v2_total_nodes": 485
+    },
+    "Xiangqi": {
+      "instance_id": "DLP_GAME_21",
+      "v1_bookkeeping_share": 0.9008,
+      "v2_bookkeeping_share": 0.4122,
+      "v2_equipment_move_nodes": 58,
+      "v2_play_only_nodes": 20,
+      "v2_total_nodes": 131
+    },
+    "Taikyoku Shogi": {
+      "instance_id": "DLP_GAME_449",
+      "v1_bookkeeping_share": 0.9968,
+      "v2_bookkeeping_share": 0.2344,
+      "v2_equipment_move_nodes": 5165,
+      "v2_play_only_nodes": 14,
+      "v2_total_nodes": 6315
+    },
+    "Chess": {
+      "instance_id": "DLP_GAME_16",
+      "v1_bookkeeping_share": 0.5517,
+      "v2_bookkeeping_share": 0.5086,
+      "v2_equipment_move_nodes": 0,
+      "v2_play_only_nodes": 49,
+      "v2_total_nodes": 116
+    },
+    "Oware": {
+      "instance_id": "DLP_GAME_42",
+      "v1_bookkeeping_share": 0.4342,
+      "v2_bookkeeping_share": 0.2632,
+      "v2_equipment_move_nodes": 0,
+      "v2_play_only_nodes": 41,
+      "v2_total_nodes": 76
+    }
+  },
+  "validation_120_contexts_audit": {
+    "n_contexts": 120,
+    "n_games": 24,
+    "n_families_covered": 13,
+    "total_families_in_cohort": 13,
+    "is_human_annotation": false,
+    "method_label": "automated_lexical_vs_contextual_v2_comparison_not_accuracy",
+    "overall_agreement_lexical_vs_contextual": 0.5667,
+    "collision_heads_agreement": 0.3256,
+    "non_collision_heads_agreement": 0.7013,
+    "v1_vs_v2_reclassified_contexts_n": 25,
+    "blind_author_sheet": "results/blind_author_annotation_sheet_120.csv",
+    "separate_answer_key": "results/blind_author_annotation_key_120.csv",
+    "top_vocabulary_collisions": [
+      {
+        "head": "if",
+        "lexical": "action_restriction",
+        "contextual": "post_move_effect",
+        "section": "play",
+        "count": 1617
+      },
+      {
+        "head": "if",
+        "lexical": "action_restriction",
+        "contextual": "post_move_effect",
+        "section": "equipment_move",
+        "count": 900
+      },
+      {
+        "head": "if",
+        "lexical": "action_restriction",
+        "contextual": "action_restriction",
+        "section": "play",
+        "count": 806
+      },
+      {
+        "head": "play",
+        "lexical": "action_generation",
+        "contextual": "terminal_turn_utility",
+        "section": "play",
+        "count": 779
+      },
+      {
+        "head": "or",
+        "lexical": "action_generation",
+        "contextual": "action_generation",
+        "section": "equipment_move",
+        "count": 448
+      },
+      {
+        "head": "if",
+        "lexical": "action_restriction",
+        "contextual": "terminal_turn_utility",
+        "section": "end",
+        "count": 339
+      },
+      {
+        "head": "or",
+        "lexical": "action_generation",
+        "contextual": "action_generation",
+        "section": "play",
+        "count": 278
+      },
+      {
+        "head": "or",
+        "lexical": "action_generation",
+        "contextual": "action_restriction",
+        "section": "play",
+        "count": 216
+      },
+      {
+        "head": "if",
+        "lexical": "action_restriction",
+        "contextual": "action_restriction",
+        "section": "equipment_move",
+        "count": 132
+      },
+      {
+        "head": "if",
+        "lexical": "action_restriction",
+        "contextual": "equipment_setup_bookkeeping",
+        "section": "equipment",
+        "count": 121
+      },
+      {
+        "head": "or",
+        "lexical": "action_generation",
+        "contextual": "equipment_setup_bookkeeping",
+        "section": "equipment",
+        "count": 52
+      },
+      {
+        "head": "or",
+        "lexical": "action_generation",
+        "contextual": "action_restriction",
+        "section": "equipment_move",
+        "count": 47
+      },
+      {
+        "head": "or",
+        "lexical": "action_generation",
+        "contextual": "terminal_turn_utility",
+        "section": "end",
+        "count": 26
+      },
+      {
+        "head": "or",
+        "lexical": "action_generation",
+        "contextual": "post_move_effect",
+        "section": "play",
+        "count": 12
+      },
+      {
+        "head": "or",
+        "lexical": "action_generation",
+        "contextual": "unknown",
+        "section": "root",
+        "count": 9
+      }
+    ]
+  },
+  "primary_539_estimands": {
+    "ctx_gen_share": {
+      "n_valid": 539,
+      "pooled_spearman": 0.470692,
+      "board_family_fe_partial": {
+        "point": 0.20024,
+        "ci_low": -0.173754,
+        "ci_high": 0.38683,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": -0.153407,
+      "excl_mancala_board_family_fe": {
+        "point": 0.060573,
+        "ci_low": -0.216515,
+        "ci_high": 0.429485,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": 0.181101,
+        "ci_low": -0.172637,
+        "ci_high": 0.405635,
+        "n_valid_boot": 1000
+      }
+    },
+    "ctx_rest_share": {
+      "n_valid": 539,
+      "pooled_spearman": -0.376369,
+      "board_family_fe_partial": {
+        "point": -0.149564,
+        "ci_low": -0.371964,
+        "ci_high": -0.05531,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.211753,
+      "excl_mancala_board_family_fe": {
+        "point": -0.246228,
+        "ci_low": -0.411486,
+        "ci_high": -0.072126,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.176766,
+        "ci_low": -0.378532,
+        "ci_high": -0.030448,
+        "n_valid_boot": 1000
+      }
+    },
+    "ctx_log_rest_gen_ratio": {
+      "n_valid": 539,
+      "pooled_spearman": -0.470221,
+      "board_family_fe_partial": {
+        "point": -0.249691,
+        "ci_low": -0.384148,
+        "ci_high": -0.174687,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.251139,
+      "excl_mancala_board_family_fe": {
+        "point": -0.267913,
+        "ci_low": -0.339911,
+        "ci_high": -0.066051,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.255466,
+        "ci_low": -0.365159,
+        "ci_high": -0.155474,
+        "n_valid_boot": 1000
+      }
+    },
+    "ctx_gen_share_known_denom": {
+      "n_valid": 539,
+      "pooled_spearman": 0.453702,
+      "board_family_fe_partial": {
+        "point": 0.185826,
+        "ci_low": -0.20708,
+        "ci_high": 0.358626,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": -0.146091,
+      "excl_mancala_board_family_fe": {
+        "point": 0.025078,
+        "ci_low": -0.249924,
+        "ci_high": 0.4074,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": 0.161615,
+        "ci_low": -0.199482,
+        "ci_high": 0.356377,
+        "n_valid_boot": 1000
+      }
+    },
+    "ctx_rest_share_known_denom": {
+      "n_valid": 539,
+      "pooled_spearman": -0.372896,
+      "board_family_fe_partial": {
+        "point": -0.150392,
+        "ci_low": -0.369759,
+        "ci_high": -0.065587,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.213869,
+      "excl_mancala_board_family_fe": {
+        "point": -0.24703,
+        "ci_low": -0.403704,
+        "ci_high": -0.076774,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.174567,
+        "ci_low": -0.382641,
+        "ci_high": -0.030306,
+        "n_valid_boot": 1000
+      }
+    },
+    "exec_gen_share": {
+      "n_valid": 539,
+      "pooled_spearman": 0.515612,
+      "board_family_fe_partial": {
+        "point": 0.302719,
+        "ci_low": 0.179747,
+        "ci_high": 0.463911,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": -0.142034,
+      "excl_mancala_board_family_fe": {
+        "point": 0.350605,
+        "ci_low": 0.077146,
+        "ci_high": 0.490401,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": 0.316024,
+        "ci_low": 0.214562,
+        "ci_high": 0.50009,
+        "n_valid_boot": 1000
+      }
+    },
+    "exec_rest_share": {
+      "n_valid": 539,
+      "pooled_spearman": -0.274148,
+      "board_family_fe_partial": {
+        "point": -0.076523,
+        "ci_low": -0.281135,
+        "ci_high": 0.040421,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.290382,
+      "excl_mancala_board_family_fe": {
+        "point": -0.201902,
+        "ci_low": -0.300192,
+        "ci_high": -0.007166,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.111962,
+        "ci_low": -0.305002,
+        "ci_high": 0.047455,
+        "n_valid_boot": 1000
+      }
+    },
+    "exec_log_rest_gen_ratio": {
+      "n_valid": 539,
+      "pooled_spearman": -0.470221,
+      "board_family_fe_partial": {
+        "point": -0.249691,
+        "ci_low": -0.384148,
+        "ci_high": -0.174687,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.251139,
+      "excl_mancala_board_family_fe": {
+        "point": -0.267913,
+        "ci_low": -0.339911,
+        "ci_high": -0.066051,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.255466,
+        "ci_low": -0.365159,
+        "ci_high": -0.155474,
+        "n_valid_boot": 1000
+      }
+    },
+    "play_only_gen_share": {
+      "n_valid": 539,
+      "pooled_spearman": 0.565634,
+      "board_family_fe_partial": {
+        "point": 0.287541,
+        "ci_low": 0.127421,
+        "ci_high": 0.442806,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": -0.053348,
+      "excl_mancala_board_family_fe": {
+        "point": 0.313207,
+        "ci_low": 0.039898,
+        "ci_high": 0.478805,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": 0.286317,
+        "ci_low": 0.126371,
+        "ci_high": 0.462413,
+        "n_valid_boot": 1000
+      }
+    },
+    "play_only_rest_share": {
+      "n_valid": 539,
+      "pooled_spearman": -0.335842,
+      "board_family_fe_partial": {
+        "point": -0.07705,
+        "ci_low": -0.306891,
+        "ci_high": 0.03661,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.327682,
+      "excl_mancala_board_family_fe": {
+        "point": -0.182322,
+        "ci_low": -0.355247,
+        "ci_high": 0.037487,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.115106,
+        "ci_low": -0.342731,
+        "ci_high": 0.022166,
+        "n_valid_boot": 1000
+      }
+    },
+    "play_only_log_rest_gen_ratio": {
+      "n_valid": 539,
+      "pooled_spearman": -0.484985,
+      "board_family_fe_partial": {
+        "point": -0.233835,
+        "ci_low": -0.390488,
+        "ci_high": -0.142966,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.277881,
+      "excl_mancala_board_family_fe": {
+        "point": -0.214738,
+        "ci_low": -0.313196,
+        "ci_high": -0.029195,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.214831,
+        "ci_low": -0.335602,
+        "ci_high": -0.131018,
+        "n_valid_boot": 1000
+      }
+    },
+    "raw_ctx_gen_share": {
+      "n_valid": 539,
+      "pooled_spearman": 0.45402,
+      "board_family_fe_partial": {
+        "point": 0.170339,
+        "ci_low": -0.166835,
+        "ci_high": 0.366215,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": -0.138002,
+      "excl_mancala_board_family_fe": {
+        "point": 0.040707,
+        "ci_low": -0.200216,
+        "ci_high": 0.40434,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": 0.148603,
+        "ci_low": -0.146618,
+        "ci_high": 0.399453,
+        "n_valid_boot": 1000
+      }
+    },
+    "raw_ctx_rest_share": {
+      "n_valid": 539,
+      "pooled_spearman": -0.411773,
+      "board_family_fe_partial": {
+        "point": -0.185671,
+        "ci_low": -0.398733,
+        "ci_high": -0.070084,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.201576,
+      "excl_mancala_board_family_fe": {
+        "point": -0.254913,
+        "ci_low": -0.441548,
+        "ci_high": -0.069857,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.215922,
+        "ci_low": -0.397761,
+        "ci_high": -0.074739,
+        "n_valid_boot": 1000
+      }
+    },
+    "raw_ctx_log_rest_gen_ratio": {
+      "n_valid": 539,
+      "pooled_spearman": -0.492244,
+      "board_family_fe_partial": {
+        "point": -0.276545,
+        "ci_low": -0.365643,
+        "ci_high": -0.154306,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.242824,
+      "excl_mancala_board_family_fe": {
+        "point": -0.284092,
+        "ci_low": -0.38495,
+        "ci_high": -0.048936,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.274858,
+        "ci_low": -0.371303,
+        "ci_high": -0.178028,
+        "n_valid_boot": 1000
+      }
+    },
+    "lex_gen_share": {
+      "n_valid": 539,
+      "pooled_spearman": -0.167681,
+      "board_family_fe_partial": {
+        "point": 0.074856,
+        "ci_low": -0.236058,
+        "ci_high": 0.270675,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": -0.049021,
+      "excl_mancala_board_family_fe": {
+        "point": -0.018893,
+        "ci_low": -0.272064,
+        "ci_high": 0.308711,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": 0.046512,
+        "ci_low": -0.227023,
+        "ci_high": 0.295939,
+        "n_valid_boot": 1000
+      }
+    },
+    "lex_rest_share": {
+      "n_valid": 539,
+      "pooled_spearman": -0.28794,
+      "board_family_fe_partial": {
+        "point": -0.205954,
+        "ci_low": -0.317616,
+        "ci_high": -0.106762,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.21424,
+      "excl_mancala_board_family_fe": {
+        "point": -0.213937,
+        "ci_low": -0.304543,
+        "ci_high": 0.039974,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.216812,
+        "ci_low": -0.308979,
+        "ci_high": -0.116025,
+        "n_valid_boot": 1000
+      }
+    },
+    "lex_log_rest_gen_ratio": {
+      "n_valid": 539,
+      "pooled_spearman": -0.193209,
+      "board_family_fe_partial": {
+        "point": -0.204515,
+        "ci_low": -0.34719,
+        "ci_high": -0.042966,
+        "n_valid_boot": 1000
+      },
+      "excl_mancala_pooled": 0.192921,
+      "excl_mancala_board_family_fe": {
+        "point": -0.209162,
+        "ci_low": -0.372903,
+        "ci_high": 0.136477,
+        "n_valid_boot": 1000
+      },
+      "excl_high_unknown_gt20pct_n": 458,
+      "excl_high_unknown_gt20pct_board_family_fe": {
+        "point": -0.211107,
+        "ci_low": -0.355462,
+        "ci_high": -0.061452,
+        "n_valid_boot": 1000
+      }
+    }
+  },
+  "predictive_benchmark": {
+    "n_games": 539,
+    "n_unique_full_name_retaining_ast_hashes": 539,
+    "n_unique_exact_fp_clusters": 525,
+    "n_non_singleton_alpha_norm_groups": 9,
+    "n_unique_struct_tuple_clusters": 522,
+    "n_families": 13,
+    "fingerprint_terminology_note": "full_ast_sha256_16 retains game titles/identifiers; alpha_norm_fp16 (canon_ast_fp16) uses the shared src.lud_semantic.compute_alpha_norm_ast_fingerprint() identical to script 08; struct_tuple_key is a conservative structural-tuple sensitivity grouping. Neither alpha_norm_fp16 nor struct_tuple_key is a claim of full semantic equivalence.",
+    "group_fold_ledger_file": "results/gate2_group_fold_ledger_539.csv",
+    "preprocessing": "Strictly within training folds (SimpleImputer + StandardScaler + OneHotEncoder(handle_unknown='ignore') + Ridge(alpha=10.0))",
+    "ctx_feature_cols": [
+      "ctx_gen_share",
+      "ctx_rest_share",
+      "ctx_log_rest_gen_ratio",
+      "exec_log_rest_gen_ratio"
+    ],
+    "rowwise_10fold_cv": {
+      "board_family": 0.641381,
+      "board_family_plus_ast": 0.64853,
+      "delta_ast_over_base": 0.007149,
+      "board_family_plus_contextual_only": 0.662501,
+      "delta_contextual_only_over_base": 0.021119,
+      "board_family_plus_ast_plus_contextual": 0.662397,
+      "delta_contextual_over_ast": 0.013866
+    },
+    "exact_fingerprint_groupkfold_10": {
+      "board_family": 0.642697,
+      "board_family_plus_ast": 0.650785,
+      "delta_ast_over_base": 0.008088,
+      "board_family_plus_contextual_only": 0.661486,
+      "delta_contextual_only_over_base": 0.01879,
+      "board_family_plus_ast_plus_contextual": 0.661047,
+      "delta_contextual_over_ast": 0.010262
+    },
+    "near_duplicate_struct_tuple_groupkfold_10": {
+      "board_family": 0.643778,
+      "board_family_plus_ast": 0.651683,
+      "delta_ast_over_base": 0.007905,
+      "board_family_plus_contextual_only": 0.665017,
+      "delta_contextual_only_over_base": 0.021239,
+      "board_family_plus_ast_plus_contextual": 0.665052,
+      "delta_contextual_over_ast": 0.013369
+    },
+    "optional_lofo_sensitivity": {
+      "board_family": 0.246424,
+      "board_family_plus_ast": 0.281973,
+      "delta_ast_over_base": 0.035549,
+      "board_family_plus_contextual_only": 0.357509,
+      "delta_contextual_only_over_base": 0.111085,
+      "board_family_plus_ast_plus_contextual": 0.341565,
+      "delta_contextual_over_ast": 0.059592
+    },
+    "official_ludii_concepts_benchmark": {
+      "status_label": "EXPLORATORY_NAME_MATCHED_BENCHMARK_NO_ESTABLISHED_SUPERIORITY_OVER_OFFICIAL_CONCEPTS",
+      "ludii_concepts_total_rows": 720,
+      "ludii_concepts_duplicate_norm_names": 0,
+      "cohort_duplicate_norm_names": 0,
+      "matched_n": 235,
+      "unmatched_n": 304,
+      "unique_exact_fp_clusters_in_matched": 228,
+      "official_concept_cols_used": [
+        "AddDecision",
+        "StepDecision",
+        "SlideDecision",
+        "LeapDecision",
+        "HopDecision",
+        "MoveConditions",
+        "CanMove",
+        "CanNotMove",
+        "PieceConditions",
+        "NumPlayableSites",
+        "NumComponentsType",
+        "NumPlayPhase",
+        "SowRemove",
+        "SwapPieces",
+        "Remove"
+      ],
+      "total_missing_cells_before_imputation": 0,
+      "total_nonnumeric_cells": 0,
+      "imputation_policy": "In-fold median SimpleImputer only if needed; 0 missing/nonnumeric cells observed in all 15 columns (no silent fillna(0)).",
+      "count_transform_note": "log1p applied to NumPlayableSites, NumComponentsType, NumPlayPhase (prevents Taikyoku Shogi 596-piece linear outlier explosion).",
+      "cv_scheme": "GroupKFold(10) by shared alpha-normalized canon_ast_fp16 with in-fold StandardScaler + OneHotEncoder + Ridge(alpha=10.0)",
+      "cv_r2_board_family": 0.679386,
+      "cv_r2_base_plus_official": 0.699914,
+      "delta_r2_official_over_base": 0.020528,
+      "cv_r2_base_plus_official_plus_ast": 0.693634,
+      "delta_r2_ast_over_official": -0.006281,
+      "cv_r2_base_plus_official_plus_ctx": 0.700498,
+      "delta_r2_ctx_only_over_official": 0.000584,
+      "cv_r2_base_plus_official_plus_ast_and_ctx": 0.690879,
+      "delta_r2_joint_ast_and_ctx_over_official": -0.009035,
+      "delta_r2_ctx_over_official_plus_ast": -0.002754
+    }
+  },
+  "out_of_sample_cv_r2_all_539": {
+    "board_family": 0.642697,
+    "board_family_plus_ast": 0.650785,
+    "delta_ast_over_base": 0.008088,
+    "board_family_plus_contextual_only": 0.661486,
+    "delta_contextual_only_over_base": 0.01879,
+    "board_family_plus_ast_plus_contextual": 0.661047,
+    "delta_contextual_over_ast": 0.010262
+  },
+  "official_ludii_concepts_baseline": {
+    "status_label": "EXPLORATORY_NAME_MATCHED_BENCHMARK_NO_ESTABLISHED_SUPERIORITY_OVER_OFFICIAL_CONCEPTS",
+    "ludii_concepts_total_rows": 720,
+    "ludii_concepts_duplicate_norm_names": 0,
+    "cohort_duplicate_norm_names": 0,
+    "matched_n": 235,
+    "unmatched_n": 304,
+    "unique_exact_fp_clusters_in_matched": 228,
+    "official_concept_cols_used": [
+      "AddDecision",
+      "StepDecision",
+      "SlideDecision",
+      "LeapDecision",
+      "HopDecision",
+      "MoveConditions",
+      "CanMove",
+      "CanNotMove",
+      "PieceConditions",
+      "NumPlayableSites",
+      "NumComponentsType",
+      "NumPlayPhase",
+      "SowRemove",
+      "SwapPieces",
+      "Remove"
+    ],
+    "total_missing_cells_before_imputation": 0,
+    "total_nonnumeric_cells": 0,
+    "imputation_policy": "In-fold median SimpleImputer only if needed; 0 missing/nonnumeric cells observed in all 15 columns (no silent fillna(0)).",
+    "count_transform_note": "log1p applied to NumPlayableSites, NumComponentsType, NumPlayPhase (prevents Taikyoku Shogi 596-piece linear outlier explosion).",
+    "cv_scheme": "GroupKFold(10) by shared alpha-normalized canon_ast_fp16 with in-fold StandardScaler + OneHotEncoder + Ridge(alpha=10.0)",
+    "cv_r2_board_family": 0.679386,
+    "cv_r2_base_plus_official": 0.699914,
+    "delta_r2_official_over_base": 0.020528,
+    "cv_r2_base_plus_official_plus_ast": 0.693634,
+    "delta_r2_ast_over_official": -0.006281,
+    "cv_r2_base_plus_official_plus_ctx": 0.700498,
+    "delta_r2_ctx_only_over_official": 0.000584,
+    "cv_r2_base_plus_official_plus_ast_and_ctx": 0.690879,
+    "delta_r2_joint_ast_and_ctx_over_official": -0.009035,
+    "delta_r2_ctx_over_official_plus_ast": -0.002754
+  },
+  "post_hoc_pilot_30_and_24_reproduction": {
+    "pilot_30_all": {
+      "share_generation": {
+        "raw_spearman": 0.520868,
+        "board_family_rank_partial": 0.467007
+      },
+      "restriction_to_generation_ratio": {
+        "raw_spearman": -0.473,
+        "board_family_rank_partial": -0.469711
+      },
+      "share_restriction": {
+        "raw_spearman": -0.360946,
+        "board_family_rank_partial": -0.45679
+      }
+    },
+    "pilot_24_excl_mancala": {
+      "share_generation": {
+        "raw_spearman": 0.183529,
+        "board_family_rank_partial": 0.493428
+      },
+      "restriction_to_generation_ratio": {
+        "raw_spearman": -0.14182,
+        "board_family_rank_partial": -0.459777
+      },
+      "share_restriction": {
+        "raw_spearman": -0.145816,
+        "board_family_rank_partial": -0.466291
+      }
+    }
+  },
+  "candidate_22_pairs_source_audit": {
+    "status_label": "DEMOTED_HEURISTIC_STRUCTURAL_OVERLAP_NOT_CONTROLLED_CONTRASTS",
+    "n_pairs": 22,
+    "both_have_board_n": 5,
+    "same_canonical_board_sha256_n": 3,
+    "both_have_pieces_n": 21,
+    "same_recursive_piece_set_n": 17,
+    "both_have_start_n": 20,
+    "same_canonical_start_sha256_n": 7,
+    "both_have_end_n": 22,
+    "same_canonical_end_sha256_n": 11,
+    "all_four_sections_match_non_missing_n": 0
+  },
+  "same40_policy_audit": {
+    "n_panel_dlp": 72,
+    "n_uct_valid": 40,
+    "n_uct_excluded_timeout": 32,
+    "uct_four_accepted_episodes_completed_plus_censored_n": 24,
+    "uct_four_fully_completed_without_censoring_n": 20,
+    "same40_random_move_median": {
+      "n": 40,
+      "pooled": -0.2517,
+      "board_adj": -0.4272,
+      "board_family_fe": -0.025,
+      "excl_mancala_pooled": 0.0522
+    },
+    "same40_uct_move_median": {
+      "n": 40,
+      "pooled": -0.2055,
+      "board_adj": -0.3895,
+      "board_family_fe": -0.0649,
+      "excl_mancala_pooled": 0.1522
+    },
+    "same40_random_ep_mean": {
+      "n": 40,
+      "pooled": -0.2672,
+      "board_adj": -0.5083,
+      "board_family_fe": -0.31,
+      "excl_mancala_pooled": 0.0074
+    },
+    "same40_uct_ep_mean": {
+      "n": 40,
+      "pooled": -0.2349,
+      "board_adj": -0.4764,
+      "board_family_fe": -0.2539,
+      "excl_mancala_pooled": 0.0747
+    },
+    "missingness_profile": {
+      "valid_40_median_ast": 117.5,
+      "excluded_32_median_ast": 343.0,
+      "valid_40_median_board_sites": 24.5,
+      "excluded_32_median_board_sites": 64.0,
+      "valid_40_median_rnd_bf": 5.0,
+      "excluded_32_median_rnd_bf": 32.0,
+      "excluded_by_family": {
+        "Chess_Chaturanga_Family": 8,
+        "Mancala_Sowing_Family": 7,
+        "Chess_Shogi_Family": 4,
+        "War_Leaping_Draughts_Alquerque_Family": 3,
+        "Space_Territory_Go_Family": 3,
+        "Chess_Xiangqi_Family": 3,
+        "War_Custodial_Tafl_Family": 2,
+        "Race_Family": 1,
+        "War_Replacement_Other_Uncertain": 1
+      }
+    }
+  }
+}

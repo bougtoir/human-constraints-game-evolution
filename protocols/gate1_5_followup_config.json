@@ -1,0 +1,97 @@
+{
+  "config_version": "gate1_5_posthoc_followup_v1.0",
+  "epistemic_status": "OPENLY_POST_HOC_FOLLOWUP_LOCKED_BEFORE_GATE1_5_EXECUTION",
+  "created_jst": "2026-12-27",
+  "protocol_amendment_history": [
+    {
+      "stage": "Gate 1D v1.0 (pre-outcome)",
+      "sha256": "383fdb5f87ce08205bdd30728d652410d8df762efa670574571e69df4829ea11",
+      "description": "Original pre-outcome protocol on N=545 before option/match AST repair, timeout separation, and dice-match exclusion."
+    },
+    {
+      "stage": "Gate 1D v1.1 (post-review timeout & option repair)",
+      "sha256": "0da26582f873d6c966ed63bb39bd4eb89945f009e0c90dc13994c840c7562faa",
+      "description": "Separated wall-clock timeout from 200-ply censoring; bumped corpus budget to 4000ms; expanded default options and match subgames."
+    },
+    {
+      "stage": "Gate 1D v1.2 (post-review stochastic match exclusion)",
+      "sha256": "4e955e88ed2e906263be435bec42c9226c5e55f65364d4236845b1a1c36e3890",
+      "description": "Excluded 5 dice-based (match ...) tables games via AST stochastic ludeme check -> N=540 primary, N=520 Observed/Described."
+    },
+    {
+      "stage": "Gate 1D v1.3 (post-review UCT/random timeout symmetry)",
+      "sha256": "b6c7f9f07e15329e03f7607d786a4a25560477b35e1fcfed6c45f4a9e910a619",
+      "description": "Excluded timed-out episodes identically from UCT and random branching factors; pilot budget 10000ms."
+    },
+    {
+      "stage": "Gate 1.5 v1.0 (this locked follow-up config)",
+      "sha256": "LOCKED_IN_SIDECAR_SHA256",
+      "description": "Openly post-hoc scientific closure: family heterogeneity, LOFO(AST-BF), near-duplicate deduplication, mechanistic rule-function pilot (<=30 games), 72-game fixed-iteration UCT vs Random policy & censoring panel, and Collins (2026) nested grouped CV + crossed bootstrap."
+    }
+  ],
+  "pinned_sources": {
+    "dlp_commit": "e6080396d76e29504167c29e7f35d76fa6bbbcb3",
+    "ludii_tag": "v1.3.14",
+    "ludii_commit": "8ba67089dd65129c9256031f00c5a32b4618da76",
+    "collins_commit": "9e52b3acf1a95f81e20d2e4644b01c219557e81e"
+  },
+  "corpus_counts": {
+    "n_eligible_primary": 540,
+    "n_observed_or_described_eligible": 520,
+    "separate_modern_comparator": "COMPARATOR_HEX_NON_DLP"
+  },
+  "family_heterogeneity": {
+    "primary_x": "expanded_ast_nodes",
+    "primary_y": "bf_median",
+    "secondary_descriptors": [
+      "expanded_unique_ludeme_count",
+      "piece_def_count_syntax",
+      "conditional_head_count_syntax",
+      "expanded_max_ast_depth",
+      "expanded_gzip_bytes_impl_dependent"
+    ],
+    "min_family_size_sensitivity_thresholds": [5, 10, 15],
+    "n_bootstrap_games": 1000,
+    "n_bootstrap_families": 1000,
+    "seed": 20261227
+  },
+  "rule_function_pilot": {
+    "max_representative_instances": 30,
+    "target_families": [
+      "Mancala_Sowing_Family",
+      "War_Capture_Alquerque_Draughts",
+      "Chess_Tafl_Chaturanga_Family",
+      "Race_Tables_Family",
+      "Space_Connection_Alignment_Territorial"
+    ],
+    "instances_per_family": 6,
+    "seed": 20261227
+  },
+  "policy_and_censoring_panel": {
+    "target_panel_size": 72,
+    "sampling_strategy": "stratified_by_family_proportional_with_small_family_inclusion_fixed_seed_outcome_blind",
+    "n_random_episodes": 10,
+    "n_uct_episodes": 4,
+    "uct_mode": "fixed_iterations_per_move",
+    "uct_iterations_per_move": 64,
+    "max_plies": 200,
+    "per_game_random_ms": 12000,
+    "per_game_uct_ms": 20000,
+    "base_seed": 20261227,
+    "episode_seed_formula": "sha256(f'{instance_id}|{policy}|{episode_idx}|{base_seed}')[:8] as signed int64"
+  },
+  "collins_human_closure": {
+    "primary_endpoint": "log1p_time_read",
+    "secondary_endpoints": [
+      "used_scratchpad",
+      "log1p_scratchpad_rollouts",
+      "how_fun_score_secondary_distinct_outcome"
+    ],
+    "ridge_alpha_grid": [0.01, 0.1, 1.0, 10.0, 100.0, 1000.0],
+    "outer_group_folds": 10,
+    "inner_group_folds": 5,
+    "infinity_replacement_grid": [10, 20, 50],
+    "n_crossed_bootstrap": 500,
+    "seed": 20261227
+  }
+}

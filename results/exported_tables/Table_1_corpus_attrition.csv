@@ -1,0 +1,22 @@
+stage_or_quantity,value
+DLP catalogue total,1456.0
+Eligible deterministic 2-player games,540.0
+Valid finite branching summaries (Primary N),539.0
+Valid rough B^D heuristic summaries,537.0
+Observed/Described eligible,520.0
+Observed/Described valid BF,519.0
+Mancala sowing valid BF,192.0
+Excluding Mancala valid BF,347.0
+Episodes requested,5400.0
+Episodes accepted,5335.0
+Episodes completed,2621.0
+Episodes 200-ply right-censored,2714.0
+Pooled 200-ply censoring rate,0.5087
+Per-game mean censoring rate,0.5115
+Episodes wall-clock interrupted,11.0
+Episodes not started,54.0
+Alpha-normalized AST groups,525.0
+Non-singleton alpha-normalized groups,9.0
+Structural-tuple groups,522.0
+Official 15 static concepts matched N,235.0
+Official matched alpha-normalized groups,228.0

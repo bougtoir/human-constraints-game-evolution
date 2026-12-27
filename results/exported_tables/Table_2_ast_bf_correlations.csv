@@ -1,0 +1,9 @@
+specification,n_games,estimate,cluster_ci95_lo,cluster_ci95_hi,n_clusters
+Pooled Spearman (all valid BF),539.0,-0.2468,-0.4999,0.5109,13
+Pooled Spearman (excluding Mancala),347.0,0.3372,-0.0257,0.5696,12
+Linear board + 13 mechanism-stratum FE,539.0,-0.1786,-0.2885,-0.0431,13
+Nonlinear board + 13 mechanism-stratum FE,539.0,-0.1856,-0.3022,-0.053,13
+Board + FE (excluding Mancala),347.0,-0.1851,-0.3057,0.087,12
+Board + FE (Observed/Described stratum),519.0,-0.1861,-0.2943,-0.0594,13
+Board + FE (alpha-normalized dedup.),525.0,-0.1799,,,13
+"LOFO point range (13 strata; min/max, not CI)",,,-0.1968,-0.1708,13

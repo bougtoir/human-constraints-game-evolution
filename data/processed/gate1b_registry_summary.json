@@ -1,0 +1,48 @@
+{
+  "ludii_v1314_norm_name_collisions": 5,
+  "dlp_repo_norm_name_collisions": 2,
+  "attrition": {
+    "01_total_dlp_sql_games": 1456,
+    "02_dlp_flag_games": 1047,
+    "03_dlp_non_wishlist_games": 729,
+    "04_dlp_non_wish_AND_exact_unique_lud": 728,
+    "05_AND_board_lud": 716,
+    "06_AND_no_explicit_placeholder": 716,
+    "07_AND_syntax_parse_ok": 716,
+    "08_AND_official_ludii_v1314_compile_ok": 716,
+    "09_AND_init_and_legal_moves_ok": 716,
+    "10_AND_two_player_compiled": 650,
+    "11_AND_deterministic_perfect_info_sequential_ELIGIBLE_PRIMARY": 540,
+    "12_AND_has_observed_or_described_ruleset": 520
+  },
+  "eligible_primary_families": {
+    "War_Custodial_Tafl_Family": 16,
+    "Hunt_Family": 72,
+    "Chess_Chaturanga_Family": 54,
+    "Chess_Shogi_Family": 6,
+    "Chess_Xiangqi_Family": 3,
+    "War_Other_Uncertain": 2,
+    "War_Leaping_Draughts_Alquerque_Family": 93,
+    "Mancala_Sowing_Family": 192,
+    "Space_Blocking_Family": 11,
+    "Space_Line_Alignment_Family": 76,
+    "Space_Territory_Go_Family": 5,
+    "War_Replacement_Other_Uncertain": 5,
+    "Race_Family": 5
+  },
+  "hex_comparator_audit": {
+    "instance_id": "COMPARATOR_HEX_NON_DLP",
+    "lud_path": "board/space/connection/Hex.lud",
+    "official_compile_ok": "true",
+    "game_init_ok": "true",
+    "legal_move_gen_ok": "true",
+    "players_compiled": "2",
+    "board_sites": "121",
+    "init_legal_moves": "121",
+    "is_stochastic": "false",
+    "has_hidden_info": "false",
+    "is_simultaneous": "false",
+    "error_stage": "NONE",
+    "error_msg": ""
+  }
+}

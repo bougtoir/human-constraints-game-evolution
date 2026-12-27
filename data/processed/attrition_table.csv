@@ -1,0 +1,13 @@
+stage_id,stage_description,n_remaining,n_dropped_at_stage,pct_of_total_sql
+01_total_dlp_sql_games,All games in DLP GameDatabase SQL (commit e6080396d76e),1456,0,100.0
+02_dlp_flag_games,AND DLPGame == 1,1047,409,71.91
+03_dlp_non_wishlist_games,AND WishlistGame == 0,729,318,50.07
+04_dlp_non_wish_AND_exact_unique_lud,AND unique non-ambiguous match to official Ludii v1.3.14 .lud,728,1,50.0
+05_AND_board_lud,AND board/ game directory,716,12,49.18
+06_AND_no_explicit_placeholder,AND no explicit [#] placeholder,716,0,49.18
+07_AND_syntax_parse_ok,AND S-expression syntax parse OK,716,0,49.18
+08_AND_official_ludii_v1314_compile_ok,AND official Ludii v1.3.14 GameLoader compile OK,716,0,49.18
+09_AND_init_and_legal_moves_ok,AND game.start() init OK AND initial legal moves > 0,716,0,49.18
+10_AND_two_player_compiled,AND compiled players == 2,650,66,44.64
+11_AND_deterministic_perfect_info_sequential_ELIGIBLE_PRIMARY,"AND deterministic, perfect-info, sequential (ELIGIBLE PRIMARY COHORT)",540,110,37.09
+12_AND_has_observed_or_described_ruleset,AND at least one Observed or Described ruleset in DLP SQL (sensitivity stratum),520,20,35.71

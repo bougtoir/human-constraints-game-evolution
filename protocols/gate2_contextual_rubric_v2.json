@@ -1,0 +1,30 @@
+{
+  "schema_version": "gate2_contextual_rubric_v2",
+  "frozen_date_utc": "2026-12-27",
+  "epistemic_label": "SYNTACTIC_GENERATOR_AND_PREDICATE_HEAD_PROPORTIONS_NOT_VERIFIED_HUMAN_FUNCTIONAL_COUNTS",
+  "tuning_policy": "Grounded strictly in Ludii v1.3.14 S-expression grammar and source structure; NEVER tuned on branching-factor (BF) outcomes.",
+  "equipment_move_rule": {
+    "description": "In Ludii .lud files, executable piece movement definitions (move/moves/or/if/priority/do/forEach*) occur inside (equipment { (piece ...) }). Static equipment declarations remain equipment_setup_bookkeeping, while executable movement subtrees inside (equipment ...) transition to section 'equipment_move' and inherit play-rule contextual classification.",
+    "move_entry_heads": ["move", "moves"],
+    "piece_move_arg_heads": ["move", "moves", "or", "if", "priority", "do", "forEachSite", "forEachPiece", "step", "slide", "leap", "hop", "sow", "add", "promote", "swap", "shoot", "select", "pass"]
+  },
+  "context_propagation": {
+    "if_condition_arg_index": 0,
+    "named_condition_keywords": ["if:"],
+    "named_post_effect_keywords": ["then:", "apply:"],
+    "post_effect_heads": ["then", "apply"],
+    "condition_propagating_heads_in_play": ["and", "not", "=", "!=", "<", "<=", ">", ">=", "is", "no", "all", "any", "can"],
+    "or_rule": "action_restriction when in_condition=true; post_move_effect when in_post_effect=true; action_generation otherwise in play/equipment_move",
+    "pass_rule": "action_generation when in play/equipment_move and not in_condition/in_post_effect",
+    "unknown_policy": "Preserve unmapped/ambiguous nodes strictly as 'unknown'; never force-assign."
+  },
+  "high_unknown_sensitivity_threshold": 0.20,
+  "blind_sample_spec": {
+    "n_games": 24,
+    "contexts_per_game": 5,
+    "max_total_contexts": 120,
+    "cover_all_families": true,
+    "seed": 20261227,
+    "blind_sheet_excludes": ["bf_median", "log10_bf", "old_v1_label", "new_v2_label", "lexical_proxy"]
+  }
+}

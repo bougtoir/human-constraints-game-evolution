@@ -1,0 +1,14 @@
+cohort,model,r2
+Full N=539 (525 alpha-norm grp),Base (Board + 13 strata),0.642697
+Full N=539 (alpha-norm),Base + AST,0.650785
+Full N=539 (alpha-norm),Base + Syntactic (Rubric v2),0.661486
+Full N=539 (alpha-norm),Base + AST + Syntactic,0.661047
+Full N=539 (522 struct-tuple grp),Base,0.643778
+Full N=539 (struct-tuple),Base + AST,0.651683
+Full N=539 (struct-tuple),Base + Syntactic,0.665017
+Full N=539 (struct-tuple),Base + AST + Syntactic,0.665052
+Official Matched N=235 (228 grp),Base,0.679386
+Official Matched N=235,Base + Official 15 Static Concepts,0.699914
+Official Matched N=235,Base + Official + AST,0.693634
+Official Matched N=235,Base + Official + Syntactic,0.700498
+Official Matched N=235,Base + Official + AST + Syntactic,0.690879

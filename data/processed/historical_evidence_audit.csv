@@ -1,0 +1,2225 @@
+evidence_id,game_id,ruleset_id,evidence_type,date_start_signed,date_end_signed,date_span_years,date_precision,has_location,has_kml,has_attested_rules_text,source_count,confidence_multiplier,verified
+2,3,,Artistic depiction,-2592,-2566,26,interval_uncertain,true,false,true,1,100,1
+3,3,2,Artifact,-2435,-525,1910,interval_uncertain,true,false,true,2,100,1
+4,3,2,Artifact,-2402,-1213,1189,interval_uncertain,true,false,true,2,100,1
+5,3,2,Artifact,-2402,-1213,1189,interval_uncertain,true,false,true,2,100,1
+6,3,2,Artifact,-2402,-1213,1189,interval_uncertain,true,false,true,2,100,1
+7,3,1,Artifact,-2402,-1213,1189,interval_uncertain,true,false,true,2,100,1
+8,3,1,Artifact,-2321,,,single_bound_only,true,false,true,3,100,1
+9,3,1,Artifact,-2321,,,single_bound_only,true,false,true,2,100,1
+10,3,,Artifact,-2305,-525,1780,interval_uncertain,true,false,true,4,100,1
+11,3,3,Artifact,-1837,-1819,18,interval_uncertain,true,false,true,4,100,1
+12,3,3,Artifact,-1980,-1760,220,interval_uncertain,true,false,true,2,100,1
+13,3,3,Artifact,-1980,-1760,220,interval_uncertain,true,false,true,5,100,1
+14,3,3,Artifact,-1980,-1760,220,interval_uncertain,true,false,true,2,100,1
+15,3,3,Artifact,-1980,-1540,440,interval_uncertain,true,false,true,2,100,1
+16,3,,Artifact,-1640,-1540,100,interval_uncertain,true,false,true,4,100,1
+17,3,3,Artifact,-1640,-1540,100,interval_uncertain,true,false,true,4,100,1
+18,3,1,Artifact,-1640,-1540,100,interval_uncertain,true,false,true,3,100,1
+19,3,1,Artifact,-1539,-1077,462,interval_uncertain,false,true,true,2,100,1
+20,3,2,Artifact,-1539,-1077,462,interval_uncertain,false,true,true,5,100,1
+21,3,4,Artifact,-1479,-1458,21,interval_uncertain,false,true,true,6,100,1
+22,3,1,Artifact,-1479,-1458,21,interval_uncertain,true,false,true,3,100,1
+23,3,1,Artifact,-1539,-1077,462,interval_uncertain,false,true,true,0,100,1
+24,3,4,Artifact,-1539,-1077,462,interval_uncertain,true,false,true,3,100,1
+25,3,4,Artifact,-1479,-1425,54,interval_uncertain,true,false,true,4,100,1
+26,3,1,Artifact,-1539,-1077,462,interval_uncertain,true,false,true,3,100,1
+27,3,4,Artifact,-1476,-1400,76,interval_uncertain,false,true,true,5,100,1
+28,3,1,Artifact,-1539,-1077,462,interval_uncertain,false,true,true,2,100,1
+29,3,4,Artifact,-1479,-1390,89,interval_uncertain,true,false,true,4,100,1
+30,3,4,Artifact,-1479,-1425,54,interval_uncertain,false,true,true,7,100,1
+31,3,2,Artifact,-1390,-1353,37,interval_uncertain,true,false,true,7,100,1
+32,3,4,Artifact,-1334,-1324,10,interval_uncertain,true,false,true,6,100,1
+33,3,1,Artifact,-1400,-1390,10,interval_uncertain,true,false,true,2,100,1
+34,3,1,Artifact,-1334,-1324,10,interval_uncertain,true,false,true,3,100,1
+35,3,1,Artifact,-1334,-1324,10,interval_uncertain,true,false,true,5,100,1
+36,3,1,Artifact,-1334,-1324,10,interval_uncertain,true,false,true,3,100,1
+37,3,4,Artifact,-1539,-1077,462,interval_uncertain,true,false,true,4,100,1
+38,3,1,Artifact,-1539,-1077,462,interval_uncertain,false,true,true,3,100,1
+39,3,2,Artifact,-1539,-1191,348,interval_uncertain,true,false,true,3,100,1
+40,3,1,Artifact,-1539,-1191,348,interval_uncertain,true,false,true,3,100,1
+41,3,1,Artifact,-1539,-1191,348,interval_uncertain,false,true,true,4,100,1
+42,3,1,Artifact,-1539,-1191,348,interval_uncertain,false,true,true,2,100,1
+43,3,1,Artifact,-1539,-1191,348,interval_uncertain,false,true,true,2,100,1
+44,3,1,Artifact,-1319,-1279,40,interval_uncertain,false,true,true,4,100,1
+45,3,2,Artifact,-1539,-1191,348,interval_uncertain,true,false,true,3,100,1
+46,3,4,Artifact,-1292,-1191,101,interval_uncertain,false,true,true,6,100,1
+47,3,4,Artifact,-980,-838,142,interval_uncertain,false,true,true,1,100,1
+48,3,4,Artifact,-1279,-1213,66,interval_uncertain,false,true,true,5,100,1
+49,3,,Artifact,-1292,-1077,215,interval_uncertain,false,true,true,2,100,1
+50,3,5,Artifact,-1292,-1191,101,interval_uncertain,false,true,true,3,100,1
+51,3,5,Artifact,-1292,-1077,215,interval_uncertain,false,true,true,4,100,1
+52,3,5,Artifact,-1190,-525,665,interval_uncertain,false,true,true,3,100,1
+53,4,,Contemporary text,38,104,66,interval_uncertain,true,false,true,1,100,1
+54,3,,Artifact,-1190,-1077,113,interval_uncertain,true,false,true,5,100,1
+55,3,5,Artifact,-1190,-730,460,interval_uncertain,true,false,true,4,100,1
+56,3,5,Artifact,-1190,-1077,113,interval_uncertain,true,false,true,4,100,1
+57,3,,Artifact,-1190,-1077,113,interval_uncertain,true,false,true,3,100,1
+58,3,5,Artifact,-1190,-1077,113,interval_uncertain,false,true,true,2,100,1
+59,3,,Artifact,-1190,-1077,113,interval_uncertain,false,true,true,2,100,1
+60,3,8,Artifact,-1190,-525,665,interval_uncertain,true,false,true,3,100,1
+61,3,1,Artifact,-1190,-525,665,interval_uncertain,true,false,true,1,100,1
+62,3,1,Artifact,-1190,-525,665,interval_uncertain,true,false,true,2,100,1
+63,3,5,Artifact,-1190,-525,665,interval_uncertain,true,false,true,3,100,1
+64,3,6,Artifact,-1190,-1077,113,interval_uncertain,true,false,true,2,100,1
+65,3,8,Artifact,-690,-664,26,interval_uncertain,true,false,true,3,100,1
+66,3,1,Artifact,-664,-525,139,interval_uncertain,true,false,true,3,100,1
+67,3,4,Artifact,-1190,-746,444,interval_uncertain,true,false,true,2,100,1
+68,3,,Contemporary text,-2543,-2436,107,interval_uncertain,true,false,true,1,100,1
+69,3,,Contemporary text,-2435,-2306,129,interval_uncertain,true,false,true,1,100,1
+70,3,,Artistic depiction,-2435,-2306,129,interval_uncertain,true,false,true,1,100,1
+71,3,,Contemporary text,-2435,-2306,129,interval_uncertain,true,false,true,1,100,1
+72,3,,Artistic depiction,-2435,-2306,129,interval_uncertain,true,false,true,1,100,1
+73,3,,Contemporary text,-2435,-2306,129,interval_uncertain,true,false,true,2,100,1
+74,3,,Artistic depiction,-2435,-2306,129,interval_uncertain,true,false,true,2,100,1
+75,3,,Contemporary text,-2365,-2322,43,interval_uncertain,true,false,true,3,100,1
+76,3,,Artistic depiction,-2365,-2322,43,interval_uncertain,true,false,true,3,100,1
+77,3,,Contemporary text,-2435,-2118,317,interval_uncertain,true,false,true,4,100,1
+78,3,,Artistic depiction,-2435,-2118,317,interval_uncertain,true,false,true,4,100,1
+79,3,,Contemporary text,-2435,-2118,317,interval_uncertain,true,false,true,3,100,1
+80,3,,Artistic depiction,-2435,-2118,317,interval_uncertain,true,false,true,3,100,1
+81,3,,Contemporary text,-2305,-2118,187,interval_uncertain,true,false,true,2,100,1
+82,3,,Artistic depiction,-2305,-2118,187,interval_uncertain,true,false,true,2,100,1
+83,3,,Contemporary text,-2305,-2118,187,interval_uncertain,true,false,true,3,100,1
+84,3,,Artistic depiction,-2305,-2118,187,interval_uncertain,true,false,true,3,100,1
+85,3,,Artistic depiction,-2305,-2118,187,interval_uncertain,true,false,true,3,100,1
+86,3,,Contemporary text,-2302,-2118,184,interval_uncertain,true,false,true,2,100,1
+87,3,,Artistic depiction,-2302,-2118,184,interval_uncertain,true,false,true,2,100,1
+88,3,,Contemporary text,-2305,-2118,187,interval_uncertain,true,false,true,2,100,1
+89,3,,Artistic depiction,-2305,-2118,187,interval_uncertain,true,false,true,2,100,1
+90,3,,Artistic depiction,-2118,-1980,138,interval_uncertain,true,false,true,3,100,1
+91,3,,Artistic depiction,-1939,-1760,179,interval_uncertain,true,false,true,2,100,1
+92,3,,Artistic depiction,-1939,-1760,179,interval_uncertain,true,false,true,2,100,1
+93,3,,Contemporary text,-1939,-1760,179,interval_uncertain,true,false,true,2,100,1
+94,3,,Contemporary text,-2118,-1760,358,interval_uncertain,false,true,true,2,100,1
+95,3,,Contemporary text,-2119,-1794,325,interval_uncertain,true,false,true,2,100,1
+96,3,,Contemporary text,-1187,-1157,30,interval_uncertain,false,true,true,5,100,1
+97,3,,Contemporary text,-1163,-1150,13,interval_uncertain,true,false,true,7,100,1
+98,3,,Contemporary text,-1190,-1077,113,interval_uncertain,false,true,true,5,100,1
+99,3,,Contemporary text,-1279,-1153,126,interval_uncertain,true,false,true,3,100,1
+108,3,,Contemporary text,-400,-301,99,interval_uncertain,true,false,true,3,100,1
+109,3,,Artistic depiction,-1479,-1425,54,interval_uncertain,true,false,true,2,100,1
+110,3,,Artistic depiction,-1425,-1400,25,interval_uncertain,true,false,false,1,100,1
+111,3,,Artistic depiction,-1319,-1292,27,interval_uncertain,true,false,true,2,100,1
+112,3,,Artistic depiction,-1319,-1213,106,interval_uncertain,true,false,false,2,100,1
+113,3,,Artistic depiction,-1279,-1213,66,interval_uncertain,true,false,false,2,100,1
+114,3,,Artistic depiction,-1279,-1213,66,interval_uncertain,true,false,false,2,100,1
+115,3,,Artistic depiction,-1279,-1213,66,interval_uncertain,true,false,true,2,100,1
+116,3,,Artistic depiction,-1279,-1213,66,interval_uncertain,true,false,false,2,100,1
+117,3,,Artistic depiction,-1279,-1213,66,interval_uncertain,true,false,false,2,100,1
+118,3,,Artistic depiction,-1279,-1213,66,interval_uncertain,true,false,false,2,100,1
+119,3,,Artistic depiction,-1279,-1213,66,interval_uncertain,true,false,true,2,100,1
+120,3,,Artistic depiction,-1279,-1213,66,interval_uncertain,true,false,false,2,100,1
+121,3,,Artistic depiction,-1279,-1213,66,interval_uncertain,false,true,true,1,100,1
+122,3,,Artistic depiction,-1292,-1191,101,interval_uncertain,true,false,false,2,100,1
+123,3,,Artistic depiction,-1292,-1191,101,interval_uncertain,true,false,false,2,100,1
+124,3,,Artistic depiction,-1213,-1203,10,interval_uncertain,true,false,false,2,100,1
+125,3,,Artistic depiction,-1292,-1191,101,interval_uncertain,true,false,true,2,100,1
+126,3,,Artistic depiction,-1292,-1191,101,interval_uncertain,true,false,true,2,100,1
+127,3,,Artistic depiction,-1292,-1191,101,interval_uncertain,true,false,false,2,100,1
+128,3,,Artistic depiction,-1279,-1157,122,interval_uncertain,true,false,true,2,100,1
+129,3,,Artistic depiction,-1187,-1157,30,interval_uncertain,true,false,true,2,100,1
+130,3,,Artistic depiction,-1187,-1157,30,interval_uncertain,true,false,true,2,100,1
+131,3,,Artistic depiction,-1187,-1150,37,interval_uncertain,true,false,false,2,100,1
+132,3,,Artistic depiction,-664,-525,139,interval_uncertain,true,false,true,2,100,1
+133,3,,Artistic depiction,-600,-501,99,interval_uncertain,true,false,false,1,100,1
+134,3,,Artistic depiction,-335,-323,12,interval_uncertain,true,false,false,4,100,1
+135,3,,Artistic depiction,-335,-323,12,interval_uncertain,true,false,true,3,100,1
+136,3,6,Artifact,-1149,-1139,10,interval_uncertain,true,false,true,1,100,1
+137,4,,Contemporary text,-116,-27,89,interval_uncertain,true,false,true,1,100,1
+140,4,,Contemporary text,1,100,99,interval_uncertain,true,false,true,2,100,1
+141,4,,Contemporary text,-2,2,4,interval_uncertain,true,false,true,2,100,1
+142,4,,Contemporary text,2,2,0,point_year,true,false,true,2,100,1
+143,4,,Contemporary text,8,18,10,interval_uncertain,true,false,true,1,100,1
+144,4,,Contemporary text,-4,65,69,interval_uncertain,true,false,true,1,100,1
+145,4,,Artifact,100,199,99,interval_uncertain,true,false,true,1,100,1
+146,4,,Artifact,100,199,99,interval_uncertain,true,false,true,1,100,1
+147,4,,Artifact,123,406,283,interval_uncertain,true,false,true,1,100,1
+148,4,,Artifact,309,399,90,interval_uncertain,true,false,true,1,100,1
+149,4,,Artifact,309,399,90,interval_uncertain,true,false,true,1,100,1
+150,4,,Artifact,309,399,90,interval_uncertain,true,false,true,1,100,1
+151,4,,Artistic depiction,,,,missing_date,false,true,true,2,100,1
+152,6,,Artistic depiction,-2592,-2544,48,interval_uncertain,true,false,true,1,100,1
+153,6,,Contemporary text,-2543,-2436,107,interval_uncertain,true,false,true,1,100,1
+154,5,,Artifact,-100,,,single_bound_only,true,false,true,1,100,1
+155,5,,Artifact,-100,,,single_bound_only,true,false,true,1,100,1
+156,5,,Artifact,-100,,,single_bound_only,true,false,true,1,75,1
+157,4,,Contemporary text,560,636,76,interval_uncertain,true,false,true,2,100,1
+158,5,,Contemporary text,556,636,80,interval_uncertain,true,false,true,1,100,1
+159,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,1,100,1
+160,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+161,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+162,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,1,100,1
+163,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+164,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+165,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,1,100,1
+166,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+167,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+168,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+169,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,1,100,1
+170,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+171,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,1,100,1
+172,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+173,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+174,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+175,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,1,100,1
+176,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,1,100,1
+177,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+178,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+179,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+180,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+181,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,1,100,1
+182,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,2,100,1
+183,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+184,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+185,3,9,Artifact,-1700,-1475,225,interval_uncertain,true,false,true,1,100,1
+186,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,1,100,1
+187,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+188,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+189,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+190,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+191,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+192,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+193,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+194,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+195,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+196,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+197,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+198,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+199,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+200,3,9,Artifact,-1700,-1475,225,interval_uncertain,true,false,true,1,100,1
+201,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+202,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+203,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+204,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+205,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+206,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,1,100,1
+207,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+208,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+209,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+210,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+211,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+212,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+213,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+214,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+215,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+216,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+217,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+218,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+219,3,9,Artifact,-2000,-1900,100,interval_uncertain,true,false,true,1,100,1
+220,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,2,100,1
+221,3,9,Artifact,-2000,-1900,100,interval_uncertain,true,false,true,2,100,1
+222,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,1,100,1
+223,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+224,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+225,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+226,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+227,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,1,100,1
+228,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,1,100,1
+229,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+230,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+231,3,9,Artifact,-1700,-1475,225,interval_uncertain,true,false,true,1,100,1
+232,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+233,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,false,1,100,1
+234,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,1,100,1
+235,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+236,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+237,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+238,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+239,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,1,100,1
+240,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+241,3,9,Artifact,,,,missing_date,true,false,true,2,100,1
+242,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+243,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+244,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+245,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+246,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+247,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+248,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+249,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+250,3,9,Artifact,,,,missing_date,true,false,true,0,100,1
+251,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+252,3,9,Artifact,,,,missing_date,true,false,true,2,100,1
+253,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,0,100,1
+254,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+255,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+256,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,2,100,1
+257,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+258,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,1,100,1
+259,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+260,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+261,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+363,3,9,Artifact,-1325,-1225,100,interval_uncertain,true,false,true,2,100,1
+367,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,0,100,1
+368,3,9,Artifact,-1450,-1050,400,interval_uncertain,true,false,true,2,100,1
+369,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+370,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+371,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+372,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+373,3,9,Artifact,-1200,-1050,150,interval_uncertain,true,false,true,1,100,1
+374,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+375,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+376,3,9,Artifact,-1800,-1725,75,interval_uncertain,true,false,true,3,100,1
+377,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+378,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+379,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+380,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+381,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+382,3,9,Artifact,-1899,-1725,174,interval_uncertain,true,false,true,2,100,1
+383,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+384,3,9,Artifact,-1450,-1050,400,interval_uncertain,true,false,true,1,100,1
+385,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+386,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+387,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+388,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+389,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,1,100,1
+390,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+391,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+392,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+393,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+394,3,9,Artifact,-2000,-1900,100,interval_uncertain,true,false,true,2,100,1
+395,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+396,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+397,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+398,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+399,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+400,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,2,100,1
+401,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+402,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+403,3,9,Artifact,-2000,-1900,100,interval_uncertain,true,false,true,2,100,1
+404,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+405,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+406,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+407,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,2,100,1
+408,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+409,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+410,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+411,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+412,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+413,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+414,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+415,3,9,Artifact,-2000,-1900,100,interval_uncertain,true,false,true,1,100,1
+416,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+417,3,9,Artifact,-2500,-2000,500,interval_uncertain,true,false,true,2,100,1
+418,3,9,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,1,100,1
+419,3,9,Artifact,-1700,-1475,225,interval_uncertain,true,false,true,2,100,1
+420,3,9,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+421,3,9,Artifact,-1475,-1225,250,interval_uncertain,true,false,true,2,100,1
+422,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+423,3,9,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,1,100,1
+424,3,9,Artifact,-1700,-1475,225,interval_uncertain,true,false,true,1,100,1
+425,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+426,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+427,3,9,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+428,3,9,Artifact,-2000,-1900,100,interval_uncertain,true,false,true,0,100,1
+429,3,9,Artifact,,,,missing_date,true,false,true,1,100,1
+430,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+431,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+432,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+433,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+434,3,9,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,0,100,1
+435,6,,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+436,6,,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,1,100,1
+437,6,,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+438,6,,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,3,100,1
+439,6,,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+440,6,,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,2,100,1
+441,6,,Artifact,-2000,-1900,100,interval_uncertain,true,false,true,2,100,1
+442,6,,Artifact,-2000,-1900,100,interval_uncertain,true,false,true,2,100,1
+443,6,,Artifact,-2000,-1800,200,interval_uncertain,true,false,true,3,100,1
+444,6,,Artifact,-1720,-1475,245,interval_uncertain,true,false,true,2,100,1
+445,6,,Artifact,-1899,-1800,99,interval_uncertain,true,false,true,2,100,1
+446,6,,Artifact,-1899,-1650,249,interval_uncertain,true,false,true,2,100,1
+447,6,,Artifact,-1325,-1225,100,interval_uncertain,true,false,true,2,100,1
+448,6,,Artifact,-2500,-1900,600,interval_uncertain,true,false,true,1,100,1
+449,7,12,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+450,7,12,Artifact,-400,-101,299,interval_uncertain,true,false,true,1,100,1
+451,7,11,Artifact,-800,-601,199,interval_uncertain,true,false,true,1,100,1
+452,7,11,Artifact,-800,-601,199,interval_uncertain,true,false,true,1,100,1
+453,7,13,Artifact,-800,-601,199,interval_uncertain,true,false,true,1,100,1
+454,7,11,Artifact,-900,-601,299,interval_uncertain,true,false,true,1,100,1
+455,7,11,Artifact,-800,-701,99,interval_uncertain,true,false,true,1,100,1
+456,7,11,Artifact,-800,-701,99,interval_uncertain,true,false,true,1,100,1
+457,7,12,Artifact,-1000,-501,499,interval_uncertain,true,false,true,1,100,1
+458,7,11,Artifact,-1000,-501,499,interval_uncertain,true,false,true,1,100,1
+459,7,11,Artifact,-900,-801,99,interval_uncertain,true,false,true,1,100,1
+460,7,12,Artifact,-900,-801,99,interval_uncertain,true,false,true,1,100,1
+461,7,14,Artifact,-900,-801,99,interval_uncertain,true,false,true,1,100,1
+462,7,12,Artifact,-900,-801,99,interval_uncertain,true,false,true,1,100,1
+463,7,12,Artifact,-900,-801,99,interval_uncertain,true,false,true,1,100,1
+464,7,11,Artifact,-1300,-1001,299,interval_uncertain,true,false,true,1,100,1
+465,7,11,Artifact,-1200,-1101,99,interval_uncertain,true,false,true,1,100,1
+466,7,11,Artifact,-1300,-1101,199,interval_uncertain,false,true,true,1,100,1
+467,7,11,Artifact,-1300,-1101,199,interval_uncertain,false,true,true,1,100,1
+469,7,12,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+470,7,12,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+471,7,13,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+472,7,11,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+473,7,11,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+474,7,12,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+475,7,12,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+476,7,11,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+477,7,12,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+478,7,14,Artifact,-1600,-901,699,interval_uncertain,true,false,true,1,100,1
+479,7,12,Artifact,-1300,-1201,99,interval_uncertain,true,false,true,1,100,1
+480,7,11,Artifact,-1400,-1101,299,interval_uncertain,false,true,true,1,100,1
+481,7,12,Artifact,-1300,-1201,99,interval_uncertain,false,true,true,1,100,1
+482,7,12,Artifact,-1600,-1001,599,interval_uncertain,true,false,true,1,100,1
+483,7,11,Artifact,-1600,-1001,599,interval_uncertain,false,true,true,1,100,1
+484,7,13,Artifact,-1400,-1201,199,interval_uncertain,true,false,true,1,100,1
+485,7,11,Artifact,-1400,-1201,199,interval_uncertain,true,false,true,1,100,1
+486,7,11,Artifact,-1400,-1201,199,interval_uncertain,true,false,true,1,100,1
+487,7,12,Artifact,-1400,-1201,199,interval_uncertain,true,false,true,1,100,1
+488,7,12,Artifact,-1400,-1301,99,interval_uncertain,true,false,true,1,100,1
+489,7,11,Artifact,-1400,-1301,99,interval_uncertain,true,false,true,1,100,1
+490,7,12,Artifact,-1400,-1301,99,interval_uncertain,true,false,true,1,100,1
+491,7,11,Artifact,-1400,-1301,99,interval_uncertain,true,false,true,1,100,1
+492,7,12,Artifact,-1600,-1101,499,interval_uncertain,false,true,true,1,100,1
+493,7,12,Artifact,-1600,-1101,499,interval_uncertain,false,true,true,1,100,1
+494,7,11,Artifact,-1600,-1201,399,interval_uncertain,true,false,true,1,100,1
+495,7,12,Artifact,-1500,-1301,199,interval_uncertain,true,false,true,1,100,1
+496,7,11,Artifact,-1600,-1201,399,interval_uncertain,true,false,true,1,100,1
+497,7,11,Artifact,-1600,-1201,399,interval_uncertain,true,false,true,0,100,1
+498,7,11,Artifact,-1600,-1201,399,interval_uncertain,true,false,true,1,100,1
+499,7,11,Artifact,-1600,-1201,399,interval_uncertain,true,false,true,1,100,1
+500,7,11,Artifact,-1700,-1101,599,interval_uncertain,false,true,true,1,100,1
+501,7,11,Artifact,-1700,-1101,599,interval_uncertain,false,true,true,1,100,1
+502,7,11,Artifact,-1600,-1201,399,interval_uncertain,false,true,true,1,100,1
+503,7,11,Artifact,-1500,-1301,199,interval_uncertain,false,true,true,1,100,1
+504,7,11,Artifact,-1600,-1201,399,interval_uncertain,true,false,true,1,100,1
+505,7,11,Artifact,-1600,-1201,399,interval_uncertain,true,false,true,1,100,1
+506,7,11,Artifact,-1700,-1101,599,interval_uncertain,true,false,true,1,100,1
+507,7,11,Artifact,-1500,-1401,99,interval_uncertain,true,false,true,1,100,1
+508,7,11,Artifact,-1500,-1401,99,interval_uncertain,true,false,true,1,100,1
+509,7,12,Artifact,-1500,-1401,99,interval_uncertain,false,true,true,1,100,1
+510,7,11,Artifact,-1600,-1401,199,interval_uncertain,true,false,true,1,100,1
+511,7,11,Artifact,-1600,-1401,199,interval_uncertain,true,false,true,1,100,1
+512,7,12,Artifact,-1600,-1401,199,interval_uncertain,true,false,true,1,100,1
+513,7,12,Artifact,-1600,-1401,199,interval_uncertain,false,true,true,1,100,1
+514,7,12,Artifact,-1800,-1201,599,interval_uncertain,true,false,true,1,100,1
+515,7,12,Artifact,-1600,-1401,199,interval_uncertain,false,true,true,1,100,1
+516,7,11,Artifact,-1700,-1401,299,interval_uncertain,true,false,true,1,100,1
+517,7,11,Artifact,-1700,-1501,199,interval_uncertain,true,false,true,0,100,1
+518,7,14,Artifact,-1700,-1501,199,interval_uncertain,false,true,true,1,100,1
+519,7,11,Artifact,-1800,-1501,299,interval_uncertain,true,false,true,1,100,1
+520,7,12,Artifact,-2000,-1601,399,interval_uncertain,true,false,true,1,100,1
+521,7,11,Artifact,-2000,-1601,399,interval_uncertain,true,false,true,1,100,1
+522,7,11,Artifact,-2000,-1601,399,interval_uncertain,true,false,true,1,100,1
+523,7,12,Artifact,-2000,-1601,399,interval_uncertain,true,false,true,1,100,1
+524,7,12,Artifact,-1900,-1701,199,interval_uncertain,true,false,true,1,100,1
+525,7,12,Artifact,-1900,-1701,199,interval_uncertain,true,false,true,1,100,1
+526,7,12,Artifact,-1900,-1701,199,interval_uncertain,true,false,true,1,100,1
+527,7,12,Artifact,-1900,-1701,199,interval_uncertain,true,false,true,1,100,1
+528,7,11,Artifact,-1900,-1701,199,interval_uncertain,true,false,true,1,100,1
+529,7,12,Artifact,-1900,-1701,199,interval_uncertain,true,false,true,1,100,1
+530,7,12,Artifact,-1900,-1701,199,interval_uncertain,true,false,true,1,100,1
+531,7,12,Artifact,-1900,-1701,199,interval_uncertain,true,false,true,1,100,1
+532,7,12,Artifact,-1900,-1701,199,interval_uncertain,true,false,true,1,100,1
+533,7,12,Artifact,-1900,-1701,199,interval_uncertain,true,false,true,1,100,1
+534,7,12,Artifact,-1900,-1801,99,interval_uncertain,true,false,true,1,100,1
+535,7,11,Artifact,-2300,-1701,599,interval_uncertain,true,false,true,1,100,1
+536,7,11,Artifact,-2300,-1701,599,interval_uncertain,true,false,true,1,100,1
+537,7,11,Artifact,-2300,-1701,599,interval_uncertain,true,false,true,1,100,1
+538,7,11,Artifact,-2300,-1701,599,interval_uncertain,true,false,true,1,100,1
+539,7,11,Artifact,-2300,-1701,599,interval_uncertain,true,false,true,1,100,1
+540,7,11,Artifact,-2300,-1701,599,interval_uncertain,true,false,true,1,100,1
+541,7,12,Artifact,-1600,-1401,199,interval_uncertain,true,false,true,1,100,1
+542,7,12,Artifact,-2000,-1401,599,interval_uncertain,true,false,true,1,100,1
+543,7,12,Artifact,-2000,-1,1999,interval_uncertain,true,false,true,1,100,1
+544,7,11,Artifact,-1000,-1,999,interval_uncertain,true,false,true,1,100,1
+545,7,11,Artifact,,,,missing_date,true,false,true,1,100,1
+546,7,11,Artifact,,,,missing_date,true,false,true,1,100,1
+547,7,11,Artifact,-1200,-332,868,interval_uncertain,true,false,true,1,100,1
+548,7,11,Artifact,-1200,-332,868,interval_uncertain,true,false,true,1,100,1
+549,7,11,Artifact,-1200,-332,868,interval_uncertain,true,false,true,1,100,1
+550,7,11,Artifact,-1200,-332,868,interval_uncertain,true,false,true,1,100,1
+551,7,11,Artifact,-1200,-332,868,interval_uncertain,true,false,true,1,100,1
+552,7,11,Artifact,-1200,-332,868,interval_uncertain,true,false,true,1,100,1
+553,7,11,Artifact,,,,missing_date,true,false,true,1,100,1
+554,7,11,Artifact,,,,missing_date,true,false,true,0,100,1
+555,50,10,Artifact,-3000,-2001,999,interval_uncertain,true,false,true,1,100,1
+556,50,10,Artifact,-3000,-2001,999,interval_uncertain,true,false,true,1,100,1
+557,50,10,Artifact,-3000,-2001,999,interval_uncertain,true,false,true,1,100,1
+558,50,10,Artifact,-3000,-2001,999,interval_uncertain,true,false,true,1,100,1
+559,8,1523,Artifact,-1800,-1701,99,interval_uncertain,true,false,true,1,100,1
+560,8,1523,Artifact,-1800,-1701,99,interval_uncertain,true,false,true,1,100,1
+561,8,1522,Artifact,-1800,-1701,99,interval_uncertain,true,false,true,1,100,1
+562,8,1523,Artifact,-1500,-1201,299,interval_uncertain,true,false,true,2,100,1
+563,8,,Artifact,-1800,-1701,99,interval_uncertain,true,false,false,1,100,1
+564,8,1523,Artifact,-1800,-1701,99,interval_uncertain,true,false,true,1,100,1
+565,8,1524,Artifact,-2000,-1801,199,interval_uncertain,true,false,true,1,100,1
+566,8,1525,Artifact,-2000,-1801,199,interval_uncertain,false,true,true,0,100,1
+567,8,1522,Artifact,-2100,-1201,899,interval_uncertain,true,false,true,1,100,1
+568,8,1522,Artifact,-2100,-1201,899,interval_uncertain,true,false,true,1,100,1
+569,8,1522,Artifact,-2100,-1601,499,interval_uncertain,true,false,true,1,100,1
+570,8,1522,Artifact,-2000,-1201,799,interval_uncertain,true,false,true,1,100,1
+571,8,1521,Artifact,-2000,-1801,199,interval_uncertain,true,false,true,6,100,1
+572,8,1521,Artifact,-2100,-1901,199,interval_uncertain,true,false,true,5,100,1
+573,8,1521,Artifact,-1900,-1801,99,interval_uncertain,true,false,true,4,100,1
+574,8,1521,Artifact,-2100,-1901,199,interval_uncertain,true,false,true,6,100,1
+575,8,1528,Artifact,-500,-301,199,interval_uncertain,false,true,true,1,100,1
+576,8,1528,Artifact,-1300,-1201,99,interval_uncertain,false,true,true,4,100,1
+577,8,1521,Artifact,-2200,-1901,299,interval_uncertain,false,true,true,4,100,1
+578,8,1523,Artifact,-700,-501,199,interval_uncertain,false,true,true,1,100,1
+579,8,1527,Artifact,-1000,-901,99,interval_uncertain,false,true,true,0,100,1
+580,8,1523,Artifact,-1900,-1101,799,interval_uncertain,true,false,true,5,100,1
+581,8,1523,Artifact,-1900,-1101,799,interval_uncertain,true,false,true,5,100,1
+582,8,1523,Artifact,-1900,-1101,799,interval_uncertain,true,false,true,5,100,1
+583,8,1523,Artifact,-1900,-1101,799,interval_uncertain,true,false,true,5,100,1
+584,8,1523,Artifact,-1900,-1101,799,interval_uncertain,true,false,true,5,100,1
+586,8,1526,Artifact,-1000,-901,99,interval_uncertain,true,false,true,3,100,1
+587,8,1522,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+588,8,1523,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+589,8,1523,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+590,8,1522,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+591,8,1523,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+592,8,1522,Artifact,-900,-701,199,interval_uncertain,true,false,true,2,100,1
+593,8,1523,Artifact,-2000,-1501,499,interval_uncertain,true,false,true,1,100,1
+594,8,1523,Artifact,-700,-601,99,interval_uncertain,true,false,true,2,100,1
+595,8,1522,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+596,8,1523,Artifact,-700,-601,99,interval_uncertain,true,false,true,2,100,1
+597,8,1523,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+598,8,,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+599,8,,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+600,8,1523,Artifact,-700,-601,99,interval_uncertain,true,false,true,2,100,1
+601,8,1523,Artifact,-1600,-1501,99,interval_uncertain,true,false,true,1,100,1
+602,8,1522,Artifact,-1500,-1301,199,interval_uncertain,true,false,true,1,100,1
+603,8,1522,Artifact,-1500,-1301,199,interval_uncertain,true,false,true,1,100,1
+604,8,,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+605,8,,Artifact,-700,-601,99,interval_uncertain,false,true,true,1,100,1
+606,8,,Artifact,-700,-601,99,interval_uncertain,false,true,true,1,100,1
+607,8,,Artifact,-700,-601,99,interval_uncertain,false,true,true,1,100,1
+608,8,,Artifact,-700,-601,99,interval_uncertain,false,true,true,1,100,1
+609,8,1523,Artifact,-1900,-1701,199,interval_uncertain,false,true,true,1,100,1
+610,8,1523,Artifact,-700,-301,399,interval_uncertain,true,false,true,1,100,1
+611,8,1523,Artifact,-700,-301,399,interval_uncertain,true,false,true,1,100,1
+612,8,,Artifact,-700,-601,99,interval_uncertain,true,false,true,1,100,1
+613,8,1523,Artifact,-700,-501,199,interval_uncertain,true,false,true,1,100,1
+614,8,,Artifact,-700,-501,199,interval_uncertain,true,false,true,1,100,1
+615,8,1523,Artifact,-700,-501,199,interval_uncertain,true,false,true,1,100,1
+616,8,1523,Artifact,-900,-501,399,interval_uncertain,true,false,true,1,100,1
+617,8,,Artifact,-1200,-1101,99,interval_uncertain,true,false,true,1,100,1
+618,8,,Artifact,-1200,-1101,99,interval_uncertain,true,false,true,1,100,1
+619,8,1528,Artifact,-1500,-1301,199,interval_uncertain,true,false,true,2,100,1
+620,8,1528,Artifact,-1400,-1101,299,interval_uncertain,true,false,true,5,100,1
+621,8,1528,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+622,8,1528,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+623,8,1528,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,1,100,1
+624,8,1528,Artifact,-1300,-1101,199,interval_uncertain,true,false,true,0,100,1
+625,8,,Artifact,-900,-601,299,interval_uncertain,true,false,true,1,100,1
+626,8,,Artifact,-1400,-1101,299,interval_uncertain,true,false,true,1,100,1
+627,8,,Artifact,-2200,-1800,400,interval_uncertain,true,false,true,0,100,1
+628,4,,Artifact,145,600,455,interval_uncertain,true,false,true,1,100,1
+629,4,,Artifact,145,600,455,interval_uncertain,true,false,true,1,100,1
+630,4,,Artifact,117,160,43,interval_uncertain,true,false,true,1,100,1
+631,8,,Artifact,-1900,-1550,350,interval_uncertain,true,false,true,1,100,1
+632,50,10,Artifact,-2400,-1900,500,interval_uncertain,true,false,true,2,100,1
+633,50,,Artifact,-2400,-1900,500,interval_uncertain,true,false,true,2,100,1
+634,38,,Ethnography,1913,1917,4,interval_uncertain,false,true,true,1,100,1
+635,4,,Artifact,100,600,500,interval_uncertain,true,false,true,1,100,1
+636,4,,Artifact,100,600,500,interval_uncertain,true,false,true,1,100,1
+637,4,,Artifact,100,600,500,interval_uncertain,true,false,true,1,100,1
+640,210,,Ethnography,1921,1921,0,point_year,false,true,true,1,100,1
+642,224,,Contemporary rule description,1903,1936,33,interval_uncertain,false,true,true,1,100,1
+643,353,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+644,224,,Ethnography,1972,1972,0,point_year,false,true,true,1,100,1
+646,354,,Ethnography,1732,1732,0,point_year,false,true,true,1,100,1
+647,241,,Artifact,1931,1931,0,point_year,false,true,true,1,100,1
+649,166,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+650,357,,Ethnography,1979,1979,0,point_year,false,true,true,1,100,1
+652,319,,Ethnography,1971,1971,0,point_year,false,true,true,1,100,1
+653,233,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+657,355,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+658,212,,Ethnography,1951,1951,0,point_year,false,true,true,0,100,1
+660,231,,Ethnography,1929,1929,0,point_year,false,true,true,0,100,1
+661,22,,Ethnography,1896,1896,0,point_year,false,true,true,1,100,1
+662,352,,Ethnography,1977,1977,0,point_year,false,true,true,1,100,1
+663,351,,Ethnography,1938,1938,0,point_year,false,true,true,1,100,1
+664,1414,17,Ethnography,1977,1977,0,point_year,true,false,true,1,100,1
+665,320,18,Ethnography,1977,1977,0,point_year,true,false,true,1,100,1
+666,302,,Ethnography,2007,2007,0,point_year,false,true,true,1,100,1
+667,263,,Contemporary rule description,1979,1979,0,point_year,false,true,true,1,100,1
+668,258,,Contemporary rule description,1909,1909,0,point_year,false,true,true,1,60,1
+669,193,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+670,270,,Ethnography,2002,2005,3,interval_uncertain,false,true,true,1,100,1
+671,188,,Ethnography,1994,1994,0,point_year,true,false,true,1,100,1
+672,194,,Ethnography,1928,1928,0,point_year,false,true,true,1,100,1
+673,216,,Ethnography,1951,1951,0,point_year,false,true,true,1,100,1
+674,358,,Contemporary rule description,1926,1926,0,point_year,false,true,true,1,100,1
+675,359,,Ethnography,1977,1977,0,point_year,false,true,false,1,100,1
+676,202,,Ethnography,1900,1900,0,point_year,false,true,true,1,100,1
+677,243,,Ethnography,,,,missing_date,false,true,true,1,100,1
+678,259,,Ethnography,1896,1896,0,point_year,false,true,true,1,100,1
+679,200,,Ethnography,1859,1859,0,point_year,false,true,true,1,100,1
+680,360,,Ethnography,1977,1977,0,point_year,false,true,true,1,100,1
+681,190,,Contemporary rule description,1694,1694,0,point_year,false,true,true,1,100,1
+682,191,,Contemporary rule description,1694,1694,0,point_year,false,true,true,1,100,1
+683,211,,Contemporary rule description,1951,1951,0,point_year,false,true,true,1,100,1
+684,238,,Ethnography,1927,1927,0,point_year,false,true,true,1,100,1
+685,227,,Ethnography,1977,1977,0,point_year,false,true,false,1,100,1
+686,208,,Ethnography,1951,1951,0,point_year,true,false,true,1,100,1
+687,207,,Ethnography,1946,1946,0,point_year,true,true,true,1,100,1
+688,184,,Ethnography,1992,1993,1,interval_uncertain,true,false,true,1,100,1
+690,196,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+691,197,,Ethnography,1909,1909,0,point_year,false,true,false,1,100,1
+692,198,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+693,201,,Ethnography,1927,1927,0,point_year,false,true,true,1,100,1
+694,218,,Ethnography,1925,1925,0,point_year,false,true,true,1,100,1
+695,214,,Contemporary rule description,1951,1951,0,point_year,true,false,true,1,100,1
+696,215,23,Ethnography,1951,1951,0,point_year,true,false,true,1,100,1
+698,219,,Ethnography,1925,1925,0,point_year,false,true,true,1,100,1
+699,221,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+700,220,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+701,222,,Ethnography,1931,1931,0,point_year,false,true,true,1,75,1
+703,223,,Ethnography,1925,1925,0,point_year,false,true,true,1,100,1
+705,226,,Contemporary rule description,1951,1951,0,point_year,false,true,true,1,100,1
+706,228,,Ethnography,1932,1932,0,point_year,false,true,true,1,100,1
+707,229,,Ethnography,1932,1932,0,point_year,false,true,true,1,100,1
+708,199,,Ethnography,1909,1909,0,point_year,false,true,false,1,100,1
+709,234,,Ethnography,1913,1913,0,point_year,false,true,false,1,100,1
+710,239,,Ethnography,1927,1927,0,point_year,false,true,true,1,100,1
+711,244,,Ethnography,1927,1927,0,point_year,false,true,true,1,100,1
+712,272,,Ethnography,1904,1904,0,point_year,false,true,true,1,100,1
+713,245,,Ethnography,1995,1995,0,point_year,false,true,true,1,100,1
+714,246,,Ethnography,1995,1995,0,point_year,false,true,true,1,100,1
+715,247,,Ethnography,1995,1995,0,point_year,false,true,true,1,100,1
+716,346,,Ethnography,1971,1971,0,point_year,false,true,true,1,100,1
+717,217,,Ethnography,1938,1938,0,point_year,false,true,true,1,100,1
+718,260,,Ethnography,1955,1955,0,point_year,true,false,true,0,100,1
+719,267,,Contemporary rule description,1955,1955,0,point_year,false,true,true,1,100,1
+720,248,,Ethnography,1995,1995,0,point_year,false,true,true,0,100,1
+721,404,,Ethnography,1955,1955,0,point_year,false,true,false,1,100,1
+722,409,,Ethnography,1955,1955,0,point_year,false,true,false,1,100,1
+723,405,,Ethnography,1955,1955,0,point_year,false,true,false,1,100,1
+724,406,,Ethnography,1955,1955,0,point_year,false,true,false,1,100,1
+725,410,,Ethnography,1955,1955,0,point_year,true,false,true,1,100,1
+726,411,,Ethnography,1955,1955,0,point_year,true,false,false,1,100,1
+727,412,,Ethnography,1955,1955,0,point_year,true,false,false,0,100,1
+728,407,,Ethnography,1955,1955,0,point_year,false,true,false,0,100,1
+729,192,,Ethnography,1860,1860,0,point_year,false,true,false,1,100,1
+730,269,,Ethnography,1955,1955,0,point_year,true,false,false,1,100,1
+732,249,,Ethnography,1969,1969,0,point_year,true,false,false,1,100,1
+733,235,,Ethnography,1920,1920,0,point_year,false,true,false,1,100,1
+734,413,,Ethnography,1920,1920,0,point_year,false,true,false,1,100,1
+735,250,,Ethnography,1969,1995,26,interval_uncertain,false,true,true,1,100,1
+736,268,,Ethnography,1952,1952,0,point_year,false,true,false,1,100,1
+737,256,,Ethnography,1943,1945,2,interval_uncertain,true,false,true,1,100,1
+738,257,,Ethnography,1956,1956,0,point_year,false,true,false,1,100,1
+739,264,,Contemporary rule description,1979,1979,0,point_year,false,true,false,0,100,1
+740,414,,Ethnography,1810,1810,0,point_year,false,true,false,1,100,1
+741,415,,Ethnography,1923,1923,0,point_year,false,true,true,1,100,1
+742,416,,Ethnography,1923,1923,0,point_year,false,true,true,1,100,1
+743,417,,Ethnography,1975,1975,0,point_year,false,true,true,1,100,1
+744,418,,Artistic depiction,1931,1931,0,point_year,false,true,true,0,100,1
+745,419,,Contemporary rule description,1952,1952,0,point_year,false,true,false,1,100,1
+746,420,,Ethnography,1912,1912,0,point_year,false,true,false,1,100,1
+747,57,,Ethnography,1928,1929,1,interval_uncertain,true,true,true,1,100,1
+748,9,,Contemporary rule description,2004,2004,0,point_year,false,true,true,2,100,1
+749,24,,Contemporary rule description,1221,1284,63,interval_uncertain,false,true,true,1,100,1
+750,151,,Historical rule description,1200,1299,99,interval_uncertain,false,true,true,1,80,1
+751,137,,Ethnography,1903,1903,0,point_year,false,true,true,1,100,1
+752,137,,Ethnography,1902,1903,1,interval_uncertain,false,true,true,1,100,1
+753,123,,Contemporary rule description,1126,1138,12,interval_uncertain,false,true,true,1,100,1
+754,1292,,Contemporary rule description,1126,1138,12,interval_uncertain,false,true,true,1,100,1
+755,10,,Contemporary rule description,1976,1976,0,point_year,false,true,true,1,100,1
+756,361,,Contemporary text,1100,1199,99,interval_uncertain,true,false,true,1,100,1
+757,165,,Ethnography,1925,1925,0,point_year,false,true,true,1,100,1
+758,39,,Contemporary rule description,1908,1923,15,interval_uncertain,true,true,true,1,100,1
+759,364,,Contemporary rule description,1221,1284,63,interval_uncertain,false,true,true,1,100,1
+760,379,,Contemporary rule description,1909,1909,0,point_year,false,true,true,1,100,1
+761,365,,Contemporary rule description,1939,1939,0,point_year,false,true,true,1,100,1
+762,40,,Ethnography,1904,1904,0,point_year,false,true,true,1,100,1
+763,367,,Contemporary rule description,1893,1895,2,interval_uncertain,false,true,true,1,100,1
+764,363,,Contemporary text,1200,1640,440,interval_uncertain,false,true,true,1,100,1
+765,286,,Artifact,685,749,64,interval_uncertain,true,false,true,0,100,1
+766,63,,Contemporary text,1694,1694,0,point_year,false,true,true,1,100,1
+767,29,,Contemporary rule description,1895,1895,0,point_year,false,true,true,1,100,1
+768,51,,Artifact,1735,1735,0,point_year,false,true,true,1,100,1
+769,51,,Artifact,1800,1899,99,interval_uncertain,false,true,true,1,100,1
+770,51,,Artifact,1834,1834,0,point_year,false,true,true,1,100,1
+771,51,,Artifact,1780,1785,5,interval_uncertain,true,false,true,1,100,1
+772,104,,Ethnography,2003,2003,0,point_year,true,false,true,1,100,1
+773,356,,Ethnography,1923,1923,0,point_year,false,true,true,1,100,1
+774,450,,Artifact,1895,1895,0,point_year,false,true,true,1,100,1
+775,98,,Contemporary text,1500,1550,50,interval_uncertain,false,true,true,1,100,1
+776,374,,Contemporary rule description,1907,1907,0,point_year,true,false,true,1,100,1
+777,318,,Contemporary rule description,1918,1919,1,interval_uncertain,false,true,true,1,100,1
+778,31,,Contemporary rule description,1779,1779,0,point_year,false,true,true,1,100,1
+779,43,,Contemporary rule description,1700,1700,0,point_year,false,true,true,1,100,1
+780,11,,Contemporary rule description,1909,1909,0,point_year,false,true,true,1,100,1
+781,376,,Ethnography,1906,1906,0,point_year,false,true,true,1,100,1
+782,54,,Ethnography,1912,1912,0,point_year,false,true,true,1,100,1
+783,921,,Artifact,-100,40,140,interval_uncertain,true,false,true,1,100,1
+784,35,,Contemporary rule description,1909,1909,0,point_year,false,true,true,1,100,1
+785,392,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+786,377,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+787,141,,Contemporary rule description,1951,1951,0,point_year,false,true,true,1,100,1
+788,68,,Artifact,250,550,300,interval_uncertain,true,false,true,1,100,1
+789,128,,Ethnography,1825,1833,8,interval_uncertain,false,true,true,1,100,1
+790,18,,Artifact,1058,1058,0,point_year,true,false,true,1,100,1
+791,70,,Historical text,1412,1412,0,point_year,true,false,true,1,100,1
+792,36,,Contemporary rule description,1909,1909,0,point_year,false,true,true,1,100,1
+793,42,,Ethnography,1927,1927,0,point_year,false,true,true,1,100,1
+794,261,,Artifact,1500,2000,500,interval_uncertain,true,false,true,1,100,1
+795,922,,Artifact,175,674,499,interval_uncertain,true,false,true,0,100,1
+796,132,,Contemporary rule description,1901,1901,0,point_year,true,false,true,0,100,1
+797,49,,Contemporary rule description,1753,1753,0,point_year,false,true,true,1,100,1
+798,169,,Contemporary rule description,1951,1951,0,point_year,false,true,true,1,100,1
+799,398,,Contemporary text,2012,2012,0,point_year,true,false,true,1,100,1
+800,381,,Contemporary rule description,1898,1898,0,point_year,false,true,true,2,100,1
+801,37,,Contemporary rule description,1950,1950,0,point_year,false,true,true,1,100,1
+804,659,,Historical rule description,500,599,99,interval_uncertain,true,true,true,1,100,1
+805,1334,,Contemporary text,1805,1805,0,point_year,true,false,true,2,100,1
+806,16,,Contemporary rule description,1512,1512,0,point_year,true,false,true,2,100,1
+808,286,,Artifact,750,990,240,interval_uncertain,true,false,true,2,100,1
+809,21,,Contemporary rule description,779,847,68,interval_uncertain,false,true,true,2,100,1
+810,27,,Contemporary rule description,1694,1694,0,point_year,false,true,true,2,100,1
+811,139,,Ethnography,1923,1923,0,point_year,true,false,true,3,100,1
+812,140,,Ethnography,1926,1926,0,point_year,true,false,true,3,100,1
+813,28,,Contemporary text,1534,1534,0,point_year,false,true,true,2,100,1
+814,394,,Contemporary text,1633,1633,0,point_year,false,true,true,3,100,1
+818,126,,Contemporary text,1453,1453,0,point_year,true,false,true,2,100,1
+819,383,,Ethnography,1924,1924,0,point_year,true,false,true,2,100,1
+820,64,,Contemporary rule description,1905,1905,0,point_year,false,true,true,2,100,1
+821,14,,Artistic depiction,1080,1099,19,interval_uncertain,true,false,true,2,100,1
+822,30,,Contemporary text,1733,1733,0,point_year,true,false,true,2,100,1
+823,133,,Ethnography,1873,1873,0,point_year,false,true,true,4,100,1
+824,138,,Ethnography,1863,1933,70,interval_uncertain,true,false,true,1,100,1
+825,138,,Ethnography,1906,1906,0,point_year,true,false,true,1,100,1
+826,34,,Ethnography,1863,1933,70,interval_uncertain,true,false,true,2,100,1
+827,125,,Contemporary rule description,1832,1832,0,point_year,false,true,true,1,100,1
+828,640,22,Ethnography,1906,1906,0,point_year,false,true,true,1,100,1
+829,100,570,Artistic depiction,1687,1687,0,point_year,true,false,true,1,100,1
+830,69,,Contemporary rule description,1982,1982,0,point_year,false,true,true,1,100,1
+831,71,,Ethnography,1863,1933,70,interval_uncertain,true,false,true,1,100,1
+832,387,,Contemporary rule description,1587,1857,270,interval_uncertain,false,true,true,2,100,1
+833,134,,Ethnography,1921,1921,0,point_year,false,true,true,2,100,1
+834,10,,Ethnography,1933,1933,0,point_year,false,true,true,2,100,1
+835,449,,Contemporary rule description,1603,1868,265,interval_uncertain,false,true,true,1,50,1
+836,438,,Historical rule description,1869,1912,43,interval_uncertain,false,true,true,2,100,1
+837,371,,Ethnography,1873,1873,0,point_year,false,true,true,4,100,1
+838,75,,Artifact,600,799,199,interval_uncertain,true,false,true,1,100,1
+839,108,,Contemporary rule description,1496,1517,21,interval_uncertain,true,false,true,1,100,1
+840,74,,Contemporary text,1850,1883,33,interval_uncertain,false,true,true,2,100,1
+842,7,,Contemporary rule description,-177,-176,1,interval_uncertain,true,false,true,2,100,1
+843,7,,Contemporary rule description,-626,-539,87,interval_uncertain,true,false,true,2,100,1
+844,7,,Artifact,,,,missing_date,true,false,true,1,100,1
+845,8,,Artifact,-2200,-1800,400,interval_uncertain,true,false,true,1,100,1
+846,275,,Contemporary rule description,1490,1580,90,interval_uncertain,false,true,false,3,100,1
+847,1593,,Ethnography,2018,2018,0,point_year,false,true,true,1,100,1
+848,1592,,Ethnography,1940,1980,40,interval_uncertain,true,false,true,1,100,1
+849,139,,Ethnography,1904,1905,1,interval_uncertain,true,false,true,2,100,1
+850,6,,Artifact,-2740,-2740,0,point_year,true,false,true,2,100,1
+851,6,,Artifact,-2740,-2740,0,point_year,true,false,true,0,100,1
+852,6,,Artifact,-2740,-2740,0,point_year,true,false,true,1,100,1
+853,6,,Artifact,-2740,-2740,0,point_year,true,false,true,2,100,1
+854,6,,Artifact,-3100,-3000,100,interval_uncertain,true,false,true,2,100,1
+855,6,,Artifact,-2500,-2350,150,interval_uncertain,true,false,true,1,100,1
+856,6,,Artifact,-2700,-2500,200,interval_uncertain,true,false,true,1,100,1
+857,6,,Artifact,-3100,-2181,919,interval_uncertain,false,true,true,3,100,1
+858,6,,Artifact,-3100,-2181,919,interval_uncertain,true,false,true,2,100,1
+859,6,,Artifact,-3100,-2181,919,interval_uncertain,false,true,true,2,100,1
+860,6,,Artifact,-3100,-2181,919,interval_uncertain,false,true,true,2,100,1
+861,6,,Artifact,-3100,-2181,919,interval_uncertain,false,true,true,1,100,1
+862,6,,Artistic depiction,-2450,-2350,100,interval_uncertain,true,false,true,2,100,1
+863,6,,Artistic depiction,-2332,-2287,45,interval_uncertain,true,false,true,2,100,1
+864,6,,Artistic depiction,-2450,-2350,100,interval_uncertain,true,false,true,2,100,1
+865,34,,Ethnography,1832,1832,0,point_year,false,true,true,1,100,1
+866,66,,Artifact,1075,1125,50,interval_uncertain,true,false,true,1,100,1
+867,66,,Artifact,1275,1325,50,interval_uncertain,true,false,true,1,100,1
+868,170,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+869,128,,Ethnography,1925,1925,0,point_year,false,true,true,1,100,1
+870,128,,Ethnography,1890,1890,0,point_year,true,false,true,1,100,1
+871,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+872,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+873,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+874,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+875,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,0,100,1
+876,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+877,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+878,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+879,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+880,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+881,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+882,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+883,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+884,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+885,3,,Artifact,-2900,-2600,300,interval_uncertain,true,false,true,1,100,1
+886,3,,Artifact,-2500,-2350,150,interval_uncertain,true,false,true,2,100,1
+887,3,,Artifact,-2500,-2350,150,interval_uncertain,true,false,true,2,100,1
+888,3,,Artifact,-2500,-2350,150,interval_uncertain,true,false,true,2,100,1
+889,3,,Artifact,-2500,-2350,150,interval_uncertain,true,false,true,2,100,1
+890,3,,Artifact,-2870,-2490,380,interval_uncertain,true,false,true,1,100,1
+891,3,,Artifact,-2870,-2490,380,interval_uncertain,true,false,true,1,100,1
+892,3,,Artifact,-2000,-1550,450,interval_uncertain,true,false,true,1,100,1
+893,3,,Artifact,-1150,-1000,150,interval_uncertain,true,false,true,1,100,1
+894,3,,Artifact,-800,-710,90,interval_uncertain,true,false,true,1,100,1
+895,3,,Artifact,-900,-801,99,interval_uncertain,true,false,true,2,100,1
+896,3,,Artifact,-2000,-1550,450,interval_uncertain,true,false,true,1,100,1
+897,3,,Artifact,-2000,-1550,450,interval_uncertain,true,false,true,1,100,1
+898,3,,Artifact,-2000,-1550,450,interval_uncertain,true,false,true,1,100,1
+899,3,,Artifact,-2000,-1550,450,interval_uncertain,true,false,true,1,100,1
+900,3,,Artifact,-2100,-2001,99,interval_uncertain,true,false,true,2,100,1
+901,3,,Artifact,-2500,-2200,300,interval_uncertain,true,false,true,1,100,1
+902,3,,Artifact,-2500,-2200,300,interval_uncertain,true,false,true,2,100,1
+903,3,,Artifact,-2500,-2200,300,interval_uncertain,true,false,true,2,100,1
+904,3,,Artifact,-1640,-1110,530,interval_uncertain,true,false,true,1,100,1
+905,3,,Artifact,-1640,-1110,530,interval_uncertain,true,false,true,1,100,1
+906,3,,Artifact,-2305,-525,1780,interval_uncertain,true,false,true,3,100,1
+907,3,,Artifact,-2345,-525,1820,interval_uncertain,true,false,true,2,100,1
+908,3,,Artifact,-2345,,,single_bound_only,true,false,true,3,100,1
+909,3,,Artifact,-1506,-1425,81,interval_uncertain,true,false,true,5,100,1
+910,3,,Artifact,-1549,-1242,307,interval_uncertain,false,true,true,4,100,1
+911,3,,Artifact,-1479,-1458,21,interval_uncertain,true,false,true,5,100,1
+912,3,,Artifact,-1479,-1458,21,interval_uncertain,false,true,true,4,100,1
+913,3,,Artifact,-1479,-1391,88,interval_uncertain,true,false,true,4,100,1
+914,3,,Artifact,-1292,-525,767,interval_uncertain,true,false,true,3,100,1
+915,3,,Artifact,-1290,-1279,11,interval_uncertain,true,false,true,6,100,1
+916,3,,Artifact,-1292,-1077,215,interval_uncertain,false,true,true,2,100,1
+917,3,,Artifact,-1189,-1077,112,interval_uncertain,true,false,true,3,100,1
+918,922,,Artifact,139,163,24,interval_uncertain,true,false,true,2,100,1
+919,922,,Artifact,122,350,228,interval_uncertain,true,false,true,1,100,1
+920,132,,Artifact,1901,1901,0,point_year,true,false,true,1,100,1
+921,5,,Artifact,175,525,350,interval_uncertain,true,false,true,2,100,1
+922,5,,Artifact,175,525,350,interval_uncertain,true,false,true,2,100,1
+923,5,,Artifact,175,525,350,interval_uncertain,true,false,true,2,100,1
+924,5,,Artifact,175,525,350,interval_uncertain,true,false,true,1,100,1
+925,5,,Artifact,175,525,350,interval_uncertain,true,false,true,0,100,1
+926,5,,Artifact,175,525,350,interval_uncertain,true,false,true,1,100,1
+927,5,,Artifact,1,299,298,interval_uncertain,true,false,true,0,100,1
+928,5,,Artifact,200,300,100,interval_uncertain,true,false,true,0,100,1
+929,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+930,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+931,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+932,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+933,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+934,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+935,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+936,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+937,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+938,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+939,4,,Artifact,,,,missing_date,true,false,true,0,100,1
+940,4,,Artifact,,,,missing_date,true,false,true,0,100,1
+941,4,,Artifact,1,300,299,interval_uncertain,true,false,true,0,100,1
+942,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+943,115,,Artifact,,,,missing_date,true,false,false,0,100,1
+944,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+945,115,,Artifact,,,,missing_date,true,false,false,0,100,1
+946,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+947,115,,Artifact,,,,missing_date,true,false,false,0,100,1
+948,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+949,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+950,115,,Artifact,,,,missing_date,true,false,false,0,100,1
+951,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+952,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+953,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+954,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+955,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+956,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+957,5,,Artifact,,,,missing_date,true,false,false,0,100,1
+958,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+959,115,,Artifact,,,,missing_date,true,false,false,0,100,1
+960,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+961,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+962,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+963,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+964,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+965,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+966,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+967,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+968,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+969,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+970,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+971,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+973,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+974,5,,Artifact,,,,missing_date,true,false,true,0,100,1
+975,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+976,115,,Artifact,-300,200,500,interval_uncertain,true,false,true,1,100,1
+977,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+978,115,,Artifact,,,,missing_date,true,false,true,2,100,1
+979,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+980,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+981,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+982,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+983,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+984,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+985,115,,Artifact,,,,missing_date,true,false,true,0,100,1
+986,4,,Artifact,117,138,21,interval_uncertain,true,false,true,1,100,1
+987,4,,Artifact,,,,missing_date,true,false,true,1,100,1
+988,115,,Artifact,301,400,99,interval_uncertain,true,false,true,1,100,1
+989,115,,Artifact,301,400,99,interval_uncertain,true,false,true,1,100,1
+990,115,,Artifact,301,400,99,interval_uncertain,true,false,true,1,100,1
+993,115,,Artifact,301,400,99,interval_uncertain,true,false,true,1,100,1
+995,115,,Artifact,301,400,99,interval_uncertain,true,false,true,1,100,1
+997,5,,Artifact,301,400,99,interval_uncertain,true,false,true,1,100,1
+998,5,,Artifact,301,400,99,interval_uncertain,true,false,true,0,100,1
+999,5,,Artifact,301,400,99,interval_uncertain,true,false,true,1,100,1
+1001,4,,Artifact,301,400,99,interval_uncertain,true,false,true,1,100,1
+1002,4,,Artifact,301,400,99,interval_uncertain,true,false,true,1,100,1
+1005,804,,Ethnography,1895,1895,0,point_year,false,true,true,1,100,1
+1006,386,,Ethnography,1895,1895,0,point_year,true,false,true,1,100,1
+1007,787,,Ethnography,1926,1926,0,point_year,true,false,true,1,100,1
+1008,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+1009,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+1010,115,,Contemporary rule description,100,199,99,interval_uncertain,true,false,true,2,100,1
+1012,115,,Contemporary text,-600,-600,0,point_year,true,false,true,2,100,1
+1013,115,,Contemporary text,-300,-201,99,interval_uncertain,true,false,true,2,100,1
+1014,115,,Artifact,-675,-625,50,interval_uncertain,true,false,true,2,100,1
+1015,4,,Artifact,301,400,99,interval_uncertain,true,false,true,1,100,1
+1016,4,,Artifact,,,,missing_date,true,false,true,1,100,1
+1017,4,,Artifact,283,,,single_bound_only,true,false,true,1,100,1
+1018,4,,Artifact,69,468,399,interval_uncertain,true,false,true,1,100,1
+1019,4,,Artifact,122,169,47,interval_uncertain,true,false,true,4,100,1
+1020,4,,Artifact,100,410,310,interval_uncertain,true,false,true,4,100,1
+1021,4,,Artifact,56,410,354,interval_uncertain,true,false,true,2,100,1
+1022,4,,Artifact,56,410,354,interval_uncertain,true,false,true,2,100,1
+1023,4,,Artifact,100,299,199,interval_uncertain,true,false,true,2,100,1
+1024,4,,Artifact,100,299,199,interval_uncertain,true,false,true,0,100,1
+1025,5,,Artifact,100,499,399,interval_uncertain,true,false,true,2,100,1
+1026,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1027,5,,Artifact,-16,459,475,interval_uncertain,true,false,true,2,100,1
+1028,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1029,5,,Artifact,100,150,50,interval_uncertain,true,false,true,1,100,1
+1030,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1031,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1032,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1033,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1034,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1035,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1036,5,,Artifact,100,,,single_bound_only,true,false,true,2,100,1
+1037,5,,Artifact,100,,,single_bound_only,true,false,true,2,100,1
+1038,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1039,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1040,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1041,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1042,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1043,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1044,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1045,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1046,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1047,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1048,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1049,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1050,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1051,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1052,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1053,5,,Artifact,400,599,199,interval_uncertain,true,false,true,1,100,1
+1054,5,,Artifact,400,599,199,interval_uncertain,true,false,true,1,100,1
+1055,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1056,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1057,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1058,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1059,5,,Artifact,,,,missing_date,true,false,true,3,100,1
+1060,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1061,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1062,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1063,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1064,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1065,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1066,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1067,5,,Artistic depiction,200,399,199,interval_uncertain,true,false,true,2,100,1
+1068,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1069,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1070,5,,Artifact,,,,missing_date,true,false,true,2,100,1
+1071,5,,Artifact,400,699,299,interval_uncertain,true,false,true,2,100,1
+1072,5,,Artifact,300,499,199,interval_uncertain,true,false,true,1,100,1
+1073,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1074,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1075,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1076,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1077,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1078,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1079,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1080,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1081,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1082,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1083,5,,Artifact,300,399,99,interval_uncertain,true,false,true,1,100,1
+1084,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1085,5,,Artifact,100,199,99,interval_uncertain,true,false,true,2,100,1
+1086,4,,Artifact,85,370,285,interval_uncertain,true,false,true,1,100,1
+1087,4,,Artifact,85,370,285,interval_uncertain,true,false,true,0,100,1
+1088,5,,Artifact,400,499,99,interval_uncertain,true,false,true,1,100,1
+1089,115,,Artistic depiction,-490,-490,0,point_year,true,false,true,2,100,1
+1090,115,,Artifact,-600,-501,99,interval_uncertain,true,false,true,1,100,1
+1091,115,,Artifact,415,532,117,interval_uncertain,true,false,true,1,100,1
+1092,115,,Artifact,415,532,117,interval_uncertain,true,false,true,1,100,1
+1093,115,,Artifact,415,523,108,interval_uncertain,true,false,true,1,100,1
+1094,115,,Artifact,415,523,108,interval_uncertain,true,false,true,1,100,1
+1095,115,,Artifact,415,532,117,interval_uncertain,true,false,true,1,100,1
+1096,115,,Artifact,415,532,117,interval_uncertain,true,false,true,1,100,1
+1097,115,,Artifact,415,532,117,interval_uncertain,true,false,true,1,100,1
+1098,115,,Artifact,415,532,117,interval_uncertain,true,false,true,1,100,1
+1099,115,,Artifact,400,685,285,interval_uncertain,true,false,true,1,100,1
+1100,115,,Artifact,75,,,single_bound_only,true,false,true,1,100,1
+1101,115,,Artifact,75,,,single_bound_only,true,false,true,1,100,1
+1102,115,,Artifact,75,,,single_bound_only,true,false,true,1,100,1
+1103,115,,Artifact,75,,,single_bound_only,true,false,true,1,100,1
+1104,115,,Artifact,75,,,single_bound_only,true,false,true,1,100,1
+1105,115,,Artifact,75,,,single_bound_only,true,false,true,1,100,1
+1106,115,,Artifact,75,,,single_bound_only,true,false,true,1,100,1
+1107,14,,Artifact,800,825,25,interval_uncertain,true,false,true,1,100,1
+1108,14,,Artifact,825,925,100,interval_uncertain,true,false,true,1,100,1
+1109,14,,Artifact,825,925,100,interval_uncertain,true,false,true,1,100,1
+1110,14,,Artifact,900,970,70,interval_uncertain,true,false,true,2,100,1
+1111,14,,Contemporary text,1000,1270,270,interval_uncertain,false,true,true,1,100,1
+1112,14,,Contemporary text,1000,1270,270,interval_uncertain,false,true,true,2,100,1
+1113,14,,Contemporary text,1100,1225,125,interval_uncertain,true,false,true,1,100,1
+1114,14,,Contemporary text,900,1100,200,interval_uncertain,false,true,true,1,100,1
+1115,14,,Contemporary text,800,899,99,interval_uncertain,true,false,true,2,100,1
+1116,14,,Artifact,1100,1199,99,interval_uncertain,false,true,true,2,100,1
+1117,14,,Contemporary text,,,,missing_date,false,true,true,1,100,1
+1118,14,,Contemporary text,,,,missing_date,false,true,true,2,100,1
+1119,14,,Artifact,1332,1413,81,interval_uncertain,true,false,true,1,100,1
+1120,14,,Artifact,1198,1248,50,interval_uncertain,true,false,true,1,100,1
+1121,14,,Artifact,900,900,0,point_year,true,false,true,1,100,1
+1122,14,,Artifact,790,900,110,interval_uncertain,true,false,true,1,100,1
+1123,14,,Artifact,900,970,70,interval_uncertain,true,false,true,3,100,1
+1124,14,,Artifact,900,970,70,interval_uncertain,true,false,true,3,100,1
+1125,14,,Artifact,900,970,70,interval_uncertain,true,false,true,3,100,1
+1126,14,,Artifact,900,970,70,interval_uncertain,true,false,true,3,100,1
+1127,14,,Artifact,900,970,70,interval_uncertain,true,false,true,3,100,1
+1131,475,,Contemporary text,1725,1725,0,point_year,true,false,false,1,100,1
+1135,453,,Ethnography,1924,1924,0,point_year,true,false,true,1,100,1
+1136,286,,Artifact,800,825,25,interval_uncertain,true,false,true,1,100,1
+1137,286,,Contemporary text,988,988,0,point_year,true,false,true,0,100,1
+1138,286,,Contemporary rule description,1140,1140,0,point_year,true,false,true,1,100,1
+1139,286,,Contemporary rule description,949,970,21,interval_uncertain,true,false,true,0,100,1
+1140,286,,Contemporary rule description,1257,1257,0,point_year,true,false,true,0,100,1
+1141,286,,Contemporary text,1148,1148,0,point_year,true,false,true,1,100,1
+1142,1281,,Contemporary rule description,1283,1283,0,point_year,false,true,true,1,100,1
+1143,286,,Contemporary text,531,651,120,interval_uncertain,false,true,true,2,100,1
+1144,1277,,Contemporary rule description,990,990,0,point_year,true,false,true,2,100,1
+1145,1277,,Contemporary text,1008,1008,0,point_year,true,false,true,2,100,1
+1146,1277,,Artifact,1150,1200,50,interval_uncertain,true,false,true,1,100,1
+1147,286,,Contemporary text,720,720,0,point_year,true,false,true,1,100,1
+1148,286,,Contemporary rule description,880,946,66,interval_uncertain,true,false,true,2,100,1
+1149,286,,Contemporary rule description,820,860,40,interval_uncertain,true,false,true,2,100,1
+1150,286,,Contemporary rule description,847,862,15,interval_uncertain,true,false,true,1,100,1
+1151,123,,Contemporary text,621,699,78,interval_uncertain,false,true,true,2,100,1
+1152,123,,Contemporary text,837,884,47,interval_uncertain,true,false,true,2,100,1
+1153,123,,Contemporary text,884,903,19,interval_uncertain,false,true,true,2,100,1
+1154,123,,Contemporary text,900,999,99,interval_uncertain,true,false,true,1,100,1
+1155,286,,Artifact,600,712,112,interval_uncertain,true,false,true,1,100,1
+1156,286,,Artifact,900,1099,199,interval_uncertain,true,false,true,1,100,1
+1157,21,,Artifact,960,1127,167,interval_uncertain,true,false,true,1,100,1
+1158,21,,Artifact,960,1127,167,interval_uncertain,true,false,true,0,100,1
+1159,215,30,Ethnography,1951,1951,0,point_year,true,false,true,0,100,1
+1160,398,,Ethnography,1952,1952,0,point_year,false,true,true,1,100,1
+1161,24,,Contemporary rule description,1674,1674,0,point_year,false,true,true,1,100,1
+1163,7,12,Artifact,-1400,-1301,99,interval_uncertain,true,false,true,0,100,1
+1164,1409,,Contemporary rule description,530,594,64,interval_uncertain,true,false,true,1,100,1
+1165,120,,Ethnography,1977,1977,0,point_year,true,true,true,1,100,1
+1166,353,,Ethnography,1978,1980,2,interval_uncertain,true,false,true,1,100,1
+1167,353,,Ethnography,2018,2018,0,point_year,false,true,false,1,100,1
+1168,113,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1169,334,,Ethnography,1977,1977,0,point_year,false,true,true,1,100,1
+1170,334,,Ethnography,1977,1977,0,point_year,true,false,true,1,100,1
+1171,356,,Ethnography,1916,1916,0,point_year,false,true,true,2,100,1
+1172,552,,Ethnography,1906,1906,0,point_year,true,false,true,1,100,1
+1173,189,,Artifact,-2800,-2300,500,interval_uncertain,true,false,true,1,100,1
+1174,161,,Artifact,-1350,-1186,164,interval_uncertain,true,false,true,3,100,1
+1175,293,,Contemporary rule description,1283,1283,0,point_year,false,true,true,1,100,1
+1176,299,,Ethnography,1909,1910,1,interval_uncertain,false,true,true,1,100,1
+1177,326,,Ethnography,1977,1977,0,point_year,true,false,true,1,100,1
+1178,173,,Contemporary rule description,1888,1892,4,interval_uncertain,false,true,true,1,100,1
+1179,232,,Contemporary text,1263,1328,65,interval_uncertain,true,false,true,1,100,1
+1180,204,,Ethnography,1880,1880,0,point_year,false,true,true,1,100,1
+1181,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1182,421,,Ethnography,1974,1974,0,point_year,false,true,true,1,100,1
+1183,288,,Contemporary rule description,847,862,15,interval_uncertain,true,false,true,2,100,1
+1184,147,,Ethnography,1951,1951,0,point_year,true,false,true,1,100,1
+1185,230,,Ethnography,1932,1932,0,point_year,false,true,true,1,100,1
+1186,130,,Contemporary rule description,1893,1893,0,point_year,false,true,true,1,100,1
+1187,422,,Ethnography,1940,1945,5,interval_uncertain,false,true,true,1,100,1
+1188,325,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1189,307,,Ethnography,1993,1994,1,interval_uncertain,true,false,true,2,100,1
+1190,273,,Contemporary rule description,1140,1140,0,point_year,true,false,true,1,100,1
+1191,273,,Contemporary rule description,1352,1352,0,point_year,true,false,true,1,100,1
+1193,179,,Contemporary rule description,1590,1590,0,point_year,true,false,true,1,100,1
+1194,142,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+1195,311,,Ethnography,1908,1909,1,interval_uncertain,false,true,true,1,100,1
+1206,145,,Contemporary rule description,1898,1898,0,point_year,true,false,true,1,100,1
+1207,313,,Ethnography,1595,1653,58,interval_uncertain,true,false,true,1,100,1
+1208,347,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1209,124,,Contemporary text,836,908,72,interval_uncertain,true,false,true,2,100,1
+1210,124,,Historical text,,1401,,single_bound_only,false,true,true,2,100,1
+1211,124,,Historical text,,1106,,single_bound_only,true,false,true,2,100,1
+1212,331,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1213,322,,Ethnography,1971,1971,0,point_year,false,true,true,1,100,1
+1214,343,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1215,332,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1216,332,,Ethnography,1971,1971,0,point_year,true,true,true,1,100,1
+1217,333,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1218,175,,Contemporary rule description,1766,1766,0,point_year,true,false,true,1,100,1
+1219,292,,Contemporary rule description,1283,1283,0,point_year,false,true,true,1,100,1
+1220,274,,Contemporary rule description,1609,1657,48,interval_uncertain,true,false,true,1,100,1
+1221,274,,Contemporary text,1370,1405,35,interval_uncertain,true,false,false,0,100,1
+1222,274,,Contemporary rule description,1352,1352,0,point_year,true,false,false,1,100,1
+1223,276,,Contemporary rule description,1885,1885,0,point_year,true,false,true,1,100,1
+1224,315,,Ethnography,1964,1965,1,interval_uncertain,true,false,true,1,100,1
+1225,338,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1226,240,,Ethnography,1952,1952,0,point_year,false,true,true,1,100,1
+1227,209,,Ethnography,1939,1939,0,point_year,false,true,true,1,100,1
+1228,205,,Ethnography,1951,1951,0,point_year,true,true,true,1,100,1
+1229,532,,Ethnography,2017,2018,1,interval_uncertain,true,false,true,1,100,1
+1230,271,,Ethnography,1946,1946,0,point_year,false,true,true,1,100,1
+1231,344,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1232,149,,Ethnography,1898,1898,0,point_year,false,true,true,1,100,1
+1233,149,,Contemporary rule description,1951,1951,0,point_year,false,true,true,1,100,1
+1234,149,,Artistic depiction,1700,1894,194,interval_uncertain,false,true,true,1,100,1
+1235,254,,Ethnography,1926,1927,1,interval_uncertain,true,true,true,1,100,1
+1236,317,,Ethnography,1646,1646,0,point_year,false,true,true,1,100,1
+1237,317,,Ethnography,1758,1758,0,point_year,false,true,true,1,100,1
+1238,146,,Contemporary rule description,1694,1694,0,point_year,false,true,true,1,100,1
+1239,162,,Artifact,-1700,-1501,199,interval_uncertain,true,false,true,1,100,1
+1240,310,,Ethnography,1944,1944,0,point_year,true,false,true,1,100,1
+1241,255,,Ethnography,1953,1953,0,point_year,false,true,true,1,100,1
+1242,335,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1243,337,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1244,340,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1245,341,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1246,342,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1247,186,,Ethnography,1995,1995,0,point_year,true,false,true,1,100,1
+1248,509,,Ethnography,1836,1836,0,point_year,false,true,true,1,100,1
+1249,163,,Contemporary rule description,1948,1948,0,point_year,false,true,true,1,100,1
+1250,348,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1251,395,,Ethnography,1836,1836,0,point_year,false,true,true,1,100,1
+1252,158,,Ethnography,1925,1925,0,point_year,false,true,true,1,100,1
+1253,112,,Artifact,-122,-120,2,interval_uncertain,true,false,true,1,100,1
+1254,112,,Artifact,-120,2,122,interval_uncertain,true,false,true,0,100,1
+1255,112,,Artifact,-202,-120,82,interval_uncertain,true,false,true,1,100,1
+1256,112,,Artifact,-122,120,242,interval_uncertain,true,false,true,1,100,1
+1257,112,,Artifact,-122,-120,2,interval_uncertain,true,false,true,1,100,1
+1258,112,,Artifact,-122,-120,2,interval_uncertain,true,false,true,1,100,1
+1259,112,,Artifact,-350,-330,20,interval_uncertain,true,false,true,1,100,1
+1260,112,,Artifact,-202,-157,45,interval_uncertain,true,false,true,1,100,1
+1261,112,,Artifact,-202,-157,45,interval_uncertain,true,false,true,1,100,1
+1262,112,,Artifact,-202,-120,82,interval_uncertain,true,false,true,1,100,1
+1263,112,,Artifact,-217,-217,0,point_year,true,false,true,0,100,1
+1265,112,,Artifact,-180,,,single_bound_only,true,false,true,1,100,1
+1266,112,,Artifact,-325,-275,50,interval_uncertain,true,false,true,1,100,1
+1267,112,,Artifact,-119,-33,86,interval_uncertain,true,false,true,1,100,1
+1268,112,,Artifact,-80,-80,0,point_year,true,false,true,1,100,1
+1269,112,,Artifact,-202,-120,82,interval_uncertain,true,false,true,1,100,1
+1270,112,,Artifact,-202,-120,82,interval_uncertain,true,false,true,1,100,1
+1271,112,,Artifact,-310,-256,54,interval_uncertain,true,false,true,1,100,1
+1272,112,,Artifact,-180,-141,39,interval_uncertain,true,false,true,1,100,1
+1273,112,,Artifact,-392,-309,83,interval_uncertain,true,false,true,1,100,1
+1274,112,,Artifact,-392,-309,83,interval_uncertain,true,false,true,1,100,1
+1275,112,,Artifact,-217,-217,0,point_year,true,false,true,0,100,1
+1276,112,,Artifact,-325,-301,24,interval_uncertain,true,false,true,1,100,1
+1277,112,,Artifact,-202,220,422,interval_uncertain,true,false,true,1,100,1
+1278,112,,Artifact,-202,220,422,interval_uncertain,true,false,true,0,100,1
+1279,112,,Artifact,-129,-52,77,interval_uncertain,true,false,true,0,100,1
+1280,112,,Artifact,-141,-141,0,point_year,true,false,true,0,100,1
+1281,112,,Artifact,-202,220,422,interval_uncertain,true,false,true,1,100,1
+1282,112,,Artifact,25,220,195,interval_uncertain,true,false,true,1,100,1
+1283,112,,Artifact,25,220,195,interval_uncertain,true,false,true,1,100,1
+1284,112,,Artistic depiction,175,199,24,interval_uncertain,true,false,true,1,100,1
+1285,112,,Artistic depiction,1,199,198,interval_uncertain,true,false,true,0,100,1
+1286,112,,Contemporary text,-298,-263,35,interval_uncertain,true,false,true,1,100,1
+1287,294,,Contemporary rule description,1283,1283,0,point_year,false,true,true,1,100,1
+1288,279,,Ethnography,1849,1849,0,point_year,false,true,true,1,100,1
+1289,281,,Ethnography,1839,1839,0,point_year,false,true,true,1,100,1
+1290,168,,Ethnography,1836,1836,0,point_year,false,true,true,1,100,1
+1291,172,,Contemporary rule description,1802,1802,0,point_year,true,false,true,1,100,1
+1292,408,,Ethnography,1955,1955,0,point_year,true,false,true,1,100,1
+1293,312,,Ethnography,1525,1558,33,interval_uncertain,false,true,true,1,100,1
+1294,332,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1295,324,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1296,561,,Ethnography,1971,1971,0,point_year,false,true,true,1,100,1
+1297,323,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1298,323,,Ethnography,1971,1971,0,point_year,false,true,true,1,100,1
+1299,113,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1300,562,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1301,237,,Ethnography,1912,1912,0,point_year,false,true,true,1,100,1
+1302,1560,,Artifact,-650,-585,65,interval_uncertain,true,false,true,1,100,1
+1303,242,,Ethnography,1951,1951,0,point_year,false,true,true,1,100,1
+1304,252,,Ethnography,1995,1995,0,point_year,false,true,true,1,100,1
+1305,253,,Ethnography,1995,1995,0,point_year,false,true,true,1,100,1
+1306,243,,Ethnography,1912,1912,0,point_year,false,true,true,1,100,1
+1307,167,,Historical rule description,1899,1902,3,interval_uncertain,true,false,true,1,100,1
+1308,167,,Ethnography,1952,1953,1,interval_uncertain,true,false,true,1,100,1
+1309,167,,Ethnography,1953,2002,49,interval_uncertain,false,true,true,0,100,1
+1310,127,,Contemporary rule description,1879,1879,0,point_year,true,false,true,1,100,1
+1311,303,,Contemporary text,531,651,120,interval_uncertain,false,true,true,1,100,1
+1312,303,,Contemporary text,500,600,100,interval_uncertain,true,false,true,1,100,1
+1313,182,,Ethnography,1895,1895,0,point_year,false,true,true,1,100,1
+1314,282,,Ethnography,1883,1883,0,point_year,false,true,true,1,100,1
+1315,282,,Ethnography,1883,1883,0,point_year,false,true,true,1,100,1
+1316,180,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+1317,277,,Contemporary rule description,1814,1814,0,point_year,true,false,true,0,100,1
+1318,314,,Ethnography,1735,1744,9,interval_uncertain,false,true,true,1,100,1
+1319,314,,Ethnography,1853,1854,1,interval_uncertain,false,true,true,1,100,1
+1320,117,,Ethnography,1552,1552,0,point_year,true,false,true,1,100,1
+1321,117,,Ethnography,1609,1614,5,interval_uncertain,true,false,true,1,100,1
+1322,117,,Ethnography,1545,1590,45,interval_uncertain,true,false,true,1,100,1
+1323,117,,Ethnography,1574,1579,5,interval_uncertain,true,false,true,2,100,1
+1324,117,,Artifact,,,,missing_date,true,false,true,1,100,1
+1325,117,,Ethnography,1525,1575,50,interval_uncertain,false,true,true,1,100,1
+1326,117,,Artifact,600,,,single_bound_only,true,false,true,1,100,1
+1327,117,,Artistic depiction,1567,1600,33,interval_uncertain,true,false,true,1,100,1
+1328,117,,Ethnography,1567,1600,33,interval_uncertain,true,false,true,1,100,1
+1329,588,687,Artistic depiction,1300,1399,99,interval_uncertain,false,true,true,2,100,1
+1330,588,687,Artistic depiction,1300,1399,99,interval_uncertain,false,true,true,2,100,1
+1331,588,687,Artistic depiction,1504,1521,17,interval_uncertain,false,true,true,2,100,1
+1332,588,687,Artistic depiction,1475,1499,24,interval_uncertain,false,true,true,1,100,1
+1333,588,687,Artistic depiction,1475,1499,24,interval_uncertain,false,true,true,1,100,1
+1334,588,688,Artifact,830,1000,170,interval_uncertain,true,false,true,1,100,1
+1335,588,688,Artifact,830,1000,170,interval_uncertain,true,false,true,1,100,1
+1336,588,688,Artifact,900,1200,300,interval_uncertain,true,false,true,1,100,1
+1337,588,688,Artifact,900,1200,300,interval_uncertain,true,false,true,1,100,1
+1338,588,688,Artifact,900,1200,300,interval_uncertain,true,false,true,1,100,1
+1339,588,687,Artifact,900,1200,300,interval_uncertain,true,false,true,1,100,1
+1340,588,687,Artifact,900,1200,300,interval_uncertain,true,false,true,1,100,1
+1341,588,687,Artifact,900,1200,300,interval_uncertain,true,false,true,1,100,1
+1342,588,687,Artifact,1000,1525,525,interval_uncertain,true,false,true,1,100,1
+1343,588,687,Artifact,1000,1525,525,interval_uncertain,true,false,true,2,100,1
+1344,588,687,Artifact,,,,missing_date,true,false,true,1,100,1
+1345,588,688,Artifact,683,1000,317,interval_uncertain,true,false,true,3,100,1
+1346,588,688,Artifact,600,775,175,interval_uncertain,true,false,true,2,100,1
+1347,588,688,Artifact,600,775,175,interval_uncertain,true,false,true,2,100,1
+1348,588,688,Artifact,600,775,175,interval_uncertain,true,false,true,2,100,1
+1349,117,,Artistic depiction,1530,1542,12,interval_uncertain,true,false,true,2,100,1
+1350,588,688,Artistic depiction,1500,1550,50,interval_uncertain,true,false,true,2,100,1
+1351,588,688,Artifact,600,1500,900,interval_uncertain,true,false,true,1,100,1
+1352,588,,Artifact,600,900,300,interval_uncertain,true,false,true,2,100,1
+1353,588,,Artifact,850,1200,350,interval_uncertain,true,false,true,1,100,1
+1354,588,,Artifact,850,1200,350,interval_uncertain,true,false,true,1,100,1
+1355,588,,Artifact,,,,missing_date,true,false,true,2,100,1
+1356,588,,Artifact,250,600,350,interval_uncertain,true,false,true,2,100,1
+1358,588,,Artifact,600,1000,400,interval_uncertain,true,false,true,2,100,1
+1359,588,,Artifact,600,1000,400,interval_uncertain,true,false,true,0,100,1
+1360,588,,Artifact,600,1000,400,interval_uncertain,true,false,true,1,100,1
+1361,588,,Artifact,600,1000,400,interval_uncertain,true,false,true,1,100,1
+1362,588,,Artifact,600,1000,400,interval_uncertain,true,false,true,2,100,1
+1363,588,,Artifact,600,1000,400,interval_uncertain,true,false,true,1,100,1
+1364,588,,Artifact,600,1000,400,interval_uncertain,true,false,true,1,100,1
+1365,588,,Artifact,600,1000,400,interval_uncertain,true,false,true,1,100,1
+1366,588,,Artifact,600,1000,400,interval_uncertain,true,false,true,1,100,1
+1367,588,,Artifact,700,900,200,interval_uncertain,true,false,true,1,100,1
+1368,588,,Artifact,700,900,200,interval_uncertain,true,false,true,1,100,1
+1369,588,,Artifact,700,900,200,interval_uncertain,true,false,true,1,100,1
+1370,588,,Artifact,700,900,200,interval_uncertain,true,false,true,1,100,1
+1371,588,,Artifact,700,900,200,interval_uncertain,true,false,true,0,100,1
+1372,588,,Artifact,700,900,200,interval_uncertain,true,false,true,1,100,1
+1373,588,,Artifact,700,900,200,interval_uncertain,true,false,true,1,100,1
+1374,588,,Artifact,700,900,200,interval_uncertain,true,false,true,1,100,1
+1375,588,,Artifact,600,900,300,interval_uncertain,true,false,true,2,100,1
+1376,588,,Artifact,1000,1200,200,interval_uncertain,true,false,true,1,100,1
+1377,588,,Artifact,600,1000,400,interval_uncertain,true,false,true,1,100,1
+1378,588,,Artifact,1000,1500,500,interval_uncertain,true,false,true,2,100,1
+1379,588,,Artifact,1450,,,single_bound_only,true,false,true,1,100,1
+1380,588,,Artifact,1450,,,single_bound_only,true,false,true,1,100,1
+1381,309,,Ethnography,1924,1924,0,point_year,true,false,true,1,100,1
+1382,265,,Contemporary rule description,1979,1979,0,point_year,true,false,true,1,100,1
+1383,262,,Ethnography,1968,1968,0,point_year,false,true,true,2,100,1
+1384,116,,Contemporary text,-519,-422,97,interval_uncertain,true,false,true,1,100,1
+1385,116,,Contemporary text,100,199,99,interval_uncertain,true,false,true,1,100,1
+1386,195,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+1387,327,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1388,135,,Ethnography,1925,1925,0,point_year,true,false,true,1,100,1
+1389,143,,Ethnography,1879,1882,3,interval_uncertain,true,false,true,1,100,1
+1390,183,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+1391,602,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+1392,602,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+1393,152,,Ethnography,1791,1791,0,point_year,false,true,true,1,100,1
+1394,330,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1395,350,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1396,278,,Contemporary rule description,1796,1798,2,interval_uncertain,false,true,true,1,100,1
+1397,5,,Artifact,,,,missing_date,true,false,true,1,100,1
+1398,283,,Ethnography,1876,1876,0,point_year,false,true,true,1,100,1
+1399,176,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+1400,321,,Ethnography,1971,1971,0,point_year,true,true,true,1,100,1
+1401,329,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1402,114,,Ethnography,1892,1971,79,interval_uncertain,true,false,true,1,100,1
+1403,148,,Ethnography,1876,1876,0,point_year,false,true,true,1,100,1
+1404,291,,Contemporary rule description,1352,1352,0,point_year,true,false,true,1,100,1
+1405,290,,Contemporary rule description,947,956,9,interval_uncertain,true,false,true,1,100,1
+1406,287,,Contemporary rule description,1140,1140,0,point_year,true,false,true,1,100,1
+1407,164,,Ethnography,1951,1951,0,point_year,true,false,true,1,100,1
+1408,298,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1409,305,,Ethnography,1895,1895,0,point_year,false,true,true,2,100,1
+1410,203,,Ethnography,1925,1925,0,point_year,false,true,true,1,100,1
+1411,280,,Ethnography,1795,1795,0,point_year,true,false,true,1,100,1
+1412,280,,Ethnography,1796,1798,2,interval_uncertain,true,false,true,1,100,1
+1413,236,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1414,559,,Rules text,1858,1858,0,point_year,true,false,true,1,100,1
+1415,3,,Artifact,-2970,-2930,40,interval_uncertain,true,false,true,2,100,1
+1416,153,,Artifact,724,749,25,interval_uncertain,true,false,true,1,100,1
+1417,153,,Artifact,710,784,74,interval_uncertain,true,false,true,1,100,1
+1418,153,,Artifact,710,784,74,interval_uncertain,true,false,true,1,100,1
+1419,153,,Artifact,1300,1399,99,interval_uncertain,true,false,true,1,100,1
+1420,153,,Artifact,1526,1599,73,interval_uncertain,true,false,true,1,100,1
+1421,153,,Artifact,1575,1599,24,interval_uncertain,true,false,true,1,100,1
+1422,153,,Contemporary text,754,754,0,point_year,false,true,true,1,100,1
+1423,129,,Artifact,1825,1833,8,interval_uncertain,false,true,true,1,100,1
+1424,178,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+1425,339,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1426,316,,Ethnography,1560,1560,0,point_year,true,false,true,1,100,1
+1427,316,,Artistic depiction,1532,1533,1,interval_uncertain,true,false,true,1,100,1
+1428,394,,Contemporary text,1801,1801,0,point_year,false,true,true,1,100,1
+1429,156,,Ethnography,1845,1845,0,point_year,false,true,true,1,100,1
+1430,156,,Ethnography,1951,1951,0,point_year,false,true,true,1,100,1
+1431,285,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1432,131,,Ethnography,1889,1890,1,interval_uncertain,true,false,true,1,100,1
+1433,131,,Artifact,1889,1890,1,interval_uncertain,true,false,true,3,100,1
+1434,160,,Ethnography,1899,1899,0,point_year,true,false,true,1,100,1
+1435,160,,Artifact,1901,1901,0,point_year,true,false,true,1,100,1
+1436,160,,Artifact,1899,1899,0,point_year,true,false,true,1,100,1
+1437,160,,Artifact,1899,1899,0,point_year,true,false,true,1,100,1
+1438,174,,Rules text,1792,1792,0,point_year,false,true,true,1,100,1
+1439,157,,Contemporary rule description,1674,1674,0,point_year,false,true,true,1,100,1
+1440,157,,Contemporary rule description,1696,1696,0,point_year,false,true,true,1,100,1
+1441,181,,Ethnography,1694,1694,0,point_year,false,true,true,1,100,1
+1442,119,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1443,345,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1444,328,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1445,150,,Ethnography,1694,1694,0,point_year,true,false,true,1,100,1
+1446,118,,Ethnography,1898,1898,0,point_year,true,false,true,1,100,1
+1447,552,,Ethnography,1933,1933,0,point_year,true,false,true,1,100,1
+1448,606,,Ethnography,1922,1922,0,point_year,true,false,true,1,100,1
+1449,607,,Ethnography,1922,1922,0,point_year,true,false,true,1,100,1
+1450,608,,Ethnography,1925,1925,0,point_year,true,false,true,1,100,1
+1451,185,,Ethnography,1992,1992,0,point_year,true,false,true,1,100,1
+1452,187,,Ethnography,1992,1992,0,point_year,true,false,true,1,100,1
+1453,10,,Ethnography,1986,1986,0,point_year,false,true,true,1,100,1
+1454,609,,Ethnography,1995,1995,0,point_year,false,true,true,1,100,1
+1455,609,,Ethnography,1905,1905,0,point_year,false,true,true,1,100,1
+1456,610,,Ethnography,1995,1995,0,point_year,false,true,true,1,100,1
+1457,612,,Ethnography,1919,1919,0,point_year,true,true,true,1,100,1
+1458,613,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1459,614,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1460,614,,Artifact,1907,1907,0,point_year,true,false,true,1,100,1
+1461,615,,Ethnography,1904,1905,1,interval_uncertain,true,false,true,1,100,1
+1462,616,,Ethnography,1904,1905,1,interval_uncertain,true,false,true,1,100,1
+1463,617,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1464,618,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1465,619,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1466,620,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1467,621,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1468,622,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1469,623,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1470,625,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1471,625,,Ethnography,1283,1283,0,point_year,false,true,true,1,100,1
+1472,626,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1473,624,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1474,627,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1475,66,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1476,629,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1477,630,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1478,631,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+1479,632,,Ethnography,1873,1873,0,point_year,false,true,true,1,100,1
+1480,633,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+1481,634,,Ethnography,1909,1909,0,point_year,true,false,true,1,100,1
+1482,635,,Ethnography,1909,1909,0,point_year,true,false,true,1,100,1
+1483,636,,Ethnography,1909,1909,0,point_year,true,false,true,1,100,1
+1484,637,,Ethnography,1826,1826,0,point_year,false,true,true,1,100,1
+1485,638,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+1486,639,,Artifact,1909,1909,0,point_year,false,true,true,1,100,1
+1487,641,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+1488,642,,Ethnography,1906,1906,0,point_year,false,true,true,1,100,1
+1489,643,,Ethnography,1906,1906,0,point_year,false,true,true,1,100,1
+1490,644,,Ethnography,1906,1906,0,point_year,false,true,true,1,100,1
+1491,645,,Contemporary rule description,1855,1927,72,interval_uncertain,true,false,true,1,100,1
+1492,645,,Artifact,1831,1901,70,interval_uncertain,true,false,true,1,100,1
+1493,645,,Artifact,1850,1860,10,interval_uncertain,true,false,true,1,100,1
+1494,645,,Contemporary text,1908,1908,0,point_year,false,true,true,1,100,1
+1495,645,,Contemporary text,1886,1886,0,point_year,false,true,true,1,100,1
+1496,646,,Ethnography,1950,2001,51,interval_uncertain,true,false,true,1,100,1
+1497,646,,Ethnography,1871,1871,0,point_year,false,true,true,1,100,1
+1498,646,,Artifact,1906,1906,0,point_year,true,false,true,1,100,1
+1499,647,,Ethnography,2001,2001,0,point_year,false,true,true,1,100,1
+1500,647,,Ethnography,1900,1915,15,interval_uncertain,true,false,true,1,100,1
+1501,648,,Ethnography,1694,1694,0,point_year,false,true,true,1,100,1
+1502,648,,Ethnography,1762,1762,0,point_year,true,false,true,1,100,1
+1503,648,,Contemporary text,1523,1566,43,interval_uncertain,true,false,true,1,100,1
+1504,648,,Contemporary text,1248,1310,62,interval_uncertain,true,false,true,1,100,1
+1505,649,,Ethnography,1979,1979,0,point_year,true,false,true,1,100,1
+1506,650,,Ethnography,1905,1905,0,point_year,false,true,true,1,100,1
+1507,651,,Ethnography,1927,1927,0,point_year,false,true,true,1,100,1
+1508,652,,Ethnography,1988,1988,0,point_year,true,false,true,1,100,1
+1509,653,,Ethnography,1926,1926,0,point_year,false,true,true,1,100,1
+1510,654,,Ethnography,1926,1926,0,point_year,false,true,true,0,100,1
+1511,655,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+1512,656,,Ethnography,1993,1993,0,point_year,true,false,true,1,100,1
+1513,657,,Ethnography,1921,1921,0,point_year,false,true,true,1,100,1
+1514,507,,Rules text,1860,1860,0,point_year,true,false,true,1,100,1
+1515,658,,Contemporary text,1886,1886,0,point_year,false,true,true,1,100,1
+1516,658,,Contemporary text,1833,1833,0,point_year,false,true,true,1,100,1
+1517,122,,Artifact,694,710,16,interval_uncertain,true,false,true,1,100,1
+1518,660,,Ethnography,1955,1955,0,point_year,false,true,true,1,100,1
+1519,661,,Ethnography,1950,1950,0,point_year,false,true,true,1,100,1
+1520,662,,Ethnography,1955,1955,0,point_year,true,false,true,1,100,1
+1521,663,,Ethnography,1955,1955,0,point_year,false,true,true,1,100,1
+1522,664,,Ethnography,1955,1955,0,point_year,true,false,true,1,100,1
+1523,665,,Ethnography,1955,1955,0,point_year,true,false,true,1,100,1
+1524,666,,Ethnography,1955,1955,0,point_year,false,true,true,1,100,1
+1525,667,,Ethnography,1955,1955,0,point_year,false,true,true,1,100,1
+1526,668,,Ethnography,1938,1938,0,point_year,true,false,true,1,100,1
+1527,628,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1528,670,,Historical text,-1000,-901,99,interval_uncertain,false,true,true,1,100,1
+1529,671,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+1530,672,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+1531,673,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+1532,676,,Ethnography,1925,1925,0,point_year,false,true,true,1,100,1
+1533,677,,Ethnography,1896,1896,0,point_year,false,true,true,1,100,1
+1534,678,,Rules text,1039,1647,608,interval_uncertain,true,false,true,1,100,1
+1535,679,,Rules text,1697,1697,0,point_year,true,false,true,1,100,1
+1536,680,,Artistic depiction,-2592,-2544,48,interval_uncertain,true,false,true,1,100,1
+1537,680,,Contemporary text,-2543,-2436,107,interval_uncertain,true,false,true,1,100,1
+1538,680,,Artifact,-2990,-2970,20,interval_uncertain,true,false,true,1,100,1
+1539,680,,Artifact,-3300,-3100,200,interval_uncertain,true,false,true,1,100,1
+1540,680,,Artifact,-3300,-3100,200,interval_uncertain,true,false,true,1,100,1
+1541,6,,Artifact,-3300,-3100,200,interval_uncertain,true,false,true,1,100,1
+1542,680,,Artistic depiction,-1991,-1802,189,interval_uncertain,true,false,true,2,100,1
+1543,681,,Artifact,650,699,49,interval_uncertain,true,false,true,2,100,1
+1544,682,,Artifact,-3100,-2900,200,interval_uncertain,true,false,true,1,100,1
+1545,683,,Contemporary text,1210,1212,2,interval_uncertain,false,true,true,2,100,1
+1546,684,,Contemporary text,1210,1212,2,interval_uncertain,false,true,true,2,100,1
+1547,685,,Ethnography,1859,1859,0,point_year,false,true,true,1,100,1
+1548,686,,Ethnography,1919,1919,0,point_year,false,true,true,1,100,1
+1549,687,,Ethnography,1919,1919,0,point_year,false,true,true,1,100,1
+1550,688,,Ethnography,1990,1990,0,point_year,true,false,true,1,100,1
+1551,689,,Ethnography,1990,1990,0,point_year,true,false,true,1,100,1
+1552,690,,Ethnography,1969,1969,0,point_year,true,false,true,1,100,1
+1553,691,,Ethnography,1969,1969,0,point_year,true,false,true,1,100,1
+1554,692,,Ethnography,1951,1951,0,point_year,false,true,true,1,100,1
+1555,693,,Ethnography,1817,1817,0,point_year,false,true,true,1,100,1
+1556,694,,Rules text,1300,1399,99,interval_uncertain,false,true,true,1,100,1
+1557,620,,Rules text,1300,1399,99,interval_uncertain,false,true,true,1,100,1
+1558,695,,Rules text,1905,1905,0,point_year,false,true,true,1,100,1
+1559,696,,Contemporary text,1862,1889,27,interval_uncertain,false,true,true,1,100,1
+1560,697,,Contemporary text,1862,1889,27,interval_uncertain,false,true,true,1,100,1
+1561,698,,Contemporary text,1862,1888,26,interval_uncertain,false,true,true,1,100,1
+1562,699,,Rules text,1674,1674,0,point_year,false,true,true,1,100,1
+1563,700,,Rules text,1674,1674,0,point_year,false,true,true,1,100,1
+1564,49,,Rules text,1674,1674,0,point_year,false,true,true,1,100,1
+1565,626,,Rules text,1674,1674,0,point_year,false,true,true,1,100,1
+1566,701,,Rules text,1616,1616,0,point_year,true,false,true,1,100,1
+1567,701,,Contemporary text,1202,1205,3,interval_uncertain,false,true,true,1,100,1
+1568,701,,Contemporary text,1282,1320,38,interval_uncertain,true,false,true,1,100,1
+1569,701,,Contemporary text,1337,1337,0,point_year,true,false,true,1,100,1
+1570,702,,Ethnography,1890,1890,0,point_year,false,true,true,1,100,1
+1571,703,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+1572,704,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+1573,704,,Artifact,1907,1907,0,point_year,false,true,true,1,100,1
+1574,705,,Artifact,1901,1901,0,point_year,true,false,true,1,100,1
+1575,706,,Ethnography,1899,1899,0,point_year,true,false,true,1,100,1
+1576,706,,Artifact,1901,1901,0,point_year,true,false,true,1,100,1
+1577,707,,Ethnography,1891,1891,0,point_year,true,false,true,1,100,1
+1578,707,,Ethnography,1891,1891,0,point_year,true,false,false,1,100,1
+1579,708,,Artifact,-2900,-2800,100,interval_uncertain,true,false,true,1,100,1
+1580,708,,Artifact,-2300,-2270,30,interval_uncertain,true,false,true,1,100,1
+1581,709,,Ethnography,1898,1898,0,point_year,true,false,true,1,100,1
+1582,709,,Ethnography,1898,,,single_bound_only,true,false,true,1,100,1
+1583,710,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1584,710,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1585,711,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+1586,712,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1587,713,,Ethnography,1901,1901,0,point_year,true,false,true,1,100,1
+1588,714,,Artifact,1280,1580,300,interval_uncertain,true,false,true,1,100,1
+1589,715,,Contemporary rule description,1907,1907,0,point_year,true,false,true,1,100,1
+1590,716,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+1591,717,,Ethnography,1893,1893,0,point_year,false,true,true,1,100,1
+1592,718,,Ethnography,1897,1897,0,point_year,false,true,true,1,100,1
+1593,719,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+1594,719,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+1595,720,,Ethnography,1898,1898,0,point_year,false,true,true,1,100,1
+1596,721,,Ethnography,1898,1898,0,point_year,false,true,true,1,100,1
+1597,722,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+1598,732,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1599,733,,Ethnography,1898,1898,0,point_year,true,false,true,1,100,1
+1600,734,,Ethnography,1882,1882,0,point_year,false,true,true,1,100,1
+1601,735,,Ethnography,1951,1951,0,point_year,false,true,true,1,100,1
+1602,737,,Ethnography,1898,1898,0,point_year,false,true,true,1,100,1
+1603,738,,Ethnography,1998,1998,0,point_year,false,true,true,1,100,1
+1604,739,,Rules text,2002,2002,0,point_year,false,true,true,1,100,1
+1605,740,,Ethnography,1950,1959,9,interval_uncertain,false,true,true,1,100,1
+1606,741,,Artifact,1920,1985,65,interval_uncertain,true,false,true,0,100,1
+1607,741,,Artifact,1920,1985,65,interval_uncertain,true,false,true,2,100,1
+1608,742,,Ethnography,1919,1919,0,point_year,false,true,true,1,100,1
+1609,743,,Ethnography,1919,1919,0,point_year,false,true,true,1,100,1
+1610,745,,Ethnography,1892,1892,0,point_year,false,true,true,1,100,1
+1611,746,,Ethnography,1865,1865,0,point_year,true,false,true,1,100,1
+1612,747,,Rules text,1668,1668,0,point_year,false,true,true,1,100,1
+1613,748,,Rules text,1668,1668,0,point_year,false,true,true,1,100,1
+1614,749,,Contemporary text,1547,1547,0,point_year,true,false,true,2,100,1
+1615,753,,Rules text,1827,1827,0,point_year,true,false,true,2,100,1
+1616,754,,Contemporary text,1736,1736,0,point_year,true,false,true,1,100,1
+1617,754,,Contemporary text,1805,1805,0,point_year,false,true,true,1,100,1
+1618,755,,Contemporary text,1805,1805,0,point_year,false,true,true,1,100,1
+1619,756,,Contemporary text,1020,1067,47,interval_uncertain,true,false,true,1,100,1
+1620,756,,Contemporary text,1242,1272,30,interval_uncertain,true,false,true,1,100,1
+1621,756,,Contemporary text,1369,1369,0,point_year,true,false,true,1,100,1
+1622,757,,Contemporary text,1805,1805,0,point_year,false,true,true,1,100,1
+1623,758,,Artifact,1000,,,single_bound_only,true,false,true,1,100,1
+1624,752,,Contemporary text,1605,1605,0,point_year,false,true,true,1,100,1
+1625,750,,Rules text,1570,1590,20,interval_uncertain,true,false,true,1,100,1
+1626,761,,Contemporary text,1668,1668,0,point_year,false,true,true,1,100,1
+1627,760,,Contemporary text,1805,1805,0,point_year,false,true,true,1,100,1
+1628,762,,Contemporary text,1083,1155,72,interval_uncertain,true,false,true,1,100,1
+1629,763,,Contemporary text,1597,1597,0,point_year,true,false,true,1,100,1
+1630,764,,Artistic depiction,740,740,0,point_year,true,false,true,1,100,1
+1631,765,,Ethnography,1904,1905,1,interval_uncertain,true,false,true,1,100,1
+1632,767,,Ethnography,1929,1929,0,point_year,true,false,true,1,100,1
+1633,768,,Ethnography,1935,1935,0,point_year,true,false,true,1,100,1
+1634,769,,Ethnography,1934,1934,0,point_year,true,false,true,1,100,1
+1635,770,,Ethnography,1935,1935,0,point_year,true,false,true,1,100,1
+1636,771,,Ethnography,1935,1935,0,point_year,true,false,true,1,100,1
+1637,772,,Ethnography,1935,1935,0,point_year,true,false,true,1,100,1
+1638,773,,Ethnography,1935,1935,0,point_year,true,false,true,1,100,1
+1639,774,,Ethnography,1938,1938,0,point_year,true,false,true,1,100,1
+1640,775,,Ethnography,1938,1938,0,point_year,true,false,true,1,100,1
+1641,776,,Ethnography,1939,1939,0,point_year,true,false,true,1,100,1
+1642,777,,Ethnography,1934,1934,0,point_year,true,false,true,1,100,1
+1643,778,,Ethnography,1935,1935,0,point_year,true,false,true,1,100,1
+1644,779,,Ethnography,1935,1935,0,point_year,true,false,true,1,100,1
+1645,780,,Ethnography,1935,1935,0,point_year,true,false,true,1,100,1
+1647,781,,Ethnography,1939,1939,0,point_year,true,false,true,1,100,1
+1648,782,,Ethnography,1926,1926,0,point_year,false,true,true,1,100,1
+1649,783,,Ethnography,1926,1926,0,point_year,false,true,true,1,100,1
+1650,784,,Ethnography,1925,1925,0,point_year,false,true,true,1,100,1
+1651,785,,Ethnography,1933,1933,0,point_year,false,true,true,1,100,1
+1652,786,,Ethnography,1938,1938,0,point_year,false,true,true,1,100,1
+1653,788,,Ethnography,1935,1935,0,point_year,true,false,true,1,100,1
+1654,789,,Ethnography,1923,1923,0,point_year,false,true,true,1,100,1
+1655,790,,Ethnography,1924,1924,0,point_year,true,false,true,1,100,1
+1656,751,,Artifact,227,1599,1372,interval_uncertain,true,false,true,3,100,1
+1657,791,,Ethnography,1904,1905,1,interval_uncertain,true,false,true,1,100,1
+1658,792,,Ethnography,1926,1926,0,point_year,true,false,true,1,100,1
+1659,793,,Artifact,1350,,,single_bound_only,true,false,true,1,100,1
+1660,794,,Rules text,1951,1951,0,point_year,false,true,true,1,100,1
+1661,795,,Contemporary text,1699,1699,0,point_year,false,true,true,1,100,1
+1662,796,,Ethnography,1951,1951,0,point_year,true,false,true,1,100,1
+1663,797,,Contemporary text,1897,1897,0,point_year,false,true,true,1,100,1
+1664,798,,Ethnography,1892,1892,0,point_year,false,true,true,1,100,1
+1665,799,,Rules text,1694,1694,0,point_year,true,false,true,1,100,1
+1666,800,,Ethnography,1951,1951,0,point_year,true,false,true,1,100,1
+1667,801,,Ethnography,1951,1951,0,point_year,false,true,true,1,100,1
+1668,802,,Ethnography,1694,1694,0,point_year,false,true,true,1,100,1
+1669,805,,Ethnography,1900,1901,1,interval_uncertain,false,true,true,1,100,1
+1670,806,,Ethnography,1900,1901,1,interval_uncertain,false,true,true,1,100,1
+1671,807,,Rules text,1840,1840,0,point_year,false,true,true,1,100,1
+1672,808,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1673,809,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1674,810,,Contemporary rule description,1694,1694,0,point_year,false,true,true,1,100,1
+1675,811,,Ethnography,1933,1933,0,point_year,false,true,true,1,100,1
+1676,812,,Contemporary text,1712,1712,0,point_year,false,true,true,3,100,1
+1677,816,,Ethnography,1930,1930,0,point_year,false,true,true,1,100,1
+1678,817,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1679,818,,Ethnography,1921,1921,0,point_year,false,true,true,1,100,1
+1680,819,,Ethnography,1921,1921,0,point_year,false,true,true,1,100,1
+1681,820,,Ethnography,1921,1921,0,point_year,false,true,true,1,100,1
+1682,820,973,Ethnography,1921,1921,0,point_year,false,true,true,1,100,1
+1683,822,,Artifact,540,,,single_bound_only,true,false,true,1,100,1
+1684,823,,Ethnography,1898,1898,0,point_year,false,true,true,1,100,1
+1685,824,,Ethnography,1898,1898,0,point_year,false,true,true,1,100,1
+1686,825,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+1687,825,,Ethnography,1903,1903,0,point_year,false,true,true,1,100,1
+1688,826,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1689,827,,Ethnography,1889,1889,0,point_year,false,true,true,1,100,1
+1690,828,,Ethnography,1889,1889,0,point_year,false,true,true,1,100,1
+1691,152,,Ethnography,1930,1931,1,interval_uncertain,true,false,true,1,100,1
+1692,152,,Ethnography,1892,1893,1,interval_uncertain,false,true,true,1,100,1
+1693,829,,Ethnography,1889,1889,0,point_year,false,true,true,1,100,1
+1694,830,,Rules text,1668,1668,0,point_year,false,true,true,1,100,1
+1695,831,,Ethnography,1836,1836,0,point_year,false,true,true,1,100,1
+1696,832,,Ethnography,1836,1836,0,point_year,false,true,true,1,100,1
+1697,171,,Ethnography,1836,1836,0,point_year,false,true,true,1,100,1
+1698,833,,Ethnography,1836,1836,0,point_year,false,true,true,1,100,1
+1699,834,,Rules text,1840,1840,0,point_year,false,true,true,1,100,1
+1700,835,,Ethnography,1836,1836,0,point_year,false,true,true,1,100,1
+1701,836,,Ethnography,1832,1832,0,point_year,false,true,true,1,100,1
+1702,837,,Ethnography,1832,1832,0,point_year,false,true,true,1,100,1
+1703,838,,Ethnography,1817,1817,0,point_year,false,true,true,1,100,1
+1704,839,,Ethnography,1817,1817,0,point_year,false,true,true,1,100,1
+1705,840,,Artistic depiction,1500,1599,99,interval_uncertain,true,false,true,1,100,1
+1706,841,,Rules text,1888,1892,4,interval_uncertain,false,true,true,1,100,1
+1707,844,,Ethnography,1899,1899,0,point_year,false,true,true,1,100,1
+1708,845,,Ethnography,1906,1906,0,point_year,false,true,true,1,100,1
+1709,846,,Artifact,1883,1883,0,point_year,false,true,true,1,100,1
+1710,847,,Ethnography,1900,1900,0,point_year,false,true,true,1,100,1
+1711,848,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1712,849,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1713,850,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1714,851,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1715,851,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1716,851,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1717,851,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1718,852,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1719,852,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1720,853,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1721,853,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1722,858,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1723,858,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1724,859,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1725,859,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1726,860,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1727,861,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1728,862,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1729,863,,Artifact,-2125,-1660,465,interval_uncertain,true,false,true,1,100,1
+1730,865,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1731,866,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1732,866,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1733,867,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1734,868,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1735,869,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1736,869,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1737,870,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1738,871,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1739,872,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1740,873,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,0,100,1
+1741,875,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1742,876,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1743,877,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1744,878,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1745,879,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1746,879,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1747,879,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1748,880,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1749,881,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1750,882,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1751,883,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1752,884,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1753,885,,Ethnography,1963,1966,3,interval_uncertain,false,true,true,1,100,1
+1754,886,,Ethnography,1895,1895,0,point_year,false,true,true,1,100,1
+1755,887,,Ethnography,1895,1895,0,point_year,false,true,true,1,100,1
+1756,803,,Ethnography,1895,1895,0,point_year,true,false,true,1,100,1
+1757,888,,Rules text,1792,1792,0,point_year,false,true,true,1,100,1
+1758,889,,Historical text,1050,1225,175,interval_uncertain,false,true,true,2,100,1
+1759,891,,Ethnography,1915,1915,0,point_year,false,true,true,1,100,1
+1760,892,,Ethnography,1942,1942,0,point_year,false,true,true,1,100,1
+1761,893,,Artifact,600,,,single_bound_only,true,false,true,1,100,1
+1762,894,,Artifact,600,,,single_bound_only,true,false,true,1,100,1
+1763,895,,Artifact,600,,,single_bound_only,true,false,true,1,100,1
+1764,896,,Ethnography,1988,1991,3,interval_uncertain,false,true,true,1,100,1
+1765,897,,Ethnography,1762,1762,0,point_year,true,false,true,1,100,1
+1766,898,,Ethnography,1762,1762,0,point_year,true,false,true,1,100,1
+1767,899,,Ethnography,1762,1762,0,point_year,true,false,true,1,100,1
+1768,900,,Ethnography,1762,1762,0,point_year,true,false,true,1,100,1
+1769,901,,Ethnography,1974,1974,0,point_year,false,true,true,1,100,1
+1770,902,,Ethnography,1974,1974,0,point_year,false,true,true,1,100,1
+1771,903,,Ethnography,1974,1974,0,point_year,false,true,true,1,100,1
+1772,904,,Ethnography,1974,1974,0,point_year,false,true,true,1,100,1
+1773,905,,Ethnography,1974,1974,0,point_year,false,true,true,1,100,1
+1774,906,,Contemporary text,900,967,67,interval_uncertain,true,false,true,1,100,1
+1775,907,,Contemporary text,1503,1566,63,interval_uncertain,true,false,true,1,100,1
+1776,908,,Ethnography,1935,1935,0,point_year,true,false,true,1,100,1
+1777,909,,Ethnography,1896,1896,0,point_year,false,true,true,1,100,1
+1778,910,,Ethnography,1909,1909,0,point_year,false,true,true,1,100,1
+1779,911,,Artifact,1907,1907,0,point_year,true,false,true,1,100,1
+1780,912,,Artifact,375,375,0,point_year,true,false,true,1,100,1
+1781,916,,Rules text,1853,1853,0,point_year,false,true,true,1,100,1
+1782,917,,Rules text,1853,1853,0,point_year,false,true,true,1,100,1
+1783,918,,Rules text,1853,1853,0,point_year,false,true,true,1,100,1
+1784,919,,Rules text,1853,1853,0,point_year,false,true,true,1,100,1
+1785,920,,Contemporary rule description,1970,2020,50,interval_uncertain,false,true,true,0,100,1
+1786,923,,Ethnography,1948,1968,20,interval_uncertain,true,false,true,1,100,1
+1787,924,,Ethnography,1898,1972,74,interval_uncertain,true,false,true,1,100,1
+1788,925,,Ethnography,1843,1898,55,interval_uncertain,false,true,true,1,100,1
+1789,926,,Ethnography,1848,1898,50,interval_uncertain,true,false,true,1,100,1
+1790,927,,Ethnography,1848,1898,50,interval_uncertain,true,false,true,1,100,1
+1791,928,,Ethnography,1898,1898,0,point_year,false,true,true,1,100,1
+1792,929,,Ethnography,1886,1895,9,interval_uncertain,true,false,true,1,100,1
+1793,930,,Ethnography,1882,1882,0,point_year,false,true,true,1,100,1
+1794,931,,Ethnography,1898,1898,0,point_year,false,true,true,1,100,1
+1795,932,,Ethnography,1886,1895,9,interval_uncertain,true,false,true,1,100,1
+1796,933,,Ethnography,1898,1898,0,point_year,false,true,true,1,100,1
+1797,934,,Ethnography,1874,1874,0,point_year,false,true,true,1,100,1
+1798,935,,Ethnography,1874,1874,0,point_year,false,true,true,1,100,1
+1799,936,,Ethnography,1911,1911,0,point_year,false,true,true,1,100,1
+1800,937,,Ethnography,1911,1911,0,point_year,false,true,true,1,100,1
+1801,938,,Ethnography,1911,1911,0,point_year,false,true,true,1,100,1
+1802,939,,Ethnography,1911,1911,0,point_year,false,true,true,1,100,1
+1803,940,,Ethnography,1911,1911,0,point_year,false,true,true,1,100,1
+1804,942,,Artifact,-3500,-3500,0,point_year,true,false,true,1,100,1
+1805,943,,Ethnography,1884,1884,0,point_year,false,true,true,1,100,1
+1806,944,,Ethnography,1817,1817,0,point_year,false,true,true,1,100,1
+1807,945,,Ethnography,1817,1817,0,point_year,false,true,true,1,100,1
+1808,949,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1809,950,,Ethnography,1899,1899,0,point_year,false,true,true,1,100,1
+1810,951,,Contemporary text,1681,1681,0,point_year,false,true,true,1,100,1
+1811,952,,Contemporary rule description,1681,1681,0,point_year,false,true,true,1,100,1
+1812,953,,Rules text,1300,1350,50,interval_uncertain,false,true,true,2,100,1
+1813,954,,Rules text,1300,1350,50,interval_uncertain,false,true,true,2,100,1
+1814,955,,Rules text,1300,1350,50,interval_uncertain,false,true,true,2,100,1
+1815,956,,Rules text,1300,1350,50,interval_uncertain,false,true,true,2,100,1
+1816,957,,Rules text,1300,1300,0,point_year,false,true,true,2,100,1
+1817,958,,Rules text,1300,1350,50,interval_uncertain,false,true,true,1,100,1
+1818,959,,Rules text,1840,1840,0,point_year,false,true,true,1,100,1
+1819,960,,Rules text,1840,1840,0,point_year,false,true,true,1,100,1
+1820,961,,Rules text,1840,1840,0,point_year,false,true,true,1,100,1
+1821,962,,Ethnography,1856,1856,0,point_year,false,true,true,1,100,1
+1822,963,,Rules text,1794,1868,74,interval_uncertain,true,false,true,1,100,1
+1823,964,,Ethnography,1956,1956,0,point_year,false,true,true,1,100,1
+1824,965,,Rules text,1794,1868,74,interval_uncertain,true,false,true,1,100,1
+1825,966,,Rules text,1794,1868,74,interval_uncertain,true,false,true,1,100,1
+1826,967,,Rules text,1794,1868,74,interval_uncertain,true,false,true,1,100,1
+1827,968,,Ethnography,2019,2019,0,point_year,false,true,true,1,100,1
+1828,969,,Ethnography,1915,1915,0,point_year,false,true,true,1,100,1
+1829,970,,Artistic depiction,900,999,99,interval_uncertain,true,false,true,1,100,1
+1830,971,,Ethnography,1990,1990,0,point_year,true,false,true,1,100,1
+1831,972,,Ethnography,1992,1997,5,interval_uncertain,true,true,true,1,100,1
+1832,973,,Artifact,680,1999,1319,interval_uncertain,true,false,true,1,100,1
+1833,973,,Ethnography,1999,1999,0,point_year,true,true,true,1,100,1
+1834,974,,Ethnography,1997,1999,2,interval_uncertain,true,true,true,1,100,1
+1835,975,,Ethnography,1997,1999,2,interval_uncertain,true,true,true,1,100,1
+1836,976,,Artifact,680,1936,1256,interval_uncertain,true,false,true,1,100,1
+1837,976,,Ethnography,1997,1999,2,interval_uncertain,true,true,true,1,100,1
+1838,977,,Ethnography,2003,2003,0,point_year,true,false,true,1,100,1
+1839,977,,Artifact,1200,,,single_bound_only,true,false,true,1,100,1
+1840,978,,Ethnography,2003,2003,0,point_year,true,false,true,1,100,1
+1841,978,,Contemporary text,1500,1500,0,point_year,true,false,true,1,100,1
+1842,978,,Artifact,1200,,,single_bound_only,true,false,true,1,100,1
+1843,979,,Artifact,680,2002,1322,interval_uncertain,true,false,true,1,100,1
+1844,741,,Contemporary rule description,1912,1995,83,interval_uncertain,true,false,true,1,100,1
+1845,741,,Ethnography,1912,1995,83,interval_uncertain,true,false,true,1,100,1
+1846,1005,,Ethnography,1910,1994,84,interval_uncertain,true,false,true,1,100,1
+1847,1011,,Ethnography,1976,1976,0,point_year,false,true,true,1,100,1
+1848,308,,Ethnography,1943,1953,10,interval_uncertain,false,true,true,1,100,1
+1849,1031,,Ethnography,1899,1906,7,interval_uncertain,false,true,true,1,100,1
+1850,1032,,Ethnography,1899,1909,10,interval_uncertain,false,true,true,1,100,1
+1851,1033,,Ethnography,1955,1955,0,point_year,false,true,true,1,100,1
+1852,1034,,Ethnography,1952,1952,0,point_year,false,true,true,1,100,1
+1853,1035,,Ethnography,1955,1955,0,point_year,true,false,true,1,100,1
+1854,1036,,Ethnography,1955,1955,0,point_year,true,false,true,1,100,1
+1855,1037,,Ethnography,1955,1955,0,point_year,true,false,true,1,100,1
+1856,1038,,Ethnography,1955,1955,0,point_year,true,false,true,1,100,1
+1857,1041,,Ethnography,2006,2017,11,interval_uncertain,true,false,true,1,100,1
+1858,1050,,Rules text,1283,1283,0,point_year,false,true,true,1,100,1
+1859,1064,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+1860,1067,,Ethnography,1918,1918,0,point_year,true,true,true,1,100,1
+1861,1068,,Ethnography,1937,1937,0,point_year,true,false,true,1,100,1
+1862,1070,,Ethnography,1921,1921,0,point_year,true,false,true,1,100,1
+1863,1076,,Ethnography,1907,1907,0,point_year,false,true,true,1,100,1
+1864,1079,,Ethnography,1657,1723,66,interval_uncertain,true,false,true,1,100,1
+1865,1080,,Ethnography,1873,1893,20,interval_uncertain,false,true,true,1,100,1
+1866,1093,,Ethnography,1973,1974,1,interval_uncertain,true,false,true,1,100,1
+1867,1102,,Ethnography,1998,1998,0,point_year,true,false,true,1,100,1
+1868,1042,,Ethnography,1922,1922,0,point_year,false,true,true,1,100,1
+1869,1103,,Ethnography,1868,1871,3,interval_uncertain,false,true,true,1,100,1
+1870,1105,,Ethnography,1906,1906,0,point_year,true,false,true,1,100,1
+1871,1106,,Ethnography,1891,1894,3,interval_uncertain,false,true,true,1,100,1
+1872,1108,,Ethnography,1620,1621,1,interval_uncertain,false,true,true,1,100,1
+1873,1109,,Ethnography,1817,1817,0,point_year,false,true,true,1,100,1
+1874,1110,,Ethnography,1817,1817,0,point_year,false,true,true,1,100,1
+1875,1112,,Ethnography,1817,1817,0,point_year,false,true,true,1,100,1
+1876,1114,,Ethnography,1805,1809,4,interval_uncertain,true,false,true,1,100,1
+1877,1122,,Ethnography,1891,1891,0,point_year,true,false,true,1,100,1
+1878,1124,,Ethnography,1938,1938,0,point_year,false,true,true,1,100,1
+1879,1125,,Ethnography,1939,1939,0,point_year,false,true,true,1,100,1
+1880,1126,,Ethnography,1939,1939,0,point_year,false,true,true,1,100,1
+1881,1127,,Ethnography,1939,1939,0,point_year,false,true,true,1,100,1
+1882,1130,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+1883,1136,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+1884,1133,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+1885,1133,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+1886,1134,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+1887,1135,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+1888,1137,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+1889,1139,,Ethnography,1907,1907,0,point_year,true,false,true,1,100,1
+1890,1141,,Ethnography,1906,1906,0,point_year,false,true,true,1,100,1
+1891,1142,,Ethnography,1908,1908,0,point_year,false,true,true,1,100,1
+1892,1143,,Ethnography,1908,1909,1,interval_uncertain,false,true,true,1,100,1
+1893,1144,,Ethnography,1908,1909,1,interval_uncertain,false,true,true,1,100,1
+1894,1145,,Ethnography,1908,1909,1,interval_uncertain,false,true,true,1,100,1
+1895,1146,,Ethnography,1924,1925,1,interval_uncertain,false,true,true,1,100,1
+1896,1147,,Ethnography,1912,1912,0,point_year,false,true,true,1,100,1
+1897,1148,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1898,1149,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1899,1150,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1900,1151,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1901,1152,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1902,1153,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1903,1157,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+1904,1158,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1905,1159,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1906,1160,,Ethnography,1913,1913,0,point_year,false,true,true,1,100,1
+1907,1098,,Ethnography,1694,1694,0,point_year,false,true,true,1,100,1
+1908,1166,,Ethnography,1912,1912,0,point_year,false,true,true,1,100,1
+1909,1189,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1910,1190,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1911,1191,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1912,1192,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1913,1196,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1914,1197,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1915,1198,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1916,1199,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1917,1200,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1918,1201,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1919,1202,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1920,1203,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1921,1204,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1922,1205,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1923,1206,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+1924,1207,,Artifact,-1350,-1100,250,interval_uncertain,true,false,true,1,100,1
+1925,1214,,Ethnography,1903,1907,4,interval_uncertain,false,true,true,1,100,1
+1926,1227,,Ethnography,1952,1952,0,point_year,false,true,true,1,100,1
+1927,1228,,Ethnography,1952,1952,0,point_year,false,true,true,1,100,1
+1928,1234,,Ethnography,1938,1938,0,point_year,true,false,true,1,100,1
+1929,1259,,Ethnography,1936,1936,0,point_year,true,false,true,1,100,1
+1930,1259,,Ethnography,1926,1926,0,point_year,true,false,true,1,100,1
+1931,1260,,Ethnography,1959,1959,0,point_year,true,false,true,1,100,1
+1932,1261,,Ethnography,1959,1959,0,point_year,true,false,true,1,100,1
+1933,1262,,Ethnography,1959,1959,0,point_year,true,false,true,1,100,1
+1934,1265,,Ethnography,1917,1917,0,point_year,true,false,true,1,100,1
+1936,1286,,Ethnography,1949,1949,0,point_year,false,true,true,1,100,1
+1937,1314,,Ethnography,2000,2000,0,point_year,true,false,true,0,100,1
+1938,1323,,Artistic depiction,1250,1300,50,interval_uncertain,true,false,true,1,100,1
+1939,1325,,Ethnography,1951,1951,0,point_year,true,false,true,1,100,1
+1940,1326,,Ethnography,1955,1955,0,point_year,false,true,true,1,100,1
+1941,1350,,Contemporary rule description,1840,1840,0,point_year,false,true,true,1,100,1
+1942,1357,,Ethnography,1925,1925,0,point_year,false,true,true,1,100,1
+1943,1006,,Ethnography,1974,1974,0,point_year,false,true,true,1,100,1
+1944,1273,,Contemporary rule description,1661,1661,0,point_year,true,false,true,1,100,1
+1945,1328,,Contemporary rule description,1875,1875,0,point_year,true,false,true,1,100,1
+1946,1356,,Artistic depiction,1750,1799,49,interval_uncertain,false,true,true,2,100,1
+1947,1354,,Contemporary rule description,1888,1888,0,point_year,false,true,true,2,100,1
+1948,1353,,Contemporary rule description,1283,1283,0,point_year,false,true,true,1,100,1
+1949,1352,,Contemporary rule description,1694,1694,0,point_year,false,true,true,1,100,1
+1950,1351,,Contemporary text,1614,1614,0,point_year,false,true,true,1,100,1
+1951,1296,,Ethnography,2019,2019,0,point_year,false,true,true,0,100,1
+1952,1358,,Ethnography,1869,1871,2,interval_uncertain,false,true,true,1,100,1
+1953,1016,,Ethnography,1989,1989,0,point_year,true,false,true,1,100,1
+1954,1245,,Contemporary rule description,1960,2020,60,interval_uncertain,true,false,true,1,100,1
+1955,1343,,Contemporary rule description,1694,1694,0,point_year,false,true,true,1,100,1
+1956,1342,,Contemporary rule description,1694,1694,0,point_year,false,true,true,1,100,1
+1957,1330,,Contemporary text,1398,1398,0,point_year,false,true,true,1,100,1
+1958,1330,,Ethnography,2003,2003,0,point_year,true,false,true,1,100,1
+1959,1331,,Contemporary text,1398,1398,0,point_year,false,true,true,1,100,1
+1960,1331,,Ethnography,2003,2003,0,point_year,true,false,true,1,100,1
+1961,1324,,Artifact,1800,1945,145,interval_uncertain,true,false,true,1,100,1
+1962,1322,,Contemporary text,1581,1608,27,interval_uncertain,true,false,true,1,100,1
+1963,1322,,Ethnography,1700,1700,0,point_year,false,true,true,1,100,1
+1964,1320,,Ethnography,1540,1560,20,interval_uncertain,true,false,true,1,100,1
+1965,1382,,Ethnography,1581,1612,31,interval_uncertain,false,true,true,1,100,1
+1966,1319,,Ethnography,1599,1653,54,interval_uncertain,true,false,true,1,100,1
+1967,1322,,Ethnography,1599,1653,54,interval_uncertain,true,false,true,1,100,1
+1968,1318,,Ethnography,1580,1590,10,interval_uncertain,true,false,true,1,100,1
+1969,1317,,Ethnography,1581,1612,31,interval_uncertain,false,true,true,1,100,1
+1970,1316,,Ethnography,1580,1590,10,interval_uncertain,true,false,true,1,100,1
+1971,1313,,Ethnography,1932,1932,0,point_year,true,false,true,1,100,1
+1972,1309,,Ethnography,1904,1904,0,point_year,false,true,true,1,100,1
+1973,1310,,Ethnography,1904,1904,0,point_year,false,true,true,1,100,1
+1974,1301,,Contemporary rule description,1871,1871,0,point_year,true,false,true,1,100,1
+1975,1303,,Contemporary rule description,1871,1871,0,point_year,true,false,true,1,100,1
+1976,1304,,Contemporary rule description,1871,1871,0,point_year,true,false,true,1,100,1
+1977,1302,,Contemporary rule description,1871,1871,0,point_year,true,false,true,1,100,1
+1978,1295,,Contemporary rule description,1497,1540,43,interval_uncertain,true,false,true,1,100,1
+1979,1293,,Contemporary rule description,1871,1871,0,point_year,true,false,true,1,100,1
+1980,1291,,Contemporary rule description,1126,1138,12,interval_uncertain,false,true,true,1,100,1
+1981,1290,,Contemporary rule description,1700,1750,50,interval_uncertain,true,false,true,1,100,1
+1982,1289,,Contemporary rule description,1600,1699,99,interval_uncertain,true,false,true,1,100,1
+1983,1288,,Contemporary rule description,840,1140,300,interval_uncertain,false,true,true,1,100,1
+1984,1285,,Ethnography,973,1048,75,interval_uncertain,false,true,true,1,100,1
+1985,766,,Ethnography,1904,1905,1,interval_uncertain,true,false,true,1,100,1
+1986,1284,,Ethnography,973,1043,70,interval_uncertain,false,true,true,1,100,1
+1988,1280,,Contemporary rule description,1700,1799,99,interval_uncertain,true,false,true,1,100,1
+1989,1278,,Contemporary rule description,1620,1640,20,interval_uncertain,false,true,true,1,100,1
+1990,1276,,Contemporary rule description,1683,1683,0,point_year,true,true,true,1,100,1
+1991,1274,,Contemporary rule description,1805,1806,1,interval_uncertain,true,false,true,1,100,1
+1992,1272,,Contemporary rule description,1873,1873,0,point_year,false,true,true,1,100,1
+1993,1287,,Contemporary text,1500,1599,99,interval_uncertain,false,true,true,1,100,1
+1994,1268,,Contemporary rule description,1854,1854,0,point_year,true,false,true,1,100,1
+1995,1269,,Contemporary text,1250,1299,49,interval_uncertain,false,true,true,1,100,1
+1996,1271,,Contemporary text,1772,1772,0,point_year,true,false,true,1,100,1
+1997,1258,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+1998,1256,,Ethnography,1931,1931,0,point_year,false,true,true,1,100,1
+1999,1257,,Contemporary text,1475,1499,24,interval_uncertain,true,false,true,1,100,1
+2000,1253,,Ethnography,1775,1775,0,point_year,false,true,true,1,100,1
+2001,1249,,Contemporary text,1617,1617,0,point_year,false,true,true,1,100,1
+2002,1384,,Ethnography,1950,1950,0,point_year,false,true,true,1,100,1
+2003,1244,,Artifact,1600,1920,320,interval_uncertain,true,false,true,1,100,1
+2004,1237,,Ethnography,1611,1628,17,interval_uncertain,false,true,true,1,100,1
+2005,1236,,Contemporary rule description,1694,1694,0,point_year,false,true,true,1,100,1
+2006,1235,,Contemporary rule description,1694,1694,0,point_year,false,true,true,1,100,1
+2007,1226,,Ethnography,1966,1966,0,point_year,false,true,true,1,100,1
+2008,1223,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+2009,1222,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+2010,1221,,Artistic depiction,1100,1299,199,interval_uncertain,true,false,true,2,100,1
+2011,1221,,Artistic depiction,1100,1299,199,interval_uncertain,true,false,true,2,100,1
+2012,1213,,Contemporary text,1694,1694,0,point_year,false,true,true,1,100,1
+2013,1212,,Contemporary text,1905,1905,0,point_year,false,true,true,1,100,1
+2014,1211,,Contemporary text,1694,1694,0,point_year,false,true,true,1,100,1
+2015,1210,,Contemporary text,1694,1694,0,point_year,false,true,true,1,100,1
+2016,1209,,Contemporary text,400,499,99,interval_uncertain,false,true,true,1,100,1
+2017,1208,,Contemporary text,1891,1891,0,point_year,false,true,true,1,100,1
+2018,1193,,Ethnography,1972,1972,0,point_year,true,false,true,1,100,1
+2019,1188,,Ethnography,1972,1972,0,point_year,true,false,true,1,100,1
+2020,1186,,Ethnography,1899,1907,8,interval_uncertain,false,true,true,1,100,1
+2021,1225,,Ethnography,1946,1946,0,point_year,false,true,true,1,100,1
+2022,1185,,Ethnography,1972,1972,0,point_year,true,false,true,1,100,1
+2023,1182,,Ethnography,1972,1972,0,point_year,true,false,true,1,100,1
+2024,1181,,Contemporary text,1142,1142,0,point_year,true,false,true,1,100,1
+2025,1181,,Contemporary rule description,1230,1230,0,point_year,false,true,true,1,100,1
+2026,1180,,Contemporary rule description,1230,1230,0,point_year,false,true,true,1,100,1
+2027,1174,,Contemporary text,1079,1079,0,point_year,false,true,true,1,100,1
+2028,1173,,Contemporary rule description,1892,1892,0,point_year,false,true,true,1,100,1
+2029,1172,,Contemporary text,1496,1498,2,interval_uncertain,false,true,true,2,100,1
+2030,1171,,Contemporary rule description,1230,1230,0,point_year,false,true,true,1,100,1
+2031,1171,,Contemporary text,1150,1450,300,interval_uncertain,false,true,true,1,100,1
+2032,1170,,Contemporary rule description,1536,1536,0,point_year,true,false,true,1,100,1
+2033,1169,,Contemporary rule description,1250,1322,72,interval_uncertain,true,false,true,1,100,1
+2034,1183,,Ethnography,1930,1930,0,point_year,false,true,true,1,100,1
+2035,1168,,Contemporary rule description,1675,1699,24,interval_uncertain,false,true,true,1,100,1
+2036,1164,,Ethnography,1877,1877,0,point_year,true,false,true,1,100,1
+2037,1163,,Ethnography,1877,1877,0,point_year,true,false,true,1,100,1
+2038,1140,,Contemporary rule description,1275,1299,24,interval_uncertain,false,true,true,1,100,1
+2039,1128,,Ethnography,1907,2002,95,interval_uncertain,false,true,true,1,100,1
+2040,1123,,Ethnography,1934,2002,68,interval_uncertain,true,false,true,1,100,1
+2041,1121,,Ethnography,1971,1971,0,point_year,false,true,true,1,100,1
+2042,1119,,Ethnography,1595,1652,57,interval_uncertain,false,true,true,1,100,1
+2043,1119,,Contemporary text,1400,1499,99,interval_uncertain,false,true,true,1,100,1
+2044,1117,,Ethnography,1893,1893,0,point_year,true,false,true,1,100,1
+2045,1116,,Artifact,1500,1699,199,interval_uncertain,true,false,true,2,100,1
+2046,1107,,Ethnography,1785,1787,2,interval_uncertain,false,true,true,1,100,1
+2047,1097,,Ethnography,2000,2000,0,point_year,false,true,true,1,100,1
+2048,1095,,Contemporary rule description,1725,1725,0,point_year,false,true,true,1,100,1
+2049,161,,Artifact,-284,-246,38,interval_uncertain,true,false,true,1,100,1
+2050,177,,Ethnography,1892,1892,0,point_year,false,true,true,1,100,1
+2051,289,,Contemporary rule description,947,956,9,interval_uncertain,true,false,true,1,100,1
+2052,1386,,Ethnography,1648,1658,10,interval_uncertain,false,true,true,1,100,1
+2053,1081,,Contemporary text,1567,1624,57,interval_uncertain,false,true,true,1,100,1
+2054,1078,,Ethnography,1888,1888,0,point_year,false,true,true,1,100,1
+2055,1077,,Ethnography,1899,1899,0,point_year,true,false,true,1,100,1
+2056,1063,,Contemporary text,800,850,50,interval_uncertain,false,true,true,1,100,1
+2057,1063,,Contemporary text,834,879,45,interval_uncertain,false,true,true,1,100,1
+2058,1062,,Contemporary text,505,572,67,interval_uncertain,false,true,true,1,100,1
+2059,1062,,Contemporary text,772,842,70,interval_uncertain,true,false,true,1,100,1
+2060,1061,,Artifact,1644,1911,267,interval_uncertain,true,false,true,1,100,1
+2061,1060,,Contemporary rule description,1594,1644,50,interval_uncertain,false,true,true,1,100,1
+2062,1057,,Contemporary text,1474,1474,0,point_year,false,true,true,1,100,1
+2063,1057,,Artifact,1800,1868,68,interval_uncertain,false,true,true,1,100,1
+2064,1056,,Artifact,1620,1680,60,interval_uncertain,false,true,true,1,100,1
+2065,1054,,Contemporary rule description,1022,1088,66,interval_uncertain,false,true,true,1,100,1
+2066,1053,,Artifact,1895,1895,0,point_year,false,true,true,1,100,1
+2067,1052,,Contemporary rule description,1895,1895,0,point_year,true,false,true,1,100,1
+2068,1049,,Contemporary rule description,1839,1839,0,point_year,false,true,true,1,100,1
+2069,121,,Ethnography,1937,1937,0,point_year,false,true,true,1,100,1
+2070,1047,,Ethnography,1800,1850,50,interval_uncertain,true,false,true,1,100,1
+2071,1046,,Contemporary rule description,1500,1599,99,interval_uncertain,false,true,true,1,100,1
+2072,1388,,Contemporary text,1500,1599,99,interval_uncertain,false,true,true,1,100,1
+2074,1388,,Contemporary rule description,1500,1599,99,interval_uncertain,false,true,true,1,100,1
+2075,1389,,Contemporary rule description,1500,1599,99,interval_uncertain,false,true,true,1,100,1
+2076,1389,,Contemporary rule description,1500,1599,99,interval_uncertain,false,true,true,1,100,1
+2077,1043,,Ethnography,1893,1893,0,point_year,true,false,true,1,100,1
+2078,1029,,Contemporary text,827,838,11,interval_uncertain,true,true,true,1,100,1
+2079,1028,,Contemporary rule description,1812,1859,47,interval_uncertain,false,true,true,1,100,1
+2080,1025,,Contemporary text,1644,1911,267,interval_uncertain,true,false,true,1,100,1
+2081,1024,,Artifact,25,220,195,interval_uncertain,true,false,true,1,100,1
+2082,1024,,Artistic depiction,618,755,137,interval_uncertain,true,false,true,1,100,1
+2083,1024,,Artifact,126,175,49,interval_uncertain,true,false,true,1,100,1
+2084,1024,,Contemporary text,-450,-401,49,interval_uncertain,false,true,true,1,100,1
+2085,1131,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+2086,1132,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+2087,1390,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+2088,1020,,Contemporary text,1297,1302,5,interval_uncertain,false,true,true,1,100,1
+2089,1017,,Ethnography,1982,2006,24,interval_uncertain,false,true,true,1,100,1
+2090,1018,,Contemporary rule description,1905,1905,0,point_year,false,true,true,2,100,1
+2091,1570,,Artifact,100,,,single_bound_only,true,false,true,1,100,1
+2092,1015,,Contemporary rule description,1126,1138,12,interval_uncertain,false,true,true,1,100,1
+2093,1074,,Contemporary rule description,1870,1890,20,interval_uncertain,true,false,true,1,100,1
+2094,1014,,Ethnography,1989,1989,0,point_year,true,false,true,1,100,1
+2095,1392,,Ethnography,1994,1994,0,point_year,true,false,true,1,100,1
+2096,1010,,Ethnography,1960,1960,0,point_year,true,false,true,1,100,1
+2097,915,,Artifact,1200,1299,99,interval_uncertain,true,false,true,1,100,1
+2099,306,,Contemporary text,223,297,74,interval_uncertain,false,true,true,1,100,1
+2100,306,,Contemporary rule description,500,587,87,interval_uncertain,false,true,true,1,100,1
+2101,306,,Contemporary rule description,772,841,69,interval_uncertain,false,true,true,1,100,1
+2102,1341,,Contemporary text,1694,1694,0,point_year,false,true,true,1,100,1
+2103,1340,,Contemporary text,1694,1694,0,point_year,false,true,true,1,100,1
+2104,1339,,Contemporary text,1694,1694,0,point_year,false,true,true,1,100,1
+2105,1393,,Ethnography,1990,1994,4,interval_uncertain,true,true,true,1,100,1
+2106,1396,,Ethnography,1964,1964,0,point_year,true,false,true,1,100,1
+2107,1397,,Ethnography,1964,1964,0,point_year,true,false,true,1,100,1
+2108,1082,,Artifact,916,1125,209,interval_uncertain,true,false,true,1,100,1
+2109,1082,,Artifact,1115,1234,119,interval_uncertain,true,false,true,1,100,1
+2110,1082,,Artifact,1271,1368,97,interval_uncertain,true,false,true,1,100,1
+2111,1398,,Artifact,800,925,125,interval_uncertain,true,false,true,1,100,1
+2112,1083,,Artifact,900,960,60,interval_uncertain,true,false,true,1,100,1
+2113,1083,,Artifact,1000,1225,225,interval_uncertain,true,false,true,1,100,1
+2114,1083,,Artifact,900,1299,399,interval_uncertain,true,false,true,1,100,1
+2115,1083,,Artifact,1175,1225,50,interval_uncertain,true,false,true,1,100,1
+2116,1083,,Artifact,1172,1225,53,interval_uncertain,true,false,true,1,100,1
+2117,1083,,Artifact,1100,1399,299,interval_uncertain,true,false,true,1,100,1
+2118,1083,,Artifact,1200,1399,199,interval_uncertain,true,false,true,1,100,1
+2119,1083,,Artifact,975,1125,150,interval_uncertain,true,false,true,1,100,1
+2120,1399,,Ethnography,1964,1964,0,point_year,true,false,true,1,100,1
+2121,1400,,Ethnography,1964,1964,0,point_year,true,false,true,1,100,1
+2122,1401,,Ethnography,1964,1964,0,point_year,true,false,true,1,100,1
+2123,1402,,Ethnography,1964,1964,0,point_year,true,false,true,1,100,1
+2124,1403,,Ethnography,1964,1964,0,point_year,true,false,true,1,100,1
+2125,1404,,Ethnography,1964,1964,0,point_year,true,false,true,1,100,1
+2126,1405,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+2127,1406,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+2128,1407,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+2129,1408,,Ethnography,1964,1964,0,point_year,false,true,true,1,100,1
+2130,539,,Ethnography,1994,1996,2,interval_uncertain,true,false,true,1,100,1
+2131,423,,Ethnography,1985,1995,10,interval_uncertain,false,true,true,1,100,1
+2132,159,,Ethnography,1694,1694,0,point_year,false,true,true,2,100,1
+2133,4,,Artifact,-180,-120,60,interval_uncertain,true,false,true,1,100,1
+2134,1413,,Ethnography,1956,1956,0,point_year,true,false,true,1,100,1
+2135,744,,Artifact,1368,1911,543,interval_uncertain,true,false,true,1,100,1
+2136,4,,Artistic depiction,1,99,98,interval_uncertain,true,false,true,2,100,1
+2137,1415,,Ethnography,1971,1971,0,point_year,true,false,true,1,100,1
+2138,1075,,Ethnography,1873,1933,60,interval_uncertain,true,false,true,1,100,1
+2139,1423,,Contemporary rule description,1901,1901,0,point_year,true,false,true,2,100,1
+2140,1039,,Ethnography,1934,1934,0,point_year,false,true,true,1,100,1
+2141,1275,,Ethnography,1901,1901,0,point_year,true,false,true,1,100,1
+2142,1241,,Contemporary rule description,1947,1947,0,point_year,true,false,true,1,100,1
+2143,297,,Contemporary rule description,1901,1901,0,point_year,true,false,true,1,100,1
+2144,296,,Contemporary rule description,1901,1901,0,point_year,true,false,true,2,100,1
+2145,295,,Contemporary rule description,1901,1901,0,point_year,true,false,true,2,100,1
+2146,1023,,Contemporary rule description,1959,1959,0,point_year,false,true,true,1,100,1
+2147,1023,,Ethnography,1879,1882,3,interval_uncertain,false,true,true,1,100,1
+2148,1348,,Ethnography,1914,1927,13,interval_uncertain,false,true,true,1,100,1
+2149,1315,,Contemporary text,1493,1495,2,interval_uncertain,false,true,true,1,100,1
+2150,1428,,Ethnography,1914,1927,13,interval_uncertain,false,true,true,1,100,1
+2151,1429,,Contemporary rule description,1901,1901,0,point_year,true,false,true,2,100,1
+2152,1430,,Contemporary rule description,1901,1901,0,point_year,true,false,true,2,100,1
+2153,206,,Ethnography,1926,1926,0,point_year,false,true,true,1,100,1
+2154,31,,Ethnography,1924,1924,0,point_year,true,false,true,1,100,1
+2155,1431,,Ethnography,1899,1899,0,point_year,false,true,true,1,100,1
+2156,4,,Artifact,100,699,599,interval_uncertain,true,false,true,1,100,1
+2157,4,,Artifact,,,,missing_date,true,false,true,1,100,1
+2158,4,,Artifact,,,,missing_date,true,false,true,1,100,1
+2159,115,,Artifact,,,,missing_date,true,false,true,1,100,1
+2160,4,,Artifact,,,,missing_date,true,false,true,1,100,1
+2161,4,,Artifact,-33,499,532,interval_uncertain,true,false,true,1,100,1
+2162,4,,Artifact,,,,missing_date,true,false,true,1,100,1
+2163,4,,Artifact,,,,missing_date,true,false,true,1,100,1
+2164,4,,Artifact,142,155,13,interval_uncertain,true,false,true,1,100,1
+2165,4,,Artifact,155,165,10,interval_uncertain,true,false,true,1,100,1
+2166,4,,Artifact,1,100,99,interval_uncertain,true,false,true,1,100,1
+2167,4,,Artifact,1,599,598,interval_uncertain,true,false,true,1,100,1
+2168,4,,Artifact,300,699,399,interval_uncertain,true,false,true,1,100,1
+2169,4,,Artifact,300,699,399,interval_uncertain,true,false,true,1,100,1
+2170,4,,Artifact,-30,640,670,interval_uncertain,true,false,true,1,100,1
+2171,4,,Artifact,72,,,single_bound_only,true,false,true,1,100,1
+2172,4,,Artifact,,,,missing_date,true,false,true,1,100,1
+2173,4,,Artifact,75,129,54,interval_uncertain,true,false,true,1,100,1
+2174,4,,Artifact,50,299,249,interval_uncertain,true,false,true,1,100,1
+2175,4,,Artifact,,,,missing_date,true,false,true,1,100,1
+2176,4,,Artifact,-50,50,100,interval_uncertain,true,false,true,1,100,1
+2177,4,,Artifact,50,199,149,interval_uncertain,true,false,true,1,100,1
+2178,4,,Artifact,150,199,49,interval_uncertain,true,false,true,1,100,1
+2179,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2180,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2181,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2182,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2183,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2184,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2185,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2186,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2187,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2188,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2189,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2190,31,,Artifact,,,,missing_date,true,false,true,1,100,1
+2191,31,,Artifact,,1874,,single_bound_only,true,false,true,1,100,1
+2192,31,,Artifact,,1874,,single_bound_only,true,false,true,1,100,1
+2193,31,,Artifact,,1874,,single_bound_only,true,false,true,1,100,1
+2194,4,,Artifact,142,154,12,interval_uncertain,true,false,true,1,100,1
+2195,4,,Artifact,325,375,50,interval_uncertain,true,false,true,1,100,1
+2196,4,,Artifact,75,399,324,interval_uncertain,true,false,true,1,100,1
+2203,116,,Artifact,-323,-146,177,interval_uncertain,true,false,false,1,100,1
+2204,116,,Artifact,-323,-146,177,interval_uncertain,true,false,false,1,100,1
+2205,116,,Historical rule description,,,,missing_date,true,false,true,0,100,1
+2206,116,,Historical rule description,1140,1194,54,interval_uncertain,true,false,true,0,100,1
+2207,116,,Historical text,,,,missing_date,true,false,false,0,100,1
+2208,116,,Historical text,-206,-118,88,interval_uncertain,true,false,true,0,100,1
+2209,116,,Historical text,-485,-406,79,interval_uncertain,true,false,true,0,100,1
+2210,116,,Historical text,170,250,80,interval_uncertain,true,false,true,0,100,1
+2211,116,,Historical text,-428,-347,81,interval_uncertain,true,false,true,0,100,1
+2212,116,,Historical text,-428,-347,81,interval_uncertain,true,false,true,0,100,1
+2213,116,,Historical text,-347,199,546,interval_uncertain,false,false,false,0,100,1
+2214,116,,Historical text,-428,-348,80,interval_uncertain,true,false,true,0,100,1
+2215,116,,Contemporary text,-428,-347,81,interval_uncertain,false,false,true,0,100,1
+2216,116,,Contemporary text,-525,-456,69,interval_uncertain,true,false,true,0,100,1
+2217,116,,Contemporary text,-480,-406,74,interval_uncertain,true,false,true,0,100,1
+2218,116,,Historical text,46,119,73,interval_uncertain,true,false,false,0,100,1
+2219,116,,Contemporary text,-428,-347,81,interval_uncertain,true,false,false,0,100,1
+2220,116,,Contemporary text,-428,-348,80,interval_uncertain,true,false,false,0,100,1
+2221,116,,Contemporary text,46,119,73,interval_uncertain,true,false,true,0,100,1
+2222,116,,Contemporary text,,,,missing_date,false,false,true,0,100,1
+2223,116,,Historical text,117,138,21,interval_uncertain,true,false,false,0,100,1
+2224,116,,Historical text,117,,,single_bound_only,true,false,true,0,100,1
+2225,116,,Historical text,810,893,83,interval_uncertain,false,false,false,0,100,1
+2226,116,,Historical text,400,599,199,interval_uncertain,true,false,false,0,100,1
+2227,116,,Historical text,900,999,99,interval_uncertain,true,false,false,0,100,1
+2228,116,,Artifact,-323,-112,211,interval_uncertain,true,false,true,1,100,1
+2229,116,,Artifact,-323,400,723,interval_uncertain,true,false,true,0,100,1
+2230,4,,Artifact,27,68,41,interval_uncertain,true,false,true,1,100,1
+2231,1450,,Ethnography,1951,1951,0,point_year,false,true,true,1,100,1
+2232,1071,,Ethnography,1859,1899,40,interval_uncertain,true,false,true,1,100,1
+2233,1044,,Ethnography,1904,1904,0,point_year,true,false,true,1,100,1
+2234,1312,,Ethnography,1904,1904,0,point_year,true,false,true,1,100,1
+2235,1305,,Contemporary rule description,1871,1871,0,point_year,true,false,true,1,100,1
+2236,1466,,Contemporary rule description,1871,1871,0,point_year,true,false,true,1,100,1
+2237,1294,,Contemporary rule description,1871,1871,0,point_year,true,false,true,1,100,1
+2238,1306,,Contemporary rule description,1871,1871,0,point_year,true,false,true,1,100,1
+2239,1220,,Contemporary rule description,1973,1973,0,point_year,false,true,true,1,100,1
+2240,213,234,Contemporary rule description,1948,1948,0,point_year,true,false,true,1,100,1
+2241,213,1738,Contemporary rule description,1948,1948,0,point_year,true,false,true,1,100,1
+2242,213,1739,Contemporary rule description,1948,1948,0,point_year,true,false,true,1,100,1
+2243,213,1740,Contemporary rule description,1948,1948,0,point_year,true,false,true,1,100,1
+2244,1216,,Contemporary rule description,1783,1783,0,point_year,true,false,true,1,100,1
+2245,1009,,Ethnography,1923,1923,0,point_year,false,true,true,1,100,1
+2246,913,,Contemporary rule description,1973,1973,0,point_year,true,false,true,1,100,1
+2247,914,,Ethnography,1973,1973,0,point_year,true,false,true,1,100,1
+2248,1329,,Ethnography,1848,1898,50,interval_uncertain,false,true,true,1,100,1
+2249,261,,Ethnography,1906,1906,0,point_year,false,true,true,1,100,1
+2250,1468,,Contemporary rule description,1126,1138,12,interval_uncertain,false,true,true,1,100,1
+2251,1469,,Contemporary rule description,1126,1138,12,interval_uncertain,false,true,true,1,100,1
+2252,1470,,Contemporary rule description,1126,1138,12,interval_uncertain,false,true,true,1,100,1
+2253,1471,,Contemporary rule description,1126,1138,12,interval_uncertain,false,true,true,1,100,1
+2254,1472,,Contemporary rule description,1126,1138,12,interval_uncertain,false,true,true,1,100,1
+2255,1473,,Contemporary rule description,1126,1138,12,interval_uncertain,false,true,true,1,100,1
+2256,1335,,Contemporary rule description,1901,1904,3,interval_uncertain,false,true,true,1,100,1
+2257,1297,,Ethnography,1900,1900,0,point_year,true,false,true,2,100,1
+2258,1252,,Ethnography,1895,1895,0,point_year,false,true,true,1,100,1
+2259,1332,,Ethnography,1851,1916,65,interval_uncertain,false,true,true,1,100,1
+2260,26,,Contemporary rule description,1875,1875,0,point_year,true,false,true,1,100,1
+2261,1224,,Ethnography,1955,1960,5,interval_uncertain,false,true,true,1,100,1
+2262,1336,,Artifact,1615,1997,382,interval_uncertain,true,false,true,1,100,1
+2263,1007,,Contemporary rule description,1917,1917,0,point_year,false,true,true,1,100,1
+2264,1495,,Ethnography,1988,1988,0,point_year,true,false,true,1,100,1
+2265,1497,,Ethnography,1988,1988,0,point_year,true,false,true,1,100,1
+2266,1498,,Ethnography,1988,1988,0,point_year,true,true,true,1,100,1
+2267,1499,,Ethnography,1988,1988,0,point_year,true,false,true,1,100,1
+2268,1500,,Artifact,1600,1699,99,interval_uncertain,true,false,true,1,100,1
+2269,1500,,Artifact,1600,1600,0,point_year,true,false,true,1,100,1
+2270,1500,,Ethnography,1658,1658,0,point_year,false,true,true,1,100,1
+2271,1501,,Artifact,800,1099,299,interval_uncertain,true,false,true,1,100,1
+2272,1501,,Artifact,800,1099,299,interval_uncertain,true,false,true,1,100,1
+2273,1501,,Artifact,800,1099,299,interval_uncertain,true,false,true,1,100,1
+2274,1501,,Artifact,800,1099,299,interval_uncertain,true,false,true,1,100,1
+2275,1501,,Artifact,800,1099,299,interval_uncertain,true,false,true,1,100,1
+2276,1501,,Artifact,800,1099,299,interval_uncertain,true,false,true,1,100,1
+2277,1501,,Artifact,800,1099,299,interval_uncertain,true,false,true,1,100,1
+2278,1501,,Artifact,800,1099,299,interval_uncertain,true,false,true,1,100,1
+2279,1536,,Artifact,400,799,399,interval_uncertain,true,false,true,1,100,1
+2280,1536,,Artifact,100,799,699,interval_uncertain,true,false,true,1,100,1
+2281,418,,Ethnography,1940,1941,1,interval_uncertain,false,true,true,1,100,1
+2282,1539,,Ethnography,1940,1941,1,interval_uncertain,false,true,true,1,100,1
+2283,366,,Ethnography,1960,1982,22,interval_uncertain,false,true,true,1,100,1
+2284,1215,,Ethnography,1960,1982,22,interval_uncertain,false,true,true,1,100,1
+2285,1544,,Ethnography,1960,1982,22,interval_uncertain,false,true,true,1,100,1
+2286,1546,,Ethnography,1908,1908,0,point_year,false,true,true,1,100,1
+2287,1547,,Ethnography,1944,1944,0,point_year,true,false,true,1,100,1
+2288,1548,,Ethnography,1944,1944,0,point_year,true,false,true,1,100,1
+2289,1549,,Ethnography,1944,1944,0,point_year,true,false,true,1,100,1
+2290,1550,,Ethnography,1911,1994,83,interval_uncertain,true,false,true,1,100,1
+2291,1551,,Ethnography,1958,1993,35,interval_uncertain,true,false,true,1,100,1
+2292,1552,,Ethnography,1923,1994,71,interval_uncertain,false,true,true,1,100,1
+2293,1553,,Ethnography,1994,1994,0,point_year,true,false,true,1,100,1
+2294,1554,,Ethnography,1994,1994,0,point_year,false,true,true,1,100,1
+2295,1321,,Contemporary text,1983,1983,0,point_year,false,true,true,1,100,1
+2296,1555,,Ethnography,1921,1921,0,point_year,false,true,true,1,100,1
+2297,1556,,Ethnography,1921,1921,0,point_year,false,true,true,1,100,1
+2298,1557,,Ethnography,1921,1921,0,point_year,false,true,true,0,100,1
+2299,1558,,Ethnography,1921,1921,0,point_year,false,true,true,1,100,1
+2300,1008,,Contemporary rule description,1906,1983,77,interval_uncertain,true,false,true,1,100,1
+2301,1561,,Ethnography,1748,1776,28,interval_uncertain,false,true,true,1,100,1
+2302,1561,,Ethnography,1799,1801,2,interval_uncertain,true,false,true,0,100,1
+2303,1562,,Contemporary text,1503,1503,0,point_year,true,false,true,1,100,1
+2304,1562,,Artistic depiction,1575,1599,24,interval_uncertain,true,false,true,1,100,1
+2305,1563,,Artistic depiction,1575,1599,24,interval_uncertain,true,false,true,1,100,1
+2306,1575,,Ethnography,1933,1933,0,point_year,false,true,true,1,100,1
+2307,1575,,Ethnography,1903,1904,1,interval_uncertain,true,false,true,1,100,1
+2308,1575,,Ethnography,1890,1899,9,interval_uncertain,false,true,true,1,100,1
+2309,16,,Contemporary text,1475,1499,24,interval_uncertain,false,true,true,1,100,1
+2310,16,,Contemporary text,1497,1497,0,point_year,true,false,true,2,100,1
+2311,16,,Contemporary text,1536,1536,0,point_year,true,false,true,1,100,1
+2312,16,,Contemporary text,1561,1561,0,point_year,false,true,true,2,100,1
+2313,16,,Contemporary text,1604,1604,0,point_year,true,false,true,2,100,1
+2314,16,,Contemporary text,1634,1634,0,point_year,true,false,true,2,100,1
+2315,16,,Contemporary text,1617,1617,0,point_year,true,false,true,2,100,1
+2316,16,,Contemporary text,1623,1623,0,point_year,true,false,true,2,100,1
+2317,16,,Contemporary text,1683,1683,0,point_year,true,false,true,2,100,1
+2318,16,,Contemporary text,1676,1678,2,interval_uncertain,true,false,true,2,100,1
+2319,16,,Contemporary text,1734,1734,0,point_year,true,false,true,2,100,1
+2320,16,,Contemporary text,1735,1735,0,point_year,true,false,true,2,100,1
+2321,16,,Contemporary text,1784,1784,0,point_year,true,false,true,2,100,1
+2322,16,,Contemporary text,1777,1777,0,point_year,true,false,true,1,100,1
+2323,16,,Contemporary text,1788,1798,10,interval_uncertain,true,false,true,2,100,1
+2324,16,,Contemporary text,1750,1750,0,point_year,true,false,true,2,100,1
+2325,16,,Contemporary text,1763,1763,0,point_year,true,false,true,2,100,1
+2326,16,,Contemporary text,1775,1775,0,point_year,true,false,true,2,100,1
+2327,16,,Contemporary rule description,1795,1795,0,point_year,true,false,true,2,100,1
+2328,16,,Contemporary text,1822,1822,0,point_year,true,false,true,2,100,1
+2329,16,,Contemporary text,1836,1847,11,interval_uncertain,false,true,true,1,100,1
+2330,16,,Contemporary text,1841,1862,21,interval_uncertain,false,true,true,1,100,1
+2331,16,,Contemporary text,1846,2022,176,interval_uncertain,false,true,true,1,100,1
+2332,1277,,Contemporary text,1058,1058,0,point_year,true,false,true,1,100,1
+2333,1277,,Contemporary text,1061,1062,1,interval_uncertain,true,false,true,1,100,1
+2334,1277,,Contemporary text,1030,1030,0,point_year,true,false,true,1,100,1
+2335,1277,,Contemporary text,1100,1149,49,interval_uncertain,false,true,true,3,100,1
+2336,1277,,Contemporary text,1180,1190,10,interval_uncertain,false,true,true,2,100,1
+2337,1277,,Contemporary text,1200,1299,99,interval_uncertain,false,true,true,2,100,1
+2338,1277,,Contemporary text,1201,1260,59,interval_uncertain,true,false,true,1,100,1
+2339,1277,,Contemporary text,1380,1450,70,interval_uncertain,true,false,true,2,100,1
+2340,1277,,Artifact,1100,1199,99,interval_uncertain,true,false,true,1,100,1
+2341,1269,,Artifact,1000,1050,50,interval_uncertain,true,false,true,1,100,1
+2342,1269,,Artifact,1100,1199,99,interval_uncertain,true,false,true,1,100,1
+2343,1269,,Artifact,1200,1299,99,interval_uncertain,true,false,true,1,100,1
+2344,1269,,Artifact,1000,1099,99,interval_uncertain,true,false,true,1,100,1
+2345,1269,,Artifact,1100,1225,125,interval_uncertain,true,false,true,1,100,1
+2346,1269,,Artifact,1125,1175,50,interval_uncertain,true,false,true,1,100,1
+2347,1269,,Artifact,1100,1299,199,interval_uncertain,true,false,true,1,100,1
+2348,1269,,Artifact,1200,1299,99,interval_uncertain,true,false,true,1,100,1
+2349,1269,,Artifact,1000,1125,125,interval_uncertain,true,false,true,1,100,1
+2350,1269,,Artifact,1100,1149,49,interval_uncertain,true,false,true,1,100,1
+2351,1269,,Artifact,1200,1299,99,interval_uncertain,true,false,true,1,100,1
+2352,1269,,Artifact,1100,1199,99,interval_uncertain,true,false,true,1,100,1
+2353,1269,,Artifact,1000,1299,299,interval_uncertain,true,false,true,1,100,1
+2354,1269,,Artifact,1100,1199,99,interval_uncertain,true,false,true,1,100,1
+2355,1269,,Artifact,1100,1199,99,interval_uncertain,true,false,true,1,100,1
+2356,1269,,Artifact,1000,1199,199,interval_uncertain,true,false,true,1,100,1
+2357,1269,,Artifact,1100,1125,25,interval_uncertain,true,false,true,1,100,1
+2358,1269,,Artifact,1175,1225,50,interval_uncertain,true,false,true,1,100,1
+2359,1269,,Artifact,1100,1199,99,interval_uncertain,true,false,true,1,100,1
+2360,1269,,Artifact,1100,1199,99,interval_uncertain,true,false,true,1,100,1
+2361,1269,,Artifact,1200,1299,99,interval_uncertain,true,false,true,1,100,1
+2362,1269,,Artifact,1300,1325,25,interval_uncertain,true,false,true,1,100,1
+2363,1269,,Artifact,1320,1339,19,interval_uncertain,true,false,true,1,100,1
+2364,1269,,Artifact,1375,1399,24,interval_uncertain,true,false,true,1,100,1
+2365,1269,,Artifact,1326,1374,48,interval_uncertain,true,false,true,1,100,1
+2366,1269,,Artifact,1400,1425,25,interval_uncertain,true,false,true,1,100,1
+2367,1269,,Artifact,1375,1399,24,interval_uncertain,true,false,true,1,100,1
+2368,1269,,Artifact,1420,1429,9,interval_uncertain,true,false,true,1,100,1
+2369,1269,,Artifact,1200,1499,299,interval_uncertain,true,false,true,1,100,1
+2370,1269,,Artifact,1200,1499,299,interval_uncertain,true,false,true,1,100,1
+2371,1269,,Artifact,1326,1374,48,interval_uncertain,true,false,true,1,100,1
+2372,1269,,Artifact,1375,1399,24,interval_uncertain,true,false,true,1,100,1
+2373,1269,,Artifact,1200,1499,299,interval_uncertain,true,false,true,1,100,1
+2374,1269,,Artifact,1200,1299,99,interval_uncertain,true,false,true,1,100,1
+2375,1269,,Artifact,1275,1299,24,interval_uncertain,true,false,true,1,100,1
+2376,1269,,Artifact,1300,1399,99,interval_uncertain,true,false,true,1,100,1
+2377,1269,,Artifact,1200,1399,199,interval_uncertain,true,false,true,1,100,1
+2378,1269,,Artifact,1200,1399,199,interval_uncertain,true,false,true,1,100,1
+2379,1269,,Artifact,1200,1399,199,interval_uncertain,true,false,true,1,100,1
+2380,1269,,Artifact,1200,1399,199,interval_uncertain,true,false,true,1,100,1
+2381,1269,,Artifact,1200,1399,199,interval_uncertain,true,false,true,1,100,1
+2382,1269,,Artifact,1200,1299,99,interval_uncertain,true,false,true,1,100,1
+2383,1269,,Artifact,1300,1399,99,interval_uncertain,true,false,true,1,100,1
+2384,1269,,Artifact,1300,1499,199,interval_uncertain,true,false,true,1,100,1
+2385,1269,,Artifact,1300,1499,199,interval_uncertain,true,false,true,1,100,1
+2386,1269,,Artifact,1300,1499,199,interval_uncertain,true,false,true,1,100,1
+2387,1271,,Artistic depiction,1694,1696,2,interval_uncertain,true,false,true,1,100,1
+2388,1271,,Artifact,1500,1699,199,interval_uncertain,true,false,true,1,100,1
+2389,1271,,Artifact,1600,1699,99,interval_uncertain,true,false,true,1,100,1
+2390,1271,,Artifact,1500,1599,99,interval_uncertain,true,false,true,1,100,1
+2391,1271,,Artifact,1500,1699,199,interval_uncertain,true,false,true,1,100,1
+2392,1271,,Artifact,1500,1500,0,point_year,true,false,true,1,100,1
+2393,1271,,Artifact,1600,1699,99,interval_uncertain,true,false,true,1,100,1
+2394,1271,,Artifact,1600,1699,99,interval_uncertain,true,false,true,1,100,1
+2396,1271,,Artifact,1600,1625,25,interval_uncertain,true,false,true,1,100,1
+2397,1271,,Artifact,1600,1625,25,interval_uncertain,true,false,true,1,100,1
+2398,1271,,Artifact,1639,1699,60,interval_uncertain,true,false,true,1,100,1
+2399,1271,,Artifact,1600,1799,199,interval_uncertain,true,false,true,1,100,1
+2400,1268,,Contemporary text,1821,1821,0,point_year,true,false,true,2,100,1
+2401,1577,,Ethnography,1953,1954,1,interval_uncertain,true,false,true,1,100,1
+2402,1594,,Ethnography,2018,2018,0,point_year,true,false,true,1,100,1
+2403,1595,,Ethnography,2018,2018,0,point_year,false,true,true,1,100,1
+2404,1599,,Ethnography,1768,1769,1,interval_uncertain,false,true,true,1,100,1

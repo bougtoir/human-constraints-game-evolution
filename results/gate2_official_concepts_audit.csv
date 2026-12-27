@@ -1,0 +1,236 @@
+instance_id,game_name,Game Name,lineage_family,canon_ast_fp16,AddDecision,StepDecision,SlideDecision,LeapDecision,HopDecision,MoveConditions,CanMove,CanNotMove,PieceConditions,NumPlayableSites,NumComponentsType,NumPlayPhase,SowRemove,SwapPieces,Remove
+DLP_GAME_9,Adugo,Adugo-,Hunt_Family,26ce7f7bb7d650b5,0,1,0,0,1,1,0,0,1,31.0,2.0,1.0,0,0,1
+DLP_GAME_11,Diviyan Keliya,Diviyan_Keliya-,Hunt_Family,f4cc99c60307b7af,0,1,0,0,1,1,0,0,1,99.0,2.0,3.0,0,0,1
+DLP_GAME_16,Chess,Chess-,Chess_Chaturanga_Family,e5af0585d73d5390,0,1,1,1,1,1,1,1,1,64.0,12.0,1.0,0,0,1
+DLP_GAME_18,Shogi,Shogi-,Chess_Shogi_Family,8a6fb1b0ef312a62,0,1,1,0,0,1,0,1,1,95.0,28.0,1.0,0,0,0
+DLP_GAME_21,Xiangqi,Xiangqi-,Chess_Xiangqi_Family,e140ec363de39577,0,1,1,0,1,1,0,1,1,90.0,14.0,1.0,0,0,1
+DLP_GAME_22,Fanorona,Fanorona-,War_Other_Uncertain,21e772150469bbd8,0,1,0,0,0,1,1,0,1,45.0,2.0,1.0,0,0,1
+DLP_GAME_26,Canadian Draughts,Canadian_Draughts-,War_Leaping_Draughts_Alquerque_Family,9d396b29dabb0315,0,1,1,0,1,1,1,0,1,144.0,4.0,1.0,0,0,1
+DLP_GAME_27,Dama,Dama-,War_Leaping_Draughts_Alquerque_Family,62002c36ea5f8b10,0,1,1,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_28,English Draughts,English_Draughts-,War_Leaping_Draughts_Alquerque_Family,b1241e7f1a6ada26,0,1,0,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_29,Nei-Pat-Kono,Nei-Pat-Kono-,War_Leaping_Draughts_Alquerque_Family,28bc5120e0a67853,0,1,0,0,1,1,0,0,1,16.0,2.0,1.0,0,0,0
+DLP_GAME_30,International Draughts,International_Draughts-,War_Leaping_Draughts_Alquerque_Family,13bcd21689840ed9,0,1,1,0,1,1,1,0,1,100.0,4.0,1.0,0,0,1
+DLP_GAME_31,Konane,Konane-,War_Leaping_Draughts_Alquerque_Family,aa8dc05c428a7cd7,0,0,0,0,1,1,1,0,1,64.0,2.0,3.0,0,0,1
+DLP_GAME_35,Peralikatuma,Peralikatuma-,War_Leaping_Draughts_Alquerque_Family,757d89b7fc7991df,0,1,0,0,1,1,1,0,1,49.0,2.0,1.0,0,0,1
+DLP_GAME_36,Hewakam Keliya,Hewakam_Keliya-,War_Leaping_Draughts_Alquerque_Family,e1de5f64e03f75ae,0,1,0,0,1,1,1,0,1,37.0,2.0,1.0,0,0,1
+DLP_GAME_37,Zamma,Zamma-,War_Leaping_Draughts_Alquerque_Family,4430a2194676004a,0,1,1,0,1,1,0,0,1,81.0,4.0,1.0,0,0,1
+DLP_GAME_39,Das Bohnenspiel,Das_Bohnenspiel-,Mancala_Sowing_Family,ad7e967e6c50da80,0,0,0,0,0,1,0,0,0,14.0,1.0,1.0,0,0,0
+DLP_GAME_40,En Gehe,En_Gehe-,Mancala_Sowing_Family,4a8c182b95580e25,0,0,0,0,0,1,0,0,0,121.0,1.0,1.0,0,0,0
+DLP_GAME_64,Gomoku,Gomoku-,Space_Line_Alignment_Family,85955c1e35169920,1,0,0,0,0,0,0,0,0,225.0,2.0,1.0,0,0,0
+DLP_GAME_69,Shisima,Shisima-,Space_Line_Alignment_Family,de4b0734374b717a,0,1,0,0,0,0,0,0,1,9.0,2.0,1.0,0,0,0
+DLP_GAME_71,Tant Fant,Tant_Fant-,Space_Line_Alignment_Family,a2246ff3ea869191,0,1,0,0,0,0,0,0,1,9.0,2.0,1.0,0,0,0
+DLP_GAME_74,Tic-Tac-Toe,Tic-Tac-Toe-,Space_Line_Alignment_Family,0241164abe83221d,1,0,0,0,0,0,0,0,0,9.0,2.0,1.0,0,0,0
+DLP_GAME_104,Hawalis,Hawalis-,Mancala_Sowing_Family,d70d0639a778bfa7,0,0,0,0,0,1,0,0,0,48.0,1.0,1.0,0,0,0
+DLP_GAME_121,Sungka,Sungka-,Mancala_Sowing_Family,7714109010b653b5,0,0,0,0,0,1,0,0,0,16.0,1.0,1.0,0,0,0
+DLP_GAME_122,Go,Go-,Space_Territory_Go_Family,1c5b2b5b620235f0,1,0,0,0,0,0,0,0,1,361.0,2.0,1.0,0,0,1
+DLP_GAME_132,Tuknanavuhpi,Tuknanavuhpi-,War_Leaping_Draughts_Alquerque_Family,ece1011eb641a3ee,0,1,0,0,1,1,0,0,1,41.0,2.0,1.0,0,0,1
+DLP_GAME_133,Kotu Ellima,Kotu_Ellima-,War_Leaping_Draughts_Alquerque_Family,e1e1d08dc535161a,0,1,0,0,1,1,0,0,1,49.0,2.0,1.0,0,0,1
+DLP_GAME_134,Terhuchu,Terhuchu-,War_Leaping_Draughts_Alquerque_Family,f2a8d2ee1986af47,0,1,1,0,1,1,0,0,1,73.0,2.0,1.0,0,0,1
+DLP_GAME_135,Ratti-Chitti-Bakri,Ratti-Chitti-Bakri-,War_Leaping_Draughts_Alquerque_Family,f263f0277b913d1c,0,1,0,0,1,0,0,0,1,81.0,2.0,1.0,0,0,1
+DLP_GAME_137,Awithlaknan Mosona,Awithlaknan_Mosona-,War_Leaping_Draughts_Alquerque_Family,310b52f6811ca1a8,0,1,0,0,1,1,0,0,1,25.0,2.0,1.0,0,0,1
+DLP_GAME_138,Lau Kata Kati,Lau_Kata_Kati-,War_Leaping_Draughts_Alquerque_Family,07ee895f2796d2f2,0,1,0,0,1,0,0,0,1,19.0,2.0,1.0,0,0,1
+DLP_GAME_139,Dash Guti,Dash_Guti-,War_Leaping_Draughts_Alquerque_Family,6fecc011251a4f5d,0,1,0,0,1,1,0,0,1,21.0,2.0,1.0,0,0,1
+DLP_GAME_140,Egara Guti,Egara_Guti-,War_Leaping_Draughts_Alquerque_Family,96e0c6098f609040,0,1,0,0,1,1,0,0,1,23.0,2.0,1.0,0,0,1
+DLP_GAME_141,Pretwa,Pretwa-,War_Leaping_Draughts_Alquerque_Family,1a7833c4effa4015,0,1,0,0,1,1,1,0,1,19.0,2.0,1.0,0,0,1
+DLP_GAME_142,Dam,Dam-,War_Leaping_Draughts_Alquerque_Family,f288a11bf3e694a2,0,1,1,0,1,1,1,0,1,144.0,4.0,1.0,0,0,1
+DLP_GAME_143,Queah Game,Queah_Game-,War_Leaping_Draughts_Alquerque_Family,262d6a3d697f1e4b,0,1,0,0,1,0,0,0,1,15.0,2.0,1.0,0,0,1
+DLP_GAME_148,Shi Liu Kan Tsiang Kun,Shi_Liu_Kan_Tsiang_Kun-,Hunt_Family,ad8bc2d60578c537,0,1,0,0,0,0,0,0,1,31.0,2.0,1.0,0,0,1
+DLP_GAME_164,Shiva,Shiva-,Space_Line_Alignment_Family,bc11a74001a5eb21,0,1,0,0,0,0,0,0,1,32.0,2.0,2.0,0,0,0
+DLP_GAME_165,Dala,Dala-,Space_Line_Alignment_Family,178b6c4f5a0294b6,0,1,0,0,0,0,0,0,1,38.0,2.0,3.0,0,0,1
+DLP_GAME_166,Mefuvha,Mefuvha-,Mancala_Sowing_Family,e257c5b88dddcbec,0,0,0,0,0,1,0,0,0,111.0,1.0,1.0,0,0,0
+DLP_GAME_167,Morabaraba,Morabaraba-,Space_Line_Alignment_Family,c031d73973414387,0,1,0,0,0,0,0,0,1,27.0,2.0,2.0,0,0,1
+DLP_GAME_168,Maak Yek,Maak_Yek-,War_Custodial_Tafl_Family,ef94a5e4c2fcf355,0,0,1,0,0,0,0,0,1,64.0,2.0,1.0,0,0,1
+DLP_GAME_169,Hasami Shogi,Hasami_Shogi-,Chess_Shogi_Family,3d4c7fbef935edfb,0,0,1,0,0,0,0,0,1,81.0,2.0,1.0,0,0,1
+DLP_GAME_170,Shantarad,Shantarad-,War_Custodial_Tafl_Family,774b85e37371580a,0,1,0,0,0,1,1,0,1,27.0,2.0,2.0,0,0,1
+DLP_GAME_172,Makvoer,Makvoer-,War_Leaping_Draughts_Alquerque_Family,adccf117f3359393,0,1,1,0,1,0,0,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_190,Halusa,Halusa-,Mancala_Sowing_Family,80ebb247e28a17c7,0,0,0,0,0,1,0,0,0,19.0,1.0,1.0,0,0,0
+DLP_GAME_191,Baqura,Baqura-,Mancala_Sowing_Family,3dc42085a31130c4,0,0,0,0,0,0,0,0,0,19.0,1.0,3.0,0,0,0
+DLP_GAME_199,Meusueb,Meusueb-,Mancala_Sowing_Family,ff13b185a768043f,0,0,0,0,0,1,0,0,0,14.0,1.0,1.0,0,0,0
+DLP_GAME_200,Galatjang,Galatjang-,Mancala_Sowing_Family,72fbaa97f4e13808,0,0,0,0,0,0,0,0,0,14.0,1.0,2.0,0,0,0
+DLP_GAME_218,Um el-Bagara,Um_el-Bagara-,Mancala_Sowing_Family,0438f0c3b62db690,0,0,0,0,0,0,0,0,0,16.0,1.0,1.0,0,0,0
+DLP_GAME_219,Kara,Kara-,Mancala_Sowing_Family,1a911e9b19e6b542,0,0,0,0,0,1,0,0,0,8.0,1.0,1.0,0,0,0
+DLP_GAME_222,Bosh,Bosh-,Mancala_Sowing_Family,fc19e6567d3bdd45,0,0,0,0,0,1,0,0,0,16.0,1.0,1.0,0,0,0
+DLP_GAME_226,Intotoi,Intotoi-,Mancala_Sowing_Family,0578d8f78840af29,0,0,0,0,0,1,0,0,1,37.0,1.0,4.0,0,0,0
+DLP_GAME_228,French Wari,French_Wari-,Mancala_Sowing_Family,e4b12d92975157f9,0,0,0,0,0,1,0,0,0,19.0,1.0,1.0,0,0,0
+DLP_GAME_230,Awari,Awari-,Mancala_Sowing_Family,bf6cafdfd639d7da,0,0,0,0,0,0,0,0,0,19.0,1.0,1.0,0,0,0
+DLP_GAME_234,Nchuwa,Nchuwa-,Mancala_Sowing_Family,bdf004881af826af,0,0,0,0,0,0,0,0,0,24.0,1.0,6.0,1,0,1
+DLP_GAME_260,Wouri,Wouri-,Mancala_Sowing_Family,f746e4fcd1c972b5,0,0,0,0,0,1,0,0,0,19.0,1.0,1.0,0,0,0
+DLP_GAME_261,Toguz Kumalak,Toguz_Kumalak-,Mancala_Sowing_Family,948f7dd15d4ff149,0,0,0,0,0,1,0,0,0,20.0,1.0,1.0,0,0,0
+DLP_GAME_271,Shui Yen Ho-Shang,Shui_Yen_Ho-Shang-,Hunt_Family,0662c3014eb8ec5a,0,1,0,0,0,1,0,0,1,29.0,2.0,1.0,0,0,1
+DLP_GAME_276,Hindustani Chess,Hindustani_Chess-,Chess_Chaturanga_Family,cb0c7e8a58f78750,0,1,1,1,0,1,0,1,1,64.0,12.0,1.0,0,0,1
+DLP_GAME_277,Parsi Chess,Parsi_Chess-,Chess_Chaturanga_Family,ac8852a19223b189,0,1,1,1,1,1,1,1,1,64.0,12.0,1.0,0,0,1
+DLP_GAME_278,Rumi Shatranj,Rumi_Shatranj-,Chess_Chaturanga_Family,4c30a8f366fd6a1f,0,1,1,1,1,1,0,1,1,74.0,12.0,3.0,0,0,1
+DLP_GAME_280,Sittuyin,Sittuyin-,Chess_Chaturanga_Family,33236a8b8602df94,0,1,1,1,0,1,0,1,1,76.0,12.0,4.0,0,0,1
+DLP_GAME_281,Mak Ruk,Mak_Ruk-,Chess_Chaturanga_Family,6b19b4a1148f902b,0,1,1,1,0,1,0,1,1,64.0,12.0,1.0,0,0,1
+DLP_GAME_285,Tobi Shogi,Tobi_Shogi-,Chess_Shogi_Family,82b51642aab37be6,0,1,0,0,1,0,0,0,1,81.0,12.0,1.0,0,0,1
+DLP_GAME_286,Shatranj,Shatranj-,Chess_Chaturanga_Family,bfb552538c5fc73c,0,1,1,1,1,1,0,1,1,64.0,12.0,1.0,0,0,1
+DLP_GAME_288,Shatranj at-Tamma,Shatranj_at-Tamma-,Chess_Chaturanga_Family,a712711168a625ca,0,1,1,1,1,1,0,1,1,100.0,14.0,1.0,0,0,1
+DLP_GAME_291,Shatranj al-Husun,Shatranj_al-Husun-,Chess_Chaturanga_Family,a3ca87325af80ec4,0,1,1,1,1,1,0,1,1,104.0,14.0,1.0,0,0,1
+DLP_GAME_298,Shodra,Shodra-,Chess_Chaturanga_Family,d64b0b98ddc2b505,0,1,1,1,1,1,0,1,1,74.0,12.0,1.0,0,0,1
+DLP_GAME_299,Saxun,Saxun-,Chess_Chaturanga_Family,e93cdb223b11d5fc,0,1,1,1,0,1,0,1,1,64.0,12.0,1.0,0,0,1
+DLP_GAME_326,Andada,Andada-,Mancala_Sowing_Family,bf0fec608ea5e11b,0,0,0,0,0,0,0,0,1,26.0,1.0,2.0,0,0,0
+DLP_GAME_339,Tapata,Tapata-,Mancala_Sowing_Family,1b0be297d10d7cea,0,0,0,0,0,0,0,0,0,24.0,1.0,2.0,1,0,1
+DLP_GAME_358,Gundru,Gundru-,War_Custodial_Tafl_Family,3507716eccd0f1c0,0,0,1,0,1,1,0,0,1,147.0,2.0,1.0,0,0,1
+DLP_GAME_365,Dra,Dra-,Space_Line_Alignment_Family,91b90195fc92d66f,0,1,0,0,0,0,0,0,1,32.0,2.0,2.0,0,0,1
+DLP_GAME_367,O-Pat-Kono,O-Pat-Kono-,Race_Family,7bce4d2b67bf04aa,0,1,0,0,0,0,0,0,1,25.0,2.0,1.0,0,0,0
+DLP_GAME_371,Hat Diviyan Keliya,Hat_Diviyan_Keliya-,Hunt_Family,79d9840302bd6b1b,0,1,0,0,1,1,0,0,1,12.0,2.0,2.0,0,0,1
+DLP_GAME_374,Ko-app-paw-na,Ko-app-paw-na-,Hunt_Family,b294374c6690fef5,0,1,0,0,1,0,0,0,1,25.0,2.0,1.0,0,0,1
+DLP_GAME_376,Merimueng-rimueng-do,Merimueng-rimueng-do-,Hunt_Family,10722b7de5d56ce7,0,1,0,0,1,1,0,0,1,25.0,2.0,2.0,0,0,1
+DLP_GAME_379,Demala Diviyan Keliya,Demala_Diviyan_Keliya-,Hunt_Family,21c6bbd06802b565,0,1,0,0,1,1,0,0,1,36.0,2.0,2.0,0,0,1
+DLP_GAME_383,Gol Ekuish,Gol_Ekuish-,War_Leaping_Draughts_Alquerque_Family,404b96f26cd9df44,0,1,0,0,1,1,0,0,1,43.0,2.0,1.0,0,0,1
+DLP_GAME_398,Kharbaga,Kharbaga-,War_Leaping_Draughts_Alquerque_Family,f412cbcf733a4cd0,0,1,1,0,1,1,0,0,1,41.0,4.0,1.0,0,0,1
+DLP_GAME_404,Yovodji,Yovodji-,Mancala_Sowing_Family,e7446b643642877e,0,0,0,0,0,1,0,0,0,19.0,1.0,1.0,0,0,0
+DLP_GAME_407,Woli,Woli-,Mancala_Sowing_Family,738fd39c88963bd6,0,0,0,0,0,1,0,0,0,19.0,1.0,1.0,0,0,0
+DLP_GAME_410,Kapana Bona,Kapana_Bona-,Mancala_Sowing_Family,259223bbfc034254,0,0,0,0,0,0,0,0,0,10.0,1.0,1.0,0,0,0
+DLP_GAME_411,Oure Ngat,Oure_Ngat-,Mancala_Sowing_Family,f2d3f6da9a9dc81c,0,0,0,0,0,0,0,0,0,13.0,1.0,1.0,0,0,0
+DLP_GAME_412,Wore,Wore-,Mancala_Sowing_Family,b503297b32ea41e8,0,0,0,0,0,1,0,0,0,13.0,1.0,1.0,0,0,0
+DLP_GAME_416,Kanji Guti,Kanji_Guti-,Mancala_Sowing_Family,de0d0c86b8d8c450,0,0,0,0,0,0,0,0,0,22.0,1.0,1.0,0,0,0
+DLP_GAME_420,Vai Lung Thlan,Vai_Lung_Thlan-,Mancala_Sowing_Family,da34f57b87dce665,0,0,0,0,0,1,0,0,0,19.0,1.0,1.0,0,0,0
+DLP_GAME_423,Waurie,Waurie-,Mancala_Sowing_Family,2c1cd436832d76dd,0,0,0,0,0,0,0,0,0,14.0,1.0,1.0,0,0,0
+DLP_GAME_438,Manzhouqi,Manzhouqi-,Chess_Xiangqi_Family,af9d775f960d3376,0,1,1,0,1,1,0,1,1,90.0,14.0,1.0,0,0,1
+DLP_GAME_449,Taikyoku Shogi,Taikyoku_Shogi-,Chess_Shogi_Family,694e7baec34f9d31,0,1,1,1,1,0,0,0,1,1296.0,596.0,1.0,0,0,1
+DLP_GAME_450,Janggi,Janggi-,Chess_Xiangqi_Family,cfee5ba18ad1e08c,0,1,1,0,1,1,0,1,1,90.0,14.0,1.0,0,0,1
+DLP_GAME_453,Kaooa,Kaooa-,Hunt_Family,b80559b4718d4768,0,1,0,0,1,1,1,0,1,18.0,2.0,2.0,0,0,1
+DLP_GAME_507,Hyvn aetter Hare,Hyvn_aetter_Hare-,Hunt_Family,e080b590e7316a55,0,1,0,0,0,1,0,0,1,31.0,2.0,2.0,0,0,0
+DLP_GAME_532,Jekab,Jekab-,War_Leaping_Draughts_Alquerque_Family,a909bf23b873e43f,0,1,1,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_606,Tre Guti,Tre_Guti-,War_Leaping_Draughts_Alquerque_Family,dfd54211d2194f8a,0,1,0,0,1,0,0,0,1,15.0,2.0,2.0,0,0,1
+DLP_GAME_607,Sher Bakar,Sher_Bakar-,Hunt_Family,2257ea56088f9b6f,0,1,0,0,1,1,1,0,1,25.0,2.0,1.0,0,0,1
+DLP_GAME_609,Bouge Shodra,Bouge_Shodra-,Hunt_Family,ff7e3537c642a7ea,0,1,0,0,1,1,0,0,1,76.0,2.0,2.0,0,0,1
+DLP_GAME_610,Tugul Shodra,Tugul_Shodra-,Space_Blocking_Family,f3252c419b08108a,0,1,0,0,0,1,0,0,1,9.0,2.0,1.0,0,0,0
+DLP_GAME_612,Bara Guti,Bara_Guti-,War_Leaping_Draughts_Alquerque_Family,e2482fde44368757,0,1,0,0,1,0,0,0,1,25.0,2.0,1.0,0,0,1
+DLP_GAME_614,Musinaykahwhanmetowaywin,Musinaykahwhanmetowaywin-,Hunt_Family,6502c9c69e39faab,0,1,0,0,1,1,1,0,1,33.0,2.0,1.0,0,0,1
+DLP_GAME_615,Ahtarah Guti,Ahtarah_Guti-,War_Leaping_Draughts_Alquerque_Family,df0b27d2a0939277,0,1,0,0,1,1,1,0,1,37.0,2.0,1.0,0,0,1
+DLP_GAME_616,Sujjua,Sujjua-,Space_Line_Alignment_Family,f41dc8bad98f09f0,0,1,0,0,0,0,0,0,1,26.0,2.0,1.0,0,0,0
+DLP_GAME_629,Alquerque de Tres,Alquerque_de_Tres-,Space_Line_Alignment_Family,962d474218db82a9,0,0,0,0,0,0,0,0,0,11.0,2.0,1.0,0,0,0
+DLP_GAME_631,Nerenchi Keliya,Nerenchi_Keliya-,Space_Line_Alignment_Family,0d331786eac15ac4,0,1,0,0,0,0,0,0,1,26.0,2.0,3.0,0,0,1
+DLP_GAME_632,Niranchy,Niranchy-,Space_Line_Alignment_Family,6bc444e732812165,0,1,0,0,0,1,0,0,1,26.0,2.0,2.0,0,0,0
+DLP_GAME_633,Koti Keliya,Koti_Keliya-,Hunt_Family,136e7649c9a708b5,1,1,1,0,0,1,0,0,1,144.0,2.0,2.0,0,0,0
+DLP_GAME_634,Shatren,Shatren-,Chess_Chaturanga_Family,4faca70797e559af,0,1,1,1,0,1,0,1,1,64.0,12.0,1.0,0,0,1
+DLP_GAME_643,Merimueng-rimueng,Merimueng-rimueng-,Hunt_Family,3cc05e4efd1d2ccc,0,1,0,0,1,1,0,0,1,78.0,2.0,2.0,0,0,1
+DLP_GAME_644,Meurimueng-rimueng Peuet Ploh,Meurimueng-rimueng_Peuet_Ploh-,War_Leaping_Draughts_Alquerque_Family,7b0f666cbe57841b,0,1,0,0,1,1,1,0,1,81.0,2.0,1.0,0,0,1
+DLP_GAME_654,Bagh Batti,Bagh_Batti-,Hunt_Family,2da39ee2a2d5c361,0,1,0,0,1,1,1,0,1,25.0,2.0,1.0,0,0,1
+DLP_GAME_658,Haretavl,Haretavl-,Hunt_Family,d91195e3831f1cd7,0,1,0,0,0,1,0,0,1,25.0,2.0,2.0,0,0,0
+DLP_GAME_659,Weiqi,Weiqi-,Space_Territory_Go_Family,4b172250d7673a57,1,0,0,0,0,0,0,0,1,361.0,2.0,1.0,0,0,1
+DLP_GAME_661,Kharberg,Kharberg-,War_Leaping_Draughts_Alquerque_Family,c6316273c7d195fe,0,1,1,0,1,1,0,0,1,25.0,4.0,1.0,0,0,1
+DLP_GAME_662,Tauru,Tauru-,Space_Line_Alignment_Family,1cb2bd838c467dc1,0,1,0,0,0,0,0,0,1,32.0,2.0,2.0,0,0,1
+DLP_GAME_663,Bolotudu,Bolotudu-,Space_Line_Alignment_Family,3faea616d7eb6aa8,0,1,0,0,0,0,0,0,1,38.0,2.0,2.0,0,0,1
+DLP_GAME_665,Laram Wali,Laram_Wali-,War_Leaping_Draughts_Alquerque_Family,dd784c1d00d18216,0,1,0,0,1,0,0,0,1,47.0,2.0,2.0,0,0,1
+DLP_GAME_666,Yote,Yote-,War_Leaping_Draughts_Alquerque_Family,823d45b8646c2b09,0,1,0,0,1,0,0,0,1,27.0,2.0,1.0,0,0,1
+DLP_GAME_667,Wure Dune,Wure_Dune-,Space_Line_Alignment_Family,7c968ef5386c96d0,0,1,0,0,0,0,0,0,1,15.0,2.0,2.0,0,0,0
+DLP_GAME_672,Koruboddo,Koruboddo-,War_Leaping_Draughts_Alquerque_Family,bc1eecb013cd5592,0,1,0,0,1,1,1,0,1,25.0,2.0,1.0,0,0,1
+DLP_GAME_673,Djara-Badakh,Djara-Badakh-,Space_Line_Alignment_Family,4dbb9ec83367dd5c,0,1,0,0,0,0,0,0,1,15.0,2.0,2.0,0,0,0
+DLP_GAME_676,Um el Tuweisat,Um_el_Tuweisat-,Mancala_Sowing_Family,7a9352b018c8ea33,0,0,0,0,0,1,0,0,0,10.0,1.0,1.0,0,0,0
+DLP_GAME_685,Gala,Gala-,Hunt_Family,4ec26b2f40da7da5,0,1,0,0,0,1,0,0,1,27.0,2.0,2.0,0,0,1
+DLP_GAME_686,Satoel,Satoel-,War_Leaping_Draughts_Alquerque_Family,ad820b347409b59d,0,1,0,0,1,1,1,0,1,93.0,2.0,1.0,0,0,1
+DLP_GAME_692,Natt Klab ash-Shawk,Natt_Klab_ash-Shawk-,War_Leaping_Draughts_Alquerque_Family,431629cf4e6739c1,0,1,0,0,1,0,0,0,1,25.0,2.0,1.0,0,0,1
+DLP_GAME_696,Refskak,Refskak-,Hunt_Family,a06f3e84f5e14d52,0,1,0,0,1,1,0,0,1,33.0,2.0,1.0,0,0,1
+DLP_GAME_697,Mylna,Mylna-,Space_Line_Alignment_Family,05c9637947d71f92,0,1,0,0,0,1,0,0,1,26.0,2.0,2.0,0,0,1
+DLP_GAME_701,Currierspiel,Currierspiel-,Chess_Chaturanga_Family,25e0003bce7fc184,0,1,1,1,1,1,0,1,1,96.0,18.0,2.0,0,0,1
+DLP_GAME_742,Main Tapak Empat,Main_Tapak_Empat-,Hunt_Family,aaba1600edf602ed,0,1,0,0,1,1,0,0,1,58.0,2.0,2.0,0,0,1
+DLP_GAME_746,Moo,Moo-,War_Leaping_Draughts_Alquerque_Family,762a34278f777ed8,0,1,1,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_747,Jeu de Renard,Jeu_de_Renard-,Hunt_Family,48522334761017a8,0,1,0,0,1,1,0,0,1,65.0,2.0,2.0,0,0,1
+DLP_GAME_749,Damas,Damas-,War_Leaping_Draughts_Alquerque_Family,02d7d49a72af0f39,0,1,1,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_752,Pleasant Draughts,Pleasant_Draughts-,War_Leaping_Draughts_Alquerque_Family,dcaeb9a7e0f76cab,0,1,0,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_753,Shashki,Shashki-,War_Leaping_Draughts_Alquerque_Family,235848f106ac2b2f,0,1,1,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_754,The Babylonian,The_Babylonian-,War_Leaping_Draughts_Alquerque_Family,df7e137e10700e70,0,1,0,0,1,1,1,0,1,100.0,2.0,1.0,0,0,1
+DLP_GAME_755,Diagonal Draughts,Diagonal_Draughts-,War_Leaping_Draughts_Alquerque_Family,33102affb9e0f752,0,1,1,0,1,1,1,0,1,100.0,4.0,1.0,0,0,1
+DLP_GAME_757,Maleys,Maleys-,War_Leaping_Draughts_Alquerque_Family,1e5386a01f6756f2,0,1,1,0,1,1,1,0,1,100.0,4.0,1.0,0,0,1
+DLP_GAME_760,Unnamed Dutch Draughts Game,Unnamed_Dutch_Draughts_Game-,War_Leaping_Draughts_Alquerque_Family,430566305adf1499,0,1,1,0,1,1,1,0,1,100.0,6.0,1.0,0,0,1
+DLP_GAME_761,Coc-Inbert,Coc-Inbert-,War_Leaping_Draughts_Alquerque_Family,3dc91103c57722ee,0,1,0,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_767,Sher Bakr,Sher_Bakr-,Hunt_Family,1112ad684214c6ec,0,1,0,0,1,1,0,0,1,9.0,2.0,1.0,0,0,1
+DLP_GAME_768,Bagh Bandi,Bagh_Bandi-,Hunt_Family,39be67139d74240e,0,1,0,0,1,1,1,0,1,78.0,2.0,2.0,0,0,1
+DLP_GAME_769,Ram Tir,Ram_Tir-,War_Leaping_Draughts_Alquerque_Family,3ad802fe2c4287a7,0,1,0,0,1,0,0,0,1,82.0,2.0,1.0,0,0,1
+DLP_GAME_770,Pam Pait,Pam_Pait-,War_Leaping_Draughts_Alquerque_Family,b1ae1cf943d73e4f,0,1,0,0,1,0,0,0,1,31.0,2.0,1.0,0,0,1
+DLP_GAME_771,Bam Blang Beh Khla,Bam_Blang_Beh_Khla-,Hunt_Family,54f7ade5087406ba,0,1,0,0,1,1,0,0,1,10.0,2.0,1.0,0,0,1
+DLP_GAME_773,Tule Paid,Tule_Paid-,Space_Line_Alignment_Family,548355ff1e400696,0,1,0,0,0,0,0,0,1,26.0,2.0,2.0,0,0,1
+DLP_GAME_774,Mughal Pathan,Mughal_Pathan-,War_Leaping_Draughts_Alquerque_Family,03e09c7d394dfbae,0,1,0,0,1,1,1,0,1,61.0,2.0,1.0,0,0,1
+DLP_GAME_775,Kaua Dorki,Kaua_Dorki-,War_Leaping_Draughts_Alquerque_Family,ebbb3ccd01168aa7,0,1,0,0,1,0,0,0,1,17.0,2.0,1.0,0,0,1
+DLP_GAME_776,Challis Ghutia,Challis_Ghutia-,War_Leaping_Draughts_Alquerque_Family,a3dc403cd05a97f3,0,1,0,0,1,1,1,0,1,81.0,2.0,1.0,0,0,1
+DLP_GAME_777,Tuk Tak,Tuk_Tak-,Space_Line_Alignment_Family,87ba4dcc6c2e770f,0,1,0,0,0,0,0,0,1,11.0,2.0,2.0,0,0,0
+DLP_GAME_779,Bagha Guti,Bagha_Guti-,Hunt_Family,898e2c945df77328,0,1,0,0,1,1,0,0,1,26.0,2.0,2.0,0,0,1
+DLP_GAME_780,Bis Gutiya,Bis_Gutiya-,War_Leaping_Draughts_Alquerque_Family,5299f59893305586,0,1,0,0,1,0,0,0,1,41.0,2.0,1.0,0,0,1
+DLP_GAME_784,Kulaochal,Kulaochal-,Hunt_Family,81a74a986ad43a5a,0,1,0,0,1,1,0,0,1,25.0,2.0,1.0,0,0,1
+DLP_GAME_787,Do Guti,Do_Guti-,Space_Blocking_Family,f0cfdc6a962a3fdf,0,1,0,0,0,1,0,0,1,7.0,2.0,2.0,0,0,0
+DLP_GAME_790,Sat Gol,Sat_Gol-,Mancala_Sowing_Family,e114764f7f0765ab,0,0,0,0,0,0,0,0,0,9.0,1.0,1.0,0,0,0
+DLP_GAME_791,Pachgarhwa,Pachgarhwa-,Mancala_Sowing_Family,017ee4677c95ebdc,0,0,0,0,0,0,0,0,1,16.0,1.0,1.0,0,0,0
+DLP_GAME_792,Nao Guti,Nao_Guti-,Space_Line_Alignment_Family,5b9dbfbd03550cea,0,1,0,0,0,0,0,0,1,26.0,2.0,2.0,0,0,1
+DLP_GAME_794,San-Noku-Narabe,San-Noku-Narabe-,Space_Line_Alignment_Family,d4ef5d3608fa7233,0,0,0,0,0,0,0,0,0,15.0,2.0,2.0,0,0,0
+DLP_GAME_795,Nine Holes,Nine_Holes-,Space_Line_Alignment_Family,d4ef5d3608fa7233,0,0,0,0,0,0,0,0,0,15.0,2.0,2.0,0,0,0
+DLP_GAME_796,Epelle,Epelle-,Space_Line_Alignment_Family,a2246ff3ea869191,0,1,0,0,0,0,0,0,1,9.0,2.0,1.0,0,0,0
+DLP_GAME_797,Six-Penny Madell,Six-Penny_Madell-,Space_Line_Alignment_Family,46d99a7b05cdb13f,0,1,0,0,0,0,0,0,1,23.0,2.0,2.0,0,0,1
+DLP_GAME_798,Tapatan,Tapatan-,Space_Line_Alignment_Family,a8ced62006b67416,0,1,0,0,0,0,0,0,1,19.0,2.0,2.0,0,0,0
+DLP_GAME_799,Liu Tsi,Liu_Tsi-,Space_Line_Alignment_Family,a8ced62006b67416,0,1,0,0,0,0,0,0,1,19.0,2.0,2.0,0,0,0
+DLP_GAME_800,Akidada,Akidada-,Space_Line_Alignment_Family,f05c096d340733ba,0,0,0,0,0,0,0,0,0,15.0,2.0,2.0,0,0,0
+DLP_GAME_801,Fanorona Telo,Fanorona_Telo-,Space_Line_Alignment_Family,a8ced62006b67416,0,1,0,0,0,0,0,0,1,19.0,2.0,2.0,0,0,0
+DLP_GAME_802,Driesticken,Driesticken-,Space_Line_Alignment_Family,d4ef5d3608fa7233,0,0,0,0,0,0,0,0,0,15.0,2.0,2.0,0,0,0
+DLP_GAME_804,Oumoul Kono,Oumoul_Kono-,Space_Blocking_Family,fcf77be1d13d1e6f,0,1,0,0,0,1,0,0,1,7.0,2.0,1.0,0,0,0
+DLP_GAME_805,Triodi,Triodi-,Space_Line_Alignment_Family,fdc92ae257e50b22,0,1,0,0,0,0,0,0,1,26.0,2.0,2.0,0,0,1
+DLP_GAME_807,Marelle Triple,Marelle_Triple-,Space_Line_Alignment_Family,419a9d09f5eceaaa,0,1,0,0,0,0,0,0,1,26.0,2.0,2.0,0,0,1
+DLP_GAME_811,Lam Pusri,Lam_Pusri-,War_Leaping_Draughts_Alquerque_Family,61be2452cb55ebf7,0,1,0,0,1,1,1,0,1,37.0,2.0,1.0,0,0,1
+DLP_GAME_825,Kolowis Awithlaknannai,Kolowis_Awithlaknannai-,War_Leaping_Draughts_Alquerque_Family,b26d6a744a5f8d94,0,1,0,0,1,1,0,0,1,48.0,2.0,1.0,0,0,1
+DLP_GAME_830,Jeu du Renard et de la Poule,Jeu_du_Renard_et_de_la_Poule-,Hunt_Family,5bad68ea5d5712b1,0,1,0,0,1,1,1,0,1,74.0,2.0,2.0,0,0,1
+DLP_GAME_831,Len Cua Kin Ngoa,Len_Cua_Kin_Ngoa-,Hunt_Family,c31579cacf779964,0,1,0,0,1,1,0,1,1,17.0,2.0,4.0,0,0,1
+DLP_GAME_847,Chungcajon,Chungcajon-,Mancala_Sowing_Family,6fbb541685029e5a,0,0,0,0,0,0,0,0,0,16.0,1.0,1.0,0,0,0
+DLP_GAME_852,Dorvon Cag,Dorvon_Cag-,Space_Blocking_Family,6e2d9736590e06bf,0,1,0,0,0,1,0,0,1,7.0,2.0,2.0,0,0,0
+DLP_GAME_853,Gurvan Xudag,Gurvan_Xudag-,Space_Blocking_Family,0e47ff0da8dfbb11,0,1,0,0,0,1,0,0,1,9.0,2.0,1.0,0,0,0
+DLP_GAME_858,Uxrijn Ever,Uxrijn_Ever-,Hunt_Family,6acfa48d7a26c9da,0,1,0,0,0,0,0,0,1,18.0,3.0,1.0,0,0,1
+DLP_GAME_859,Neg Tugal Tuux,Neg_Tugal_Tuux-,Hunt_Family,0b91fe863f4db0ae,0,1,0,0,0,0,0,0,1,64.0,2.0,1.0,0,0,0
+DLP_GAME_865,Engijn Zirge,Engijn_Zirge-,Space_Line_Alignment_Family,a8ced62006b67416,0,1,0,0,0,0,0,0,1,19.0,2.0,2.0,0,0,0
+DLP_GAME_866,Altan Xaraacaj,Altan_Xaraacaj-,Space_Line_Alignment_Family,a64dac557c3302a8,0,1,0,0,0,0,0,0,1,59.0,2.0,2.0,0,0,1
+DLP_GAME_869,Gurgaldaj,Gurgaldaj-,Space_Line_Alignment_Family,33c7a98712427b76,0,1,0,0,0,0,0,0,1,23.0,2.0,2.0,0,0,1
+DLP_GAME_870,Xanan Zirge,Xanan_Zirge-,Space_Line_Alignment_Family,342028cd51fc8cf0,0,1,0,0,0,0,0,0,1,147.0,2.0,2.0,0,0,1
+DLP_GAME_871,Jeson Zam,Jeson_Zam-,Space_Line_Alignment_Family,23f4164dd29ff529,0,1,0,0,0,0,0,0,1,21.0,2.0,2.0,0,0,1
+DLP_GAME_872,Tavan Tal,Tavan_Tal-,Space_Line_Alignment_Family,69fd31884828731e,0,1,0,0,0,0,0,0,1,35.0,2.0,2.0,0,0,1
+DLP_GAME_873,Zurgaan Tal,Zurgaan_Tal-,Space_Line_Alignment_Family,f66e530a7533845a,0,1,0,0,0,0,0,0,1,41.0,2.0,2.0,0,0,1
+DLP_GAME_877,Aralzaa,Aralzaa-,Race_Family,698064d54dcd675e,0,0,0,1,0,0,0,0,1,9.0,2.0,1.0,0,0,0
+DLP_GAME_878,Jeson Mor,Jeson_Mor-,Race_Family,7336d1a89d23d499,0,0,0,1,0,0,0,0,1,81.0,2.0,1.0,0,0,1
+DLP_GAME_880,Toono,Toono-,War_Replacement_Other_Uncertain,37658b3ef5ad9863,0,0,0,0,0,0,0,0,1,17.0,2.0,1.0,0,0,1
+DLP_GAME_881,Boxijn Barildaan,Boxijn_Barildaan-,War_Replacement_Other_Uncertain,328bc75923057b45,0,1,0,0,0,0,0,0,1,12.0,2.0,1.0,0,0,1
+DLP_GAME_882,Xarajlt,Xarajlt-,War_Leaping_Draughts_Alquerque_Family,e8867a2fc99c9d56,0,1,0,0,1,0,0,0,1,15.0,2.0,1.0,0,0,1
+DLP_GAME_883,Buudal,Buudal-,War_Leaping_Draughts_Alquerque_Family,e29a0f403d46438e,0,0,0,0,1,0,0,0,1,31.0,2.0,2.0,0,0,1
+DLP_GAME_884,Doov,Doov-,War_Leaping_Draughts_Alquerque_Family,4979eae93a43c7dc,0,1,0,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_885,Dorvolz,Dorvolz-,Space_Territory_Go_Family,f23b4e8ee801d445,0,0,0,0,0,0,0,0,0,549.0,4.0,3.0,0,0,0
+DLP_GAME_887,Patok,Patok-,Space_Territory_Go_Family,6a80d3a06ceede9e,1,0,0,0,0,1,0,0,1,361.0,2.0,2.0,0,0,1
+DLP_GAME_891,Main Dam,Main_Dam-,War_Leaping_Draughts_Alquerque_Family,dc013e2a27f68075,0,1,1,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_897,Mankala,Mankala-,Mancala_Sowing_Family,4871ca435b0ea879,0,0,0,0,0,1,0,0,0,19.0,1.0,1.0,0,0,0
+DLP_GAME_898,Dris at-Talata,Dris_at-Talata-,Space_Line_Alignment_Family,324ee8611ab73eb6,0,0,0,0,0,0,0,0,0,11.0,2.0,2.0,0,0,0
+DLP_GAME_908,Ethiopian Capture Game,Ethiopian_Capture_Game-,War_Leaping_Draughts_Alquerque_Family,bb39c74eee88e01f,0,1,0,0,1,0,0,0,1,25.0,2.0,1.0,0,0,1
+DLP_GAME_909,Vela,Vela-,War_Other_Uncertain,57dc2ceb367d1786,0,1,0,0,0,1,1,0,1,45.0,2.0,2.0,0,0,1
+DLP_GAME_910,Choko,Choko-,War_Leaping_Draughts_Alquerque_Family,b786e3469d22c6ee,0,1,0,0,1,0,0,0,1,43.0,2.0,1.0,0,0,1
+DLP_GAME_913,Janes Soppi,Janes_Soppi-,Hunt_Family,a7870389c9e391a5,0,1,0,0,0,1,0,0,1,21.0,2.0,2.0,0,0,0
+DLP_GAME_916,Wolf und Schaaf,Wolf_und_Schaaf-,Hunt_Family,26c86cff14a3d90d,0,1,0,0,0,1,0,0,1,65.0,2.0,2.0,0,0,0
+DLP_GAME_925,Gasetavl,Gasetavl-,Hunt_Family,590e421d29894aef,0,1,0,0,1,1,0,0,1,53.0,2.0,1.0,0,0,1
+DLP_GAME_929,Dam Hariman,Dam_Hariman-,War_Leaping_Draughts_Alquerque_Family,e1de5f64e03f75ae,0,1,0,0,1,1,1,0,1,37.0,2.0,1.0,0,0,1
+DLP_GAME_937,Mao Naga Tiger Game,Mao_Naga_Tiger_Game-,Hunt_Family,d27cf42f39edbb6c,0,1,0,0,1,1,0,0,1,37.0,2.0,1.0,0,0,1
+DLP_GAME_950,Manu,Manu-,Hunt_Family,a2851503a345b410,0,1,0,0,1,1,0,0,1,74.0,2.0,2.0,0,0,1
+DLP_GAME_965,Mysore Tiger Game,Mysore_Tiger_Game-,Hunt_Family,43ea6fe44c1a3f45,0,1,0,0,1,1,0,0,1,7.0,2.0,2.0,0,0,1
+DLP_GAME_968,Padaivettu,Padaivettu-,War_Leaping_Draughts_Alquerque_Family,d31cf3956fc45883,0,1,0,0,1,0,0,0,1,49.0,2.0,1.0,0,0,1
+DLP_GAME_972,Fang,Fang-,War_Replacement_Other_Uncertain,0d6cad3b1c85663b,0,1,0,0,0,0,0,0,1,87.0,2.0,3.0,0,0,1
+DLP_GAME_977,Huli-Mane Ata,Huli-Mane_Ata-,Hunt_Family,c16ad34739b980e6,0,1,0,0,1,1,0,0,1,11.0,2.0,2.0,0,0,1
+DLP_GAME_978,Pulijudamu,Pulijudamu-,Hunt_Family,2c5a5a75cbda4d6b,0,1,0,0,1,1,0,0,1,29.0,2.0,3.0,0,0,1
+DLP_GAME_1032,Boukerourou,Boukerourou-,Mancala_Sowing_Family,6845c566c639d34f,0,0,0,0,0,0,0,0,1,8.0,1.0,1.0,1,0,1
+DLP_GAME_1041,Uril,Uril-,Mancala_Sowing_Family,70c6c305ebc94c52,0,0,0,0,0,0,0,0,0,14.0,1.0,1.0,0,0,0
+DLP_GAME_1064,Tap Urdy,Tap_Urdy-,Mancala_Sowing_Family,1bb5bae6e1a6fddb,0,0,0,0,0,0,0,0,0,19.0,1.0,1.0,0,0,0
+DLP_GAME_1068,Nuktagaq,Nuktagaq-,Hunt_Family,90dc42ac98422cea,0,1,0,0,1,1,0,0,1,34.0,2.0,1.0,0,0,1
+DLP_GAME_1070,Dablot Prejjesne,Dablot_Prejjesne-,War_Leaping_Draughts_Alquerque_Family,5e37e69fd1cfe23d,0,1,0,0,1,1,1,0,1,72.0,6.0,1.0,0,0,1
+DLP_GAME_1088,Damenspiel,Damenspiel-,War_Leaping_Draughts_Alquerque_Family,7f848476ad10ed43,0,1,1,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_1089,Damspel,Damspel-,War_Leaping_Draughts_Alquerque_Family,dbbf41a418c3a5f4,0,1,1,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_1102,Katro,Katro-,Mancala_Sowing_Family,f9e7bc3c4eee9d5d,0,0,0,0,0,0,0,0,0,36.0,1.0,1.0,0,0,0
+DLP_GAME_1124,Andot,Andot-,Mancala_Sowing_Family,53803f87b61cb211,0,0,0,0,0,0,0,0,0,12.0,1.0,1.0,0,0,0
+DLP_GAME_1128,Mlabalaba,Mlabalaba-,Space_Line_Alignment_Family,8aec3d75e0cf883b,0,1,0,0,0,0,0,0,1,26.0,2.0,2.0,0,0,1
+DLP_GAME_1130,Tsoro,Tsoro-,Mancala_Sowing_Family,73047b71b3f1ff82,0,0,0,0,0,0,0,0,0,32.0,1.0,1.0,1,0,1
+DLP_GAME_1135,Musoro Tsoro,Musoro_Tsoro-,Mancala_Sowing_Family,065bcc5effff4a2c,0,0,0,0,0,0,0,0,0,32.0,1.0,1.0,1,0,1
+DLP_GAME_1143,Adidada,Adidada-,Mancala_Sowing_Family,370f84a2e032641d,0,0,0,0,0,1,0,0,0,21.0,1.0,1.0,0,0,0
+DLP_GAME_1144,Duene,Duene-,Mancala_Sowing_Family,15b3592872a65f90,0,0,0,0,0,0,0,0,0,14.0,1.0,2.0,0,0,0
+DLP_GAME_1145,Yovodi,Yovodi-,Mancala_Sowing_Family,e5f1894a61feb588,0,0,0,0,0,1,0,0,0,14.0,1.0,1.0,0,0,0
+DLP_GAME_1158,Msuwa,Msuwa-,Mancala_Sowing_Family,5d030410d1fd72a6,0,0,0,0,0,0,0,0,0,40.0,1.0,1.0,1,0,1
+DLP_GAME_1159,Msuwa wa Kunja,Msuwa_wa_Kunja-,Mancala_Sowing_Family,19111cbba09f0434,0,0,0,0,0,0,0,0,0,40.0,1.0,1.0,1,0,1
+DLP_GAME_1160,Sute,Sute-,Mancala_Sowing_Family,9648973077e5605c,0,0,0,0,0,0,0,0,0,32.0,1.0,1.0,1,0,1
+DLP_GAME_1206,Ngolo,Ngolo-,Mancala_Sowing_Family,8e5e543080b4d530,0,0,0,0,0,0,0,0,0,36.0,1.0,1.0,0,0,0
+DLP_GAME_1208,Asalto,Asalto-,Hunt_Family,ba48499b05cb8d79,0,1,0,0,1,1,0,0,1,33.0,2.0,1.0,0,0,1
+DLP_GAME_1227,Crand,Crand-,War_Leaping_Draughts_Alquerque_Family,d3b737b4c8bd00e6,0,1,1,0,1,0,0,0,1,81.0,4.0,1.0,0,0,1
+DLP_GAME_1234,I,I-,Mancala_Sowing_Family,a66f648d78254d23,0,0,0,0,0,1,0,0,0,10.0,1.0,1.0,0,0,0
+DLP_GAME_1241,American Pool Checkers,American_Pool_Checkers-,War_Leaping_Draughts_Alquerque_Family,37cec60f1b02e862,0,1,1,0,1,1,1,0,1,64.0,4.0,1.0,0,0,1
+DLP_GAME_1259,Tsatsarandi,Tsatsarandi-,Chess_Chaturanga_Family,e6f0ad0822deb0a2,0,1,1,1,1,1,0,1,1,64.0,12.0,1.0,0,0,1
+DLP_GAME_1260,Dig Dig,Dig_Dig-,Space_Line_Alignment_Family,3a6d7350cfe51ac9,0,1,0,0,0,0,0,0,1,26.0,2.0,2.0,0,0,1
+DLP_GAME_1261,Six Insect Game,Six_Insect_Game-,Space_Line_Alignment_Family,c78da8ff66dbacbf,0,1,0,0,0,0,0,0,1,16.0,2.0,1.0,0,0,1

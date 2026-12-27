@@ -1,0 +1,65 @@
+{
+  "protocol_sha256": "b6c7f9f07e15329e03f7607d786a4a25560477b35e1fcfed6c45f4a9e910a619",
+  "n_eligible_primary": 540,
+  "n_playout_ok": 539,
+  "n_playout_failed": 1,
+  "n_games_valid_length_stats": 539,
+  "n_games_with_wallclock_timeout": 10,
+  "n_games_budget_exhausted": 10,
+  "mean_random_censor_rate": 0.5115,
+  "pct_games_with_any_censoring": 69.2,
+  "pooled_ast_vs_bf_median": {
+    "x_descriptor": "expanded_ast_nodes",
+    "y_descriptor": "bf_median",
+    "n": 539,
+    "pooled_spearman_rho": -0.2468,
+    "ci95_lo": -0.3331,
+    "ci95_hi": -0.1664,
+    "partial_rho_ctrl_board_sites": -0.4405
+  },
+  "pooled_ast_vs_log10_bd": {
+    "x_descriptor": "expanded_ast_nodes",
+    "y_descriptor": "log10_bd_rough_approx",
+    "n": 537,
+    "pooled_spearman_rho": 0.0234,
+    "ci95_lo": -0.0725,
+    "ci95_hi": 0.1105,
+    "partial_rho_ctrl_board_sites": -0.1076
+  },
+  "family_balanced_mean_rho_ast_vs_bd": 0.0766,
+  "leave_one_family_out_rho_min": -0.1148,
+  "leave_one_family_out_rho_max": 0.3429,
+  "observed_described_stratum_n": 517,
+  "observed_described_rho_ast_vs_bd": -0.008,
+  "observed_described_partial_rho_ctrl_board_sites": -0.1245,
+  "pca_variance_explained_pc1_pc2_pc3": [
+    0.3958,
+    0.3009,
+    0.169
+  ],
+  "pca_cumulative_2d": 0.6967,
+  "pca_pc1_loadings": {
+    "log10_ast_nodes": -0.241,
+    "expanded_unique_ludeme_count": -0.11,
+    "piece_def_count_syntax": -0.352,
+    "conditional_head_count_syntax": -0.351,
+    "log10_bf_median": -0.384,
+    "len_median": -0.335,
+    "log10_bd_rough_approx": -0.475,
+    "log10_board_sites": -0.444
+  },
+  "pca_pc2_loadings": {
+    "log10_ast_nodes": 0.513,
+    "expanded_unique_ludeme_count": 0.519,
+    "piece_def_count_syntax": 0.243,
+    "conditional_head_count_syntax": 0.367,
+    "log10_bf_median": -0.384,
+    "len_median": -0.066,
+    "log10_bd_rough_approx": -0.285,
+    "log10_board_sites": -0.203
+  },
+  "pilot_uct_vs_random_n": 13,
+  "pilot_uct_vs_random_len_n": 13,
+  "pilot_uct_vs_random_bf_spearman": 0.9835,
+  "pilot_uct_vs_random_len_spearman": 0.7111
+}

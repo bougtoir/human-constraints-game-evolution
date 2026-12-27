@@ -1,0 +1,26 @@
+{
+  "schema_version": "gate2_cache_manifest_v2",
+  "protocol_sha256": "e118a45e85162febdcca66e9859fbb5b62b0df90b3b63038688ca78e4ac7c318",
+  "registry_sha256": "23ed2d9a1192a5ea859fe518ff0ed9f4289e8c2323d567325939f24433bec0bc",
+  "java_evaluator_sha256": "aaaed78e39ca5d3de2cfb7fa5461ff2496a2c9981846678ef6b6eec3966ed4ca",
+  "script_sha256": "46039a994ff49e31575a38a1d7e48ab9722241d2540a0405a0f709519e27c0c5",
+  "ludii_commit": "8ba67089dd65129c9256031f00c5a32b4618da76",
+  "seed": 20261227,
+  "n_expected_ids": 72,
+  "expected_ids_sha256": "aa67a7d1f136617191efaacc23c73b30de918f0aa9715311b16618229d7ebb2a",
+  "allowed_separate_comparators": [
+    "COMPARATOR_HEX_NON_DLP"
+  ],
+  "uct_iterations_per_move": 64,
+  "panel_size": 72,
+  "csv_sha256": "5022013959e0225b475149a9ffd0f79aa1ef2cbcd7cb461441d2b1613000d5c8",
+  "extra_files_sha256": {
+    "gate1_5_policy_panel_episodes.csv": "2f785aaf3f75adace14a0d1e67805f215f0aa1604e2b0caa65a7fd51de59198e"
+  },
+  "v1_to_v2_migration_audit": {
+    "migrated_from_schema": "gate1_5_cache_manifest_v1",
+    "previous_v1_script_sha256": "6efdf18f828f7fb1d4aa1645c944b9e423e3d331a4b6a99a032b8f3c462f3558",
+    "migration_date_utc": "2026-12-27",
+    "non_retroactive_caveat": "One-time audited v1->v2 migration fingerprinting existing untouched cache on disk; protects against future tampering but does NOT retroactively certify original execution."
+  }
+}

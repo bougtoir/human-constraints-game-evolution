@@ -1,0 +1,15 @@
+{
+  "schema": "public_analytical_replay_manifest_v1",
+  "canonical_sha256": {
+    "results/gate2_group_fold_ledger_539.csv": "bd284921b2cfa37e32601834cf09767934bfe5a5aef964b5a4736f4d663f7c16",
+    "results/gate2_predictive_benchmark_summary.json": "eb42b1c6e72c5dd325528e850a0d5b7e7b80fe80919f778e07cc0c54abab582a",
+    "results/canonical_summary.json": "099278fc26fb4c684b8a30ed9634c619deec39c4c11f46f0de90699c5c02346c",
+    "results/gate1_5_family_heterogeneity_summary.json": "642f121a94335edae6152626cef4ca73803463da2b4fa19c0b65f4a0b897e9d8",
+    "results/gate1_5_collins_closure_summary.json": "e7c3683cd7a10273971d893c683f3f5a56cbeed87cf3125b6e43dc021ccbe8ab",
+    "results/gate2_closure_summary.json": "414c5f382ce4ec7b561c1f200fb813db3f76c580c0e30ca4c1f4c49e04407bc7",
+    "results/exported_tables/Table_1_corpus_attrition.csv": "388fd7d479285c8874f9be54e606fef75f4aafa7f755754eb4ffe5f72e31da55",
+    "results/exported_tables/Table_2_ast_bf_correlations.csv": "d0594080f400cfbd9f20dc3881a1661221829c0be53206c9952c28c055ad2172",
+    "results/exported_tables/Table_3_rubric_v2_and_collins.csv": "17d51da4cd06e5900be1362b2a43342083a9e8105b1acd75212112ed117fe21e",
+    "results/exported_tables/Table_4_grouped_cv_benchmarks.csv": "ef841fe12e3fe58c7d8d5224cc0088e2b8e96f782f7f1c17de90908e31b57c18"
+  }
+}
