@@ -1,0 +1,70 @@
+{
+  "protocol_id": "human-constraints-game-evolution-gate1d-v1.0",
+  "frozen_utc": "2026-12-26T17:30:00Z",
+  "author": "Onishi Tatsuki",
+  "datasets": {
+    "dlp_gamedatabase_commit": "e6080396d76e29504167c29e7f35d76fa6bbbcb3",
+    "ludii_official_tag": "v1.3.14",
+    "ludii_official_commit": "8ba67089dd65129c9256031f00c5a32b4618da76",
+    "collins_2026_commit": "9e52b3acf1a95f81e20d2e4644b01c219557e81e"
+  },
+  "eligibility": {
+    "primary_cohort": "DLPGame==1 AND WishlistGame==0 AND exact_unique_ludii_v1314_match AND board_lud AND no_explicit_placeholder AND syntax_parse_ok AND official_compile_ok AND game_init_ok AND legal_move_gen_ok AND players_compiled==2 AND not_stochastic AND not_hidden_info AND not_simultaneous",
+    "primary_n_expected": 540,
+    "sensitivity_stratum": "has_observed_or_described_ruleset==true (n=520)",
+    "separate_modern_comparator": "COMPARATOR_HEX_NON_DLP (excluded from DLP primary statistics)"
+  },
+  "compute_budget": {
+    "pilot_uct_vs_random": {
+      "n_games": 15,
+      "n_random": 12,
+      "n_uct": 4,
+      "uct_secs_per_move": 0.02,
+      "per_game_ms": 10000,
+      "max_plies": 200,
+      "seed": 20261227
+    },
+    "main_corpus_batch": {
+      "n_games": 540,
+      "n_random": 10,
+      "n_uct": 0,
+      "per_game_ms": 4000,
+      "max_plies": 200,
+      "seed": 20261227,
+      "parallel_workers": 2
+    }
+  },
+  "primary_descriptors": {
+    "structural_rule_axis": [
+      "expanded_ast_nodes",
+      "expanded_unique_ludeme_count",
+      "piece_def_count_syntax",
+      "conditional_head_count_syntax",
+      "expanded_gzip_bytes_impl_dependent"
+    ],
+    "computational_search_burden_axis": [
+      "bf_median",
+      "bf_p90",
+      "len_median",
+      "log10_bd_rough_approx",
+      "random_censor_rate"
+    ],
+    "covariates": [
+      "board_sites",
+      "source_backed_family"
+    ]
+  },
+  "primary_estimands": [
+    "pooled_spearman_rho_with_bootstrap_95ci",
+    "within_board_size_partial_spearman_rho",
+    "family_balanced_mean_spearman_rho",
+    "leave_one_family_out_spearman_range",
+    "two_dim_vs_one_dim_pca_variance_explained",
+    "uct_vs_random_policy_rank_concordance"
+  ],
+  "negative_controls_and_guardrails": [
+    "Do not equate B^D rough approximation with true state-space cardinality or strategic depth.",
+    "Do not claim historical causal selection or H4 inverse-U optimization.",
+    "Report censoring rates, failed playouts, and neutral/contrary results in full."
+  ]
+}
