@@ -14,7 +14,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 RES_DIR = ROOT / "results"
-OUT_DIR = ROOT / "figures" / "entcom"
+OUT_DIR = ROOT / "figures"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams.update({
